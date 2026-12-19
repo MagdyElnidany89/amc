@@ -1,5 +1,5 @@
 /* AMC — app shell cache. Audio and the PDF stay on the network (range requests). */
-var CACHE = 'amc-v1';
+var CACHE = 'amc-v2';
 var SHELL = [
   './', './index.html', './styles.css', './app.js', './data.js', './manifest.json',
   './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png',

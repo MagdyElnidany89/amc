@@ -276,21 +276,86 @@
     }).join('') + '</nav>';
   }
 
-  /* ---------------- home ---------------- */
+  /* ---------------- home: the three sections ---------------- */
+  function readyCount() {
+    return D.chapters.filter(function (c) { return c.ready; }).length;
+  }
+
+  function sectionCard(s) {
+    return '<li><a class="chap ' + (s.ready ? 'ready' : 'soon') + '" href="#/' + s.id + '">' +
+      '<div class="body"><div class="nm">' + esc(s.en) + '</div>' +
+      '<div class="ar">' + esc(s.ar) + '</div>' +
+      (s.sub ? '<div class="sub">' + esc(s.sub) + '</div>' : '') +
+      '</div>' +
+      '<div class="meta"><span class="pages">' + esc(s.meta) + '</span>' +
+      '<span class="badge">' + esc(s.badge) + '</span></div>' +
+      '</a></li>';
+  }
+
+  function installHtml() {
+    return '<h2 class="sec">ثبّت التطبيق</h2>' +
+      '<p class="hint">الأندرويد: من قايمة كروم اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».<br>' +
+      'الآيفون: من سفاري، زرار المشاركة ← «إضافة إلى الشاشة الرئيسية».</p>' +
+      '<button class="ghost" id="installBtn" type="button" hidden>ثبّت التطبيق</button>' +
+      '<p class="hint small">التطبيق بيحفظ مكانك في الكروت وإجابات الامتحان على الجهاز ده، وبيشتغل من غير نت بعد أول فتحة.</p>';
+  }
+
   function renderHome() {
     setBar('AMC', false);
+    var ready = readyCount();
     var html = '<div class="hero"><h1>AMC</h1><p>المعلم الخصوصي · مراجعة الشباتر</p></div>' +
-      '<p class="lead">شابتر واحد جاهز من التمانية. الباقي بيتجهز واحد ورا التاني.</p>' +
+      '<p class="lead">ابدأ من هنا.</p>' +
+      '<ul class="chapters">' +
+      sectionCard({
+        id: 'lectures', en: 'AMC LECTURES', ar: 'المحاضرات', ready: true,
+        sub: ready ? 'شابتر جاهز من ' + D.chapters.length + '. الباقي بيتجهز واحد ورا التاني.'
+                   : 'الدروس الصوتية والكروت والامتحانات.',
+        meta: D.chapters.length + ' شباتر', badge: 'جاهز'
+      }) +
+      sectionCard({
+        id: 'amadex', en: 'Amadex', ar: 'بنك الأسئلة', ready: false,
+        sub: '20 سؤال في اليوم، ومراجعة السبت.', meta: '0 سؤال', badge: 'قريبًا'
+      }) +
+      sectionCard({
+        id: 'recalls', en: 'Recalls', ar: 'ملفات تانية', ready: false,
+        sub: 'ملفات تضيفها إنت بعدين.', meta: '0 ملف', badge: 'فاضي'
+      }) +
+      '</ul>' + installHtml();
+    app.innerHTML = html;
+    wireInstall();
+  }
+
+  /* ---------------- AMC LECTURES: the chapter list ---------------- */
+  function homeSub(ch) {
+    if (!ch.ready) return '';
+    var ex = get('exam.ethics', null);
+    var pos = get('cards.ethics.pos', 0);
+    if (ex && ex.finished) return 'امتحانك: ' + scoreOf(ex) + ' من ' + QS.length;
+    if (pos > 0) return 'واقف عند كارت ' + (pos + 1) + ' من ' + CARDS.length;
+    return '';
+  }
+
+  function renderLectures() {
+    setBar('AMC LECTURES', true);
+    var ready = readyCount();
+    var html = '<div class="chead"><h1>AMC LECTURES</h1><span class="ar">المحاضرات</span>' +
+      '<span class="pages">' + D.chapters.length + ' شباتر</span></div>';
+
+    if (!D.chapters.length) {
+      html += '<div class="soon-box"><div class="big">0</div>' +
+        '<div class="cap">شابتر لسه. أول ما ينزل شابتر هيظهر هنا.</div></div>';
+      app.innerHTML = html;
+      return;
+    }
+
+    html += '<p class="lead">' + (ready === D.chapters.length
+      ? 'كل الشباتر جاهزة.'
+      : (ready ? 'شابتر جاهز من ' + D.chapters.length + '. الباقي بيتجهز واحد ورا التاني.'
+               : 'الشباتر لسه بتتجهز. أول ما ينزل شابتر هيظهر هنا.')) + '</p>' +
       '<ul class="chapters">';
 
     D.chapters.forEach(function (ch) {
-      var sub = '';
-      if (ch.ready) {
-        var ex = get('exam.ethics', null);
-        var pos = get('cards.ethics.pos', 0);
-        if (ex && ex.finished) sub = 'امتحانك: ' + scoreOf(ex) + ' من ' + QS.length;
-        else if (pos > 0) sub = 'واقف عند كارت ' + (pos + 1) + ' من ' + CARDS.length;
-      }
+      var sub = homeSub(ch);
       html += '<li><a class="chap ' + (ch.ready ? 'ready' : 'soon') + '" href="#/' + ch.id + '">' +
         '<div class="body"><div class="nm">' + esc(ch.en) + '</div>' +
         '<div class="ar">' + esc(ch.ar) + '</div>' +
@@ -301,15 +366,35 @@
         '</a></li>';
     });
 
-    html += '</ul>' +
-      '<h2 class="sec">ثبّت التطبيق</h2>' +
-      '<p class="hint">الأندرويد: من قايمة كروم اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».<br>' +
-      'الآيفون: من سفاري، زرار المشاركة ← «إضافة إلى الشاشة الرئيسية».</p>' +
-      '<button class="ghost" id="installBtn" type="button" hidden>ثبّت التطبيق</button>' +
-      '<p class="hint small">التطبيق بيحفظ مكانك في الكروت وإجابات الامتحان على الجهاز ده، وبيشتغل من غير نت بعد أول فتحة.</p>';
-
+    html += '</ul>';
     app.innerHTML = html;
-    wireInstall();
+  }
+
+  /* ---------------- Amadex: question bank ---------------- */
+  function renderAmadex() {
+    setBar('Amadex', true);
+    app.innerHTML = '<div class="chead"><h1>Amadex</h1><span class="ar">بنك الأسئلة</span></div>' +
+      '<div class="soon-box">' +
+      '<div class="big">0</div>' +
+      '<div class="cap">سؤال لسه. بنك الأسئلة بيتجهز.</div>' +
+      '<div style="margin-top:14px">' +
+      '<div class="soon-row"><span class="ic">' + ICONS.check + '</span><span>20 سؤال في اليوم</span><span class="tag">قريبًا</span></div>' +
+      '<div class="soon-row"><span class="ic">' + ICONS.check + '</span><span>5 أسئلة أيام الأربع والخميس والجمعة</span><span class="tag">قريبًا</span></div>' +
+      '<div class="soon-row"><span class="ic">' + ICONS.cards + '</span><span>متابعة الصح والغلط</span><span class="tag">قريبًا</span></div>' +
+      '<div class="soon-row"><span class="ic">' + ICONS.doc + '</span><span>مراجعة السبت للي غلطت فيه</span><span class="tag">قريبًا</span></div>' +
+      '</div></div>' +
+      '<p class="hint">أول ما بنك الأسئلة ينزل، هتلاقيه هنا: تحل الست بتاعت اليوم، وتعرف صح ولا غلط على طول، والسبت بتراجع اللي غلطت فيه.</p>';
+  }
+
+  /* ---------------- Recalls: other files ---------------- */
+  function renderRecalls() {
+    setBar('Recalls', true);
+    app.innerHTML = '<div class="chead"><h1>Recalls</h1><span class="ar">ملفات تانية</span></div>' +
+      '<div class="soon-box">' +
+      '<div class="big">0</div>' +
+      '<div class="cap">ملف لسه. أي ملف تضيفه هيظهر هنا.</div>' +
+      '</div>' +
+      '<p class="hint">مكان لأي ملفات تانية غير الشباتر. لسه فاضي، وأول ما تضيف ملف هتلاقيه هنا.</p>';
   }
 
   /* ---------------- chapter: lesson ---------------- */
@@ -704,6 +789,9 @@
     window.scrollTo(0, 0);
     var p = route();
     if (p.length === 0) { renderHome(); paintDock(); return; }
+    if (p[0] === 'lectures') { renderLectures(); paintDock(); return; }
+    if (p[0] === 'amadex') { renderAmadex(); paintDock(); return; }
+    if (p[0] === 'recalls') { renderRecalls(); paintDock(); return; }
     var ch = D.chapters.filter(function (c) { return c.id === p[0]; })[0];
     if (!ch) { renderNotFound(); paintDock(); return; }
     if (ch.id === 'ethics') {
