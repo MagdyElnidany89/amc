@@ -303,10 +303,7 @@
 
   function installHtml() {
     return '<h2 class="sec">ثبّت التطبيق</h2>' +
-      '<p class="hint">الأندرويد: من قايمة كروم اختار «تثبيت التطبيق» أو «إضافة إلى الشاشة الرئيسية».<br>' +
-      'الآيفون: من سفاري، زرار المشاركة ← «إضافة إلى الشاشة الرئيسية».</p>' +
-      '<button class="ghost" id="installBtn" type="button" hidden>ثبّت التطبيق</button>' +
-      '<p class="hint small">التطبيق بيحفظ مكانك في الكروت وإجابات الامتحان على الجهاز ده، وبيشتغل من غير نت بعد أول فتحة.</p>';
+      '<button class="ghost" id="installBtn" type="button" hidden>ثبّت التطبيق</button>';
   }
 
   function renderHome() {
@@ -317,8 +314,7 @@
       '<ul class="chapters">' +
       sectionCard({
         id: 'lectures', en: 'AMC LECTURES', ar: 'المحاضرات', ready: true,
-        sub: ready ? 'شابتر جاهز من ' + D.chapters.length + '. الباقي بيتجهز واحد ورا التاني.'
-                   : 'الدروس الصوتية والكروت والامتحانات.',
+        sub: ready ? '' : 'الدروس الصوتية والكروت والامتحانات.',
         meta: D.chapters.length + ' شباتر', badge: 'جاهز'
       }) +
       sectionCard({
@@ -357,11 +353,7 @@
       return;
     }
 
-    html += '<p class="lead">' + (ready === D.chapters.length
-      ? 'كل الشباتر جاهزة.'
-      : (ready ? 'شابتر جاهز من ' + D.chapters.length + '. الباقي بيتجهز واحد ورا التاني.'
-               : 'الشباتر لسه بتتجهز. أول ما ينزل شابتر هيظهر هنا.')) + '</p>' +
-      '<ul class="chapters">';
+    html += '<ul class="chapters">';
 
     D.chapters.forEach(function (ch) {
       var sub = homeSub(ch);
@@ -385,14 +377,13 @@
     app.innerHTML = '<div class="chead"><h1>Amadex</h1><span class="ar">بنك الأسئلة</span></div>' +
       '<div class="soon-box">' +
       '<div class="big">0</div>' +
-      '<div class="cap">سؤال لسه. بنك الأسئلة بيتجهز.</div>' +
+
       '<div style="margin-top:14px">' +
       '<div class="soon-row"><span class="ic">' + ICONS.check + '</span><span>20 سؤال في اليوم</span><span class="tag">قريبًا</span></div>' +
       '<div class="soon-row"><span class="ic">' + ICONS.check + '</span><span>5 أسئلة أيام الأربع والخميس والجمعة</span><span class="tag">قريبًا</span></div>' +
       '<div class="soon-row"><span class="ic">' + ICONS.cards + '</span><span>متابعة الصح والغلط</span><span class="tag">قريبًا</span></div>' +
       '<div class="soon-row"><span class="ic">' + ICONS.doc + '</span><span>مراجعة السبت للي غلطت فيه</span><span class="tag">قريبًا</span></div>' +
-      '</div></div>' +
-      '<p class="hint">أول ما بنك الأسئلة ينزل، هتلاقيه هنا: تحل الست بتاعت اليوم، وتعرف صح ولا غلط على طول، والسبت بتراجع اللي غلطت فيه.</p>';
+      '</div></div>';
   }
 
   /* ---------------- Recalls: other files ---------------- */
@@ -401,9 +392,7 @@
     app.innerHTML = '<div class="chead"><h1>Recalls</h1><span class="ar">ملفات تانية</span></div>' +
       '<div class="soon-box">' +
       '<div class="big">0</div>' +
-      '<div class="cap">ملف لسه. أي ملف تضيفه هيظهر هنا.</div>' +
-      '</div>' +
-      '<p class="hint">مكان لأي ملفات تانية غير الشباتر. لسه فاضي، وأول ما تضيف ملف هتلاقيه هنا.</p>';
+      '</div>';
   }
 
   /* ---------------- chapter: lesson ---------------- */
@@ -751,15 +740,14 @@
     app.innerHTML = chapterHead(ch) +
       '<div class="soon-box">' +
       '<div class="big">' + ch.pages + '</div>' +
-      '<div class="cap">صفحة في الشابتر ده، ولسه بيتجهز.</div>' +
+      '<div class="cap">صفحة في الشابتر ده.</div>' +
       '<div style="margin-top:14px">' +
       '<div class="soon-row"><span class="ic">' + ICONS.audio + '</span><span>الدروس الصوتية</span><span class="tag">قريبًا</span></div>' +
       '<div class="soon-row"><span class="ic">' + ICONS.doc + '</span><span>ملخص الفصل</span><span class="tag">قريبًا</span></div>' +
       '<div class="soon-row"><span class="ic">' + ICONS.cards + '</span><span>الكروت</span><span class="tag">قريبًا</span></div>' +
       '<div class="soon-row"><span class="ic">' + ICONS.check + '</span><span>الامتحان</span><span class="tag">قريبًا</span></div>' +
       '</div></div>' +
-      '<p class="hint">الشابتر الجاهز دلوقتي هو <b>Ethics</b>. ابدأ بيه، والباقي هيظهر هنا أول ما يخلص.</p>' +
-      '<a class="primary" href="#/ethics">افتح Ethics</a>';
+      '<a class="primary" href="#/lectures">المحاضرات</a>';
   }
 
   function renderNotFound() {
