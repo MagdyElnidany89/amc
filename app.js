@@ -246,16 +246,25 @@
     else location.hash = hash;
   }
 
+  var SECTIONS = ['lectures', 'amadex', 'recalls'];
+
   function parentHash() {
     var p = route();
+    if (!p.length) return '#/';
     if (p.length > 1) return '#/' + p[0];
-    return '#/';
+    if (SECTIONS.indexOf(p[0]) >= 0) return '#/';
+    return '#/lectures';           // a chapter belongs to AMC LECTURES
   }
 
-  barBack.addEventListener('click', function () { nav(parentHash()); });
+  // The in-app back does exactly what the phone's back gesture does.
+  var navCount = 0;
+  barBack.addEventListener('click', function () {
+    if (navCount > 0) history.back();
+    else nav(parentHash());
+  });
   barHome.addEventListener('click', function () { nav('#/'); });
 
-  window.addEventListener('hashchange', render);
+  window.addEventListener('hashchange', function () { navCount++; render(); });
 
   /* ---------------- shared fragments ---------------- */
   function chapterHead(ch) {
@@ -437,11 +446,11 @@
     return '<h2 class="sec">كمّل الفصل</h2>' +
       '<div class="rows">' +
       '<a class="row" href="#/ethics/summary"><span class="ic">' + ICONS.doc + '</span><span class="rt"><b>ملخص الفصل</b>' +
-      '<span>9 صفحات PDF، عربي</span></span><span class="go">‹</span></a>' +
+      '<span>9 صفحات PDF، عربي</span></span><span class="go">›</span></a>' +
       '<a class="row" href="#/ethics/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>الكروت</b>' +
-      '<span>' + esc(cardsSub) + '</span></span><span class="go">‹</span></a>' +
+      '<span>' + esc(cardsSub) + '</span></span><span class="go">›</span></a>' +
       '<a class="row" href="#/ethics/exam"><span class="ic">' + ICONS.check + '</span><span class="rt"><b>الامتحان</b>' +
-      '<span>' + esc(examSub) + '</span></span><span class="go">‹</span></a>' +
+      '<span>' + esc(examSub) + '</span></span><span class="go">›</span></a>' +
       '</div>';
   }
 
@@ -808,6 +817,18 @@
   }
 
   if (!location.hash) location.replace(location.pathname + location.search + '#/');
+
+  (function seedHistory() {
+    var p = route();
+    if (!p.length) return;
+    var parent = parentHash();
+    if (!parent || parent === location.hash) return;
+    try {
+      history.replaceState(null, '', parent);
+      history.pushState(null, '', '#/' + p.join('/'));
+    } catch (e) {}
+  })();
+
   render();
 
   if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {

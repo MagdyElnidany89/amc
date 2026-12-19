@@ -42,7 +42,7 @@ img{max-width:100%}
 /* ---------- layout ---------- */
 main{max-width:760px; margin:0 auto; padding:16px 15px 24px}
 .hero{margin:10px 0 6px}
-.hero h1{margin:0; font-size:44px; letter-spacing:.06em; color:var(--gold); font-weight:800; direction:ltr; text-align:right}
+.hero h1{margin:0; font-size:44px; letter-spacing:.06em; color:var(--gold); font-weight:800; direction:ltr; text-align:left}
 .hero p{margin:2px 0 0; color:var(--muted); font-size:17px}
 .lead{color:var(--muted); font-size:17px; margin:14px 0 6px}
 h2.sec{font-size:21px; margin:30px 0 4px; font-weight:800}
@@ -61,7 +61,7 @@ h2.sec:first-child{margin-top:8px}
 }
 .chap:active{background:#1c4059}
 .chap .body{min-width:0; flex:1}
-.chap .nm{font-weight:800; font-size:22px; line-height:1.25; direction:ltr; text-align:right}
+.chap .nm{font-weight:800; font-size:22px; line-height:1.25; direction:ltr; text-align:left}
 .chap .ar{color:var(--muted); font-size:16px; margin-top:1px}
 .chap .meta{display:flex; flex-direction:column; align-items:center; gap:6px; flex:0 0 auto}
 .pages{
@@ -76,7 +76,7 @@ h2.sec:first-child{margin-top:8px}
 
 /* ---------- chapter head + tabs ---------- */
 .chead{display:flex; align-items:baseline; gap:10px; flex-wrap:wrap; margin:6px 0 0}
-.chead h1{margin:0; font-size:30px; direction:ltr; text-align:right; font-weight:800}
+.chead h1{margin:0; font-size:30px; direction:ltr; text-align:left; font-weight:800}
 .chead .ar{color:var(--muted); font-size:17px}
 .chead .pages{margin-inline-start:auto}
 .tabs{display:grid; grid-template-columns:repeat(4,1fr); gap:7px; padding:14px 0 4px; margin:0 0 6px}
@@ -206,7 +206,7 @@ h2.sec:first-child{margin-top:8px}
 .why.bad .verdict{color:var(--bad)}
 
 /* ---------- results ---------- */
-.scorebig{font-size:64px; font-weight:800; color:var(--gold); line-height:1.05; direction:ltr; text-align:right; font-variant-numeric:tabular-nums; margin:6px 0 0}
+.scorebig{font-size:64px; font-weight:800; color:var(--gold); line-height:1.05; direction:ltr; text-align:left; font-variant-numeric:tabular-nums; margin:6px 0 0}
 .scorebig span{font-size:24px; color:var(--muted); font-weight:700}
 .scoreline{color:var(--muted); font-size:17px; margin-top:2px}
 .verdictmsg{font-size:20px; font-weight:800; margin:12px 0 0}
@@ -242,7 +242,7 @@ h2.sec:first-child{margin-top:8px}
 
 /* ---------- soon / not found ---------- */
 .soon-box{background:var(--card); border:2px solid var(--line); border-radius:22px; padding:20px; margin:16px 0}
-.soon-box .big{font-size:34px; font-weight:800; color:var(--gold); direction:ltr; text-align:right; font-variant-numeric:tabular-nums; line-height:1.1}
+.soon-box .big{font-size:34px; font-weight:800; color:var(--gold); direction:ltr; text-align:left; font-variant-numeric:tabular-nums; line-height:1.1}
 .soon-box .cap{color:var(--muted); font-size:16px; margin-top:2px}
 .soon-row{display:flex; align-items:center; gap:12px; padding:12px 0; border-top:1.5px solid rgba(255,255,255,.08); color:var(--muted); font-size:17px}
 .soon-row:first-of-type{border-top:0}
@@ -271,3 +271,18 @@ h2.sec:first-child{margin-top:8px}
 .dockbtn{background:var(--gold); color:#12222e; border:0; border-radius:12px; width:46px; height:42px; font-size:16px; font-weight:800; cursor:pointer; flex:0 0 auto}
 
 @media (prefers-reduced-motion:reduce){ *{transition:none !important; animation:none !important} }
+
+/* ---------- left alignment ----------
+   The layout is left to right, so blocks sit flush left. Each line still takes
+   its own direction, so Arabic reads right to left exactly as it does today. */
+.hero p,.lead,.hint,.chap .ar,.chap .sub,.chead .ar,.cap,.soon-row,.soon-box .cap,
+.soon-box .big,.row .rt b,.row .rt span,.ptitle,.psub,.docktitle,.verdictmsg,
+.scoreline,.why,.qtext,.opt,.flash .fq,.flash .fa,.flash .tap,.six .t,.mcard .mq,
+.mcard .ma,.mcard .mw,.cbar span,.scorebig{ text-align:left; }
+
+.hero p,.lead,.hint,.chap .ar,.chap .sub,.chead .ar,.cap,.soon-row,.soon-box .cap,
+.row .rt b,.row .rt span,.ptitle,.psub,.verdictmsg,.scoreline,.why,.qtext,.opt,
+.flash .fq,.flash .fa,.flash .tap,.six .t,.mcard .mq,.mcard .ma,.mcard .mw,
+.pages,.badge,.tab,.primary,.ghost,.docktitle,.cbar span,.times,.resume .rtext{
+  unicode-bidi:plaintext;
+}
