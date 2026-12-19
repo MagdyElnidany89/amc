@@ -309,7 +309,7 @@
   function renderHome() {
     setBar('AMC', false);
     var ready = readyCount();
-    var html = '<div class="hero"><h1>AMC</h1><p>المعلم الخصوصي · مراجعة الشباتر</p></div>' +
+    var html = '<div class="hero"><h1>AMC</h1></div>' +
       '<p class="lead">ابدأ من هنا.</p>' +
       '<ul class="chapters">' +
       sectionCard({
