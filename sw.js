@@ -1,6 +1,6 @@
 /* AMC — app shell cache: network first, cache only when the network fails.
    Audio and the PDF stay on the network (range requests). */
-var CACHE = 'amc-v14';
+var CACHE = 'amc-v15';
 var PREFIX = 'amc-';
 
 var SHELL = [
