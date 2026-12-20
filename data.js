@@ -68,9 +68,9 @@ window.AMC_DATA = {
     "id": "p1",
     "title": "الجزء الأول",
     "desc": "الأوتونومي، مين ياخد القرار، الكونسنت والقاصرين",
-    "src": "audio/ethics-ch1-part1.mp3",
-    "dur": "20:12",
-    "seconds": 1211.86
+    "src": "audio/ethics-ch1-part1.mp3?v=21",
+    "dur": "20:21",
+    "seconds": 1221.28
    },
    {
     "id": "p2",
