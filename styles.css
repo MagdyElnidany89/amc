@@ -219,6 +219,7 @@ h3.sec.part{font-size:18px; margin:26px 0 2px; font-weight:800; color:var(--txt)
 .why{
   background:var(--bg2); border-inline-start:6px solid var(--gold); border-radius:12px;
   padding:12px 14px; margin:14px 0 0; font-size:17px; line-height:1.7; unicode-bidi:plaintext;
+  white-space:pre-line;
 }
 .why .verdict{font-weight:800; display:block; margin-bottom:4px}
 .why.good{border-inline-start-color:var(--ok)}
@@ -238,7 +239,7 @@ h3.sec.part{font-size:18px; margin:26px 0 2px; font-weight:800; color:var(--txt)
 .mcard .ma{font-size:16px; margin-top:8px; line-height:1.6; unicode-bidi:plaintext}
 .mcard .ma.you{color:#ffb3b3}
 .mcard .ma.right{color:#9ee8bd}
-.mcard .mw{font-size:16px; color:var(--muted); margin-top:8px; line-height:1.65; unicode-bidi:plaintext}
+.mcard .mw{font-size:16px; color:var(--muted); margin-top:8px; line-height:1.65; unicode-bidi:plaintext; white-space:pre-line}
 .primary{
   display:block; width:100%; text-align:center; text-decoration:none; background:var(--gold);
   color:#12222e; border:2px solid var(--gold); border-radius:16px; padding:14px;
