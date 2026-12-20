@@ -324,8 +324,8 @@
         meta: D.chapters.length + ' شباتر', badge: 'جاهز'
       }) +
       sectionCard({
-        id: 'amadex', en: 'Amadex', ar: 'بنك الأسئلة', ready: false,
-        sub: '20 سؤال في اليوم، ومراجعة السبت.', meta: '0 سؤال', badge: 'قريبًا'
+        id: 'amadex', en: 'Amadex', ar: 'بنك الأسئلة', ready: true,
+        sub: '', meta: amadexBank().length + ' سؤال', badge: 'جاهز'
       }) +
       sectionCard({
         id: 'recalls', en: 'Recalls', ar: 'ملفات تانية', ready: false,
@@ -378,19 +378,305 @@
     app.innerHTML = html;
   }
 
-  /* ---------------- Amadex: question bank ---------------- */
+  /* ---------------- Amadex: the daily question set ---------------- */
+  function two(n) { return (n < 10 ? '0' : '') + n; }
+  function nowDate() { return new Date(); }
+  function dayKey(d) {
+    var t = d || nowDate();
+    return t.getFullYear() + '-' + two(t.getMonth() + 1) + '-' + two(t.getDate());
+  }
+  function isLightDay() { var w = nowDate().getDay(); return w === 3 || w === 4 || w === 5; }
+  function isSaturday() { return nowDate().getDay() === 6; }
+  function dailyTarget() { return isLightDay() ? 5 : 20; }
+  function has(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
+
+  // The bank is every question the app already has, chapter by chapter. When a
+  // dedicated Amadex set arrives it goes in data.js as amadex.questions and wins.
+  function amadexBank() {
+    if (D.amadex && D.amadex.questions && D.amadex.questions.length) {
+      return D.amadex.questions.map(function (q, i) {
+        return {
+          id: 'a:' + (q.id != null ? q.id : i), chapter: q.chapter || '',
+          question: q.question, options: q.options, correct: q.correct, why: q.why
+        };
+      });
+    }
+    var out = [];
+    ALL.forEach(function (ch) {
+      ch.exam.forEach(function (q) {
+        out.push({
+          id: ch.id + ':' + q.id, chapter: ch.id,
+          question: q.question, options: q.options, correct: q.correct, why: q.why
+        });
+      });
+    });
+    return out;
+  }
+  function bankQ(list, id) { for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i]; return null; }
+  // Some question sets repeat the right answer as the whole explanation; drop it
+  // there so the card does not say the same thing twice.
+  function whyText(q) {
+    var w = String(q.why == null ? '' : q.why).trim();
+    var rest = w.replace(/^الإجابة الصح:\s*/, '').replace(/[.،]\s*$/, '').trim();
+    var right = String(q.options[q.correct] == null ? '' : q.options[q.correct]).replace(/[.،]\s*$/, '').trim();
+    if (rest && rest === right) return '';
+    return w;
+  }
+  function shuffled(a) {
+    var x = a.slice();
+    for (var i = x.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = x[i]; x[i] = x[j]; x[j] = t;
+    }
+    return x;
+  }
+
+  function amadexState() {
+    var s = get('amadex', null);
+    if (!s || typeof s !== 'object') s = {};
+    if (!s.answered || typeof s.answered !== 'object') s.answered = {};
+    if (!s.sets || typeof s.sets !== 'object') s.sets = {};
+    return s;
+  }
+  function saveAmadex(s) {
+    var keys = Object.keys(s.sets).sort();
+    while (keys.length > 30) { delete s.sets[keys.shift()]; }
+    set('amadex', s);
+  }
+
+  function weekStart() {
+    var t = nowDate();
+    return new Date(t.getFullYear(), t.getMonth(), t.getDate() - 7).getTime();
+  }
+  function wrongThisWeek(s, list) {
+    var from = weekStart();
+    var out = [];
+    list.forEach(function (q) {
+      var a = s.answered[q.id];
+      if (a && a.ok === false && (a.ts || 0) >= from) out.push({ q: q, a: a });
+    });
+    out.sort(function (x, y) { return (y.a.ts || 0) - (x.a.ts || 0); });
+    return out;
+  }
+
+  function todaySet(s, list) {
+    var key = dayKey();
+    var st = s.sets[key];
+    if (st && st.ids && st.ids.length) return st;
+    var need = dailyTarget();
+    var pool = list.filter(function (q) { return !s.answered[q.id]; });
+    if (!pool.length) { s.answered = {}; pool = list.slice(); }
+    var picked = shuffled(pool).slice(0, need);
+    if (picked.length < need) {
+      var extra = list.filter(function (q) { return picked.indexOf(q) < 0; });
+      extra.sort(function (a, b) {
+        return ((s.answered[a.id] || {}).ts || 0) - ((s.answered[b.id] || {}).ts || 0);
+      });
+      picked = picked.concat(extra.slice(0, need - picked.length));
+    }
+    st = { ids: picked.map(function (q) { return q.id; }), index: 0, answers: {} };
+    s.sets[key] = st;
+    saveAmadex(s);
+    return st;
+  }
+
+  function setDone(st) {
+    var n = 0;
+    st.ids.forEach(function (id) { if (has(st.answers, id)) n++; });
+    return n;
+  }
+  function setScore(st, list) {
+    var c = 0;
+    st.ids.forEach(function (id) {
+      var q = bankQ(list, id);
+      if (q && st.answers[id] === q.correct) c++;
+    });
+    return c;
+  }
+
   function renderAmadex() {
     setBar('Amadex', true);
-    app.innerHTML = '<div class="chead"><h1>Amadex</h1><span class="ar">بنك الأسئلة</span></div>' +
-      '<div class="soon-box">' +
-      '<div class="big">0</div>' +
+    var list = amadexBank();
+    var s = amadexState();
+    var html = '<div class="chead"><h1>Amadex</h1><span class="ar">بنك الأسئلة</span>' +
+      '<span class="pages">' + list.length + ' سؤال</span></div>';
 
-      '<div style="margin-top:14px">' +
-      '<div class="soon-row"><span class="ic">' + ICONS.check + '</span><span>20 سؤال في اليوم</span><span class="tag">قريبًا</span></div>' +
-      '<div class="soon-row"><span class="ic">' + ICONS.check + '</span><span>5 أسئلة أيام الأربع والخميس والجمعة</span><span class="tag">قريبًا</span></div>' +
-      '<div class="soon-row"><span class="ic">' + ICONS.cards + '</span><span>متابعة الصح والغلط</span><span class="tag">قريبًا</span></div>' +
-      '<div class="soon-row"><span class="ic">' + ICONS.doc + '</span><span>مراجعة السبت للي غلطت فيه</span><span class="tag">قريبًا</span></div>' +
-      '</div></div>';
+    if (isSaturday()) {
+      var wrong = wrongThisWeek(s, list);
+      html += '<div class="soon-box"><div class="big">' + wrong.length + '</div>' +
+        '<div class="cap">' + (wrong.length ? 'سؤال غلطت فيهم الأسبوع ده.' : 'مفيش غلطات الأسبوع ده.') + '</div></div>' +
+        '<a class="primary" href="#/amadex/review">افتح مراجعة السبت</a>';
+      app.innerHTML = html;
+      return;
+    }
+
+    var st = todaySet(s, list);
+    var total = st.ids.length;
+    var done = setDone(st);
+    var left = total - done;
+    var score = setScore(st, list);
+    html += '<div class="soon-box"><div class="big">' + left + '</div>' +
+      '<div class="cap">' + (left ? 'فاضل النهاردة ' + left + ' سؤال من ' + total + '.' : 'خلصت النهاردة: ' + score + ' من ' + total + '.') + '</div></div>' +
+      '<a class="primary" href="#/amadex/today">' +
+      (done === 0 ? 'ابدأ أسئلة النهاردة' : (left ? 'كمّل النهاردة' : 'شوف نتيجتك')) + '</a>';
+    app.innerHTML = html;
+  }
+
+  function renderAmadexRun(kind) {
+    var list = amadexBank();
+    var s = amadexState();
+    var st;
+    if (kind === 'today') {
+      st = todaySet(s, list);
+    } else {
+      if (!s.review || s.review.day !== dayKey()) {
+        var ids = wrongThisWeek(s, list).map(function (w) { return w.q.id; });
+        s.review = { day: dayKey(), ids: ids, index: 0, answers: {} };
+        saveAmadex(s);
+      }
+      st = s.review;
+    }
+    var total = st.ids.length;
+    if (!total) {
+      setBar(kind === 'today' ? 'Amadex · النهاردة' : 'مراجعة السبت', true);
+      app.innerHTML = '<div class="soon-box"><div class="cap">' +
+        (kind === 'today' ? 'مفيش أسئلة في البنك لسه.' : 'مفيش أسئلة غلطت فيها الأسبوع ده.') +
+        '</div></div>' + '<a class="primary" href="#/amadex">ارجع للـ Amadex</a>';
+      return;
+    }
+    if (setDone(st) >= total) { renderAmadexDone(st, list, s, kind); return; }
+
+    setBar(kind === 'today' ? 'Amadex · النهاردة' : 'Amadex · المراجعة', true);
+    st.index = clamp(st.index || 0, 0, total - 1);
+    while (st.index < total - 1 && has(st.answers, st.ids[st.index])) st.index++;
+
+    app.innerHTML = '<div class="cbar"><span id="qpos"></span><b id="qscore"></b></div>' +
+      '<div class="cprog"><i id="eprog"></i></div>' +
+      '<div id="qbody"></div>' +
+      '<div class="nav2"><button class="navbtn" id="prev" type="button">السابق</button>' +
+      '<button class="navbtn gold" id="next" type="button">التالي</button></div>';
+
+    var body = document.getElementById('qbody');
+    var qpos = document.getElementById('qpos');
+    var qscore = document.getElementById('qscore');
+    var eprog = document.getElementById('eprog');
+    var prev = document.getElementById('prev');
+    var next = document.getElementById('next');
+
+    function draw() {
+      var q = bankQ(list, st.ids[st.index]);
+      var answered = has(st.answers, q.id);
+      var picked = answered ? st.answers[q.id] : -1;
+      var opts = q.options.map(function (o, k) {
+        var cls = 'opt', mark = '';
+        if (answered) {
+          if (k === q.correct) { cls += ' ok'; mark = ' ✓'; }
+          else if (k === picked) { cls += ' bad'; mark = ' ✕'; }
+        }
+        return '<button class="' + cls + '" type="button" data-k="' + k + '"' +
+          (answered ? ' disabled' : '') + '>' + esc(o) + '<span class="mk">' + mark + '</span></button>';
+      }).join('');
+
+      var why = '';
+      if (answered) {
+        var right = picked === q.correct;
+        var w = whyText(q);
+        why = '<div class="why ' + (right ? 'good' : 'bad') + '">' +
+          '<span class="verdict">' + (right ? 'صح' : 'غلط — الصح: ' + esc(q.options[q.correct])) + '</span>' +
+          (w ? esc(w) : '') + '</div>';
+      }
+
+      body.innerHTML = '<div class="qtext">' + esc(q.question) + '</div>' + opts + why;
+      qpos.textContent = 'سؤال ' + (st.index + 1) + ' من ' + total;
+      qscore.textContent = 'نتيجتك: ' + setScore(st, list);
+      eprog.style.width = (((st.index + (answered ? 1 : 0)) / total) * 100) + '%';
+      prev.disabled = st.index === 0;
+      next.disabled = !answered;
+      next.textContent = (st.index === total - 1) ? 'النتيجة' : 'التالي';
+
+      Array.prototype.forEach.call(body.querySelectorAll('.opt'), function (b) {
+        b.addEventListener('click', function () {
+          var k = parseInt(b.getAttribute('data-k'), 10);
+          if (has(st.answers, q.id)) return;
+          st.answers[q.id] = k;
+          s.answered[q.id] = { ok: k === q.correct, ts: Date.now(), day: dayKey(), pick: k };
+          saveAmadex(s);
+          draw();
+        });
+      });
+    }
+
+    prev.addEventListener('click', function () {
+      if (st.index > 0) { st.index--; saveAmadex(s); draw(); }
+    });
+    next.addEventListener('click', function () {
+      var q = bankQ(list, st.ids[st.index]);
+      if (!has(st.answers, q.id)) return;
+      if (st.index === total - 1) { saveAmadex(s); renderAmadexDone(st, list, s, kind); }
+      else { st.index++; saveAmadex(s); draw(); }
+    });
+
+    draw();
+  }
+
+  function renderAmadexDone(st, list, s, kind) {
+    setBar(kind === 'today' ? 'Amadex · النتيجة' : 'Amadex · نتيجة المراجعة', true);
+    var total = st.ids.length;
+    var correct = setScore(st, list);
+    var pct = Math.round((correct / total) * 100);
+    var missed = st.ids.filter(function (id) {
+      var q = bankQ(list, id);
+      return q && st.answers[id] !== q.correct;
+    });
+    var msg = pct === 100 ? 'كلهم صح.'
+      : pct >= 85 ? 'ممتاز. راجع اللي فاتك بس.'
+      : pct >= 60 ? 'كويس. اللي فاتك محتاج مراجعة سريعة.'
+      : 'راجع اللي غلطت فيه، وبعدها أعد الأسئلة دي.';
+
+    var html = '<div class="scorebig">' + correct + ' <span>من ' + total + '</span></div>' +
+      '<div class="scoreline">' + pct + '% · ' + (total - missed.length) + ' صح، ' + missed.length + ' غلط</div>' +
+      '<div class="verdictmsg">' + esc(msg) + '</div>';
+
+    if (missed.length) {
+      html += '<div class="missed"><h3>اللي فاتك</h3>' + missed.map(function (id) {
+        var q = bankQ(list, id);
+        var picked = st.answers[id];
+        return '<div class="mcard">' +
+          '<div class="mq">' + esc(q.question) + '</div>' +
+          '<div class="ma you">إجابتك: ' + esc(q.options[picked] || '—') + '</div>' +
+          '<div class="ma right">الصح: ' + esc(q.options[q.correct]) + '</div>' +
+          (whyText(q) ? '<div class="mw">' + esc(whyText(q)) + '</div>' : '') +
+          '</div>';
+      }).join('') + '</div>';
+    }
+
+    html += '<a class="primary" href="#/amadex">ارجع للـ Amadex</a>';
+    app.innerHTML = html;
+  }
+
+  function renderAmadexReview() {
+    setBar('مراجعة السبت', true);
+    var list = amadexBank();
+    var s = amadexState();
+    var wrong = wrongThisWeek(s, list);
+    var html = '<div class="chead"><h1>مراجعة السبت</h1><span class="ar">اللي غلطت فيه</span>' +
+      '<span class="pages">' + wrong.length + ' سؤال</span></div>';
+    if (!wrong.length) {
+      app.innerHTML = html + '<div class="soon-box"><div class="cap">مفيش أسئلة غلطت فيها الأسبوع ده.</div></div>' +
+        '<a class="primary" href="#/amadex">ارجع للـ Amadex</a>';
+      return;
+    }
+    html += '<a class="primary" href="#/amadex/review/run">أعد الأسئلة دي</a>' +
+      '<div class="missed">' + wrong.map(function (w) {
+        var q = w.q;
+        return '<div class="mcard">' +
+          '<div class="mq">' + esc(q.question) + '</div>' +
+          '<div class="ma you">إجابتك: ' + esc(q.options[w.a.pick] || '—') + '</div>' +
+          '<div class="ma right">الصح: ' + esc(q.options[q.correct]) + '</div>' +
+          (whyText(q) ? '<div class="mw">' + esc(whyText(q)) + '</div>' : '') +
+          '</div>';
+      }).join('') + '</div>';
+    app.innerHTML = html;
   }
 
   /* ---------------- Recalls: other files ---------------- */
@@ -802,7 +1088,15 @@
     var p = route();
     if (p.length === 0) { renderHome(); paintDock(); return; }
     if (p[0] === 'lectures') { renderLectures(); paintDock(); return; }
-    if (p[0] === 'amadex') { renderAmadex(); paintDock(); return; }
+    if (p[0] === 'amadex') {
+      if (p[1] === 'today') { renderAmadexRun('today'); paintDock(); return; }
+      if (p[1] === 'review') {
+        if (p[2] === 'run') renderAmadexRun('review');
+        else renderAmadexReview();
+        paintDock(); return;
+      }
+      renderAmadex(); paintDock(); return;
+    }
     if (p[0] === 'recalls') { renderRecalls(); paintDock(); return; }
     var ch = D.chapters.filter(function (c) { return c.id === p[0]; })[0];
     if (!ch) { renderNotFound(); paintDock(); return; }

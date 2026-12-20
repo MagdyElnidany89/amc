@@ -21,6 +21,11 @@ no dependencies: plain HTML, CSS and JavaScript.
   - 50 flashcards, a 49-question exam, and the 13-page summary PDF with thumbnails.
 - Every ready chapter keeps its own cards position, exam answers and audio positions,
   so the two chapters do not overwrite each other.
+- Amadex: a daily question set drawn from the question bank. 20 questions a day,
+  5 on Wednesday, Thursday and Friday, one at a time with instant right/wrong and the
+  explanation, a score at the end, and on Saturday a review of everything missed in
+  the past week that can be redone. It reads `amadex.questions` in `data.js` when that
+  block exists, and otherwise draws from the chapters' own exam questions.
 
 ## Files
 
@@ -50,6 +55,8 @@ prefix:
   from the first version, so nothing he already had is lost)
 - `amc.v1.audio.psychiatry.p1` … `p8` — Psychiatry lesson positions
 - `amc.v1.rate` — the playback speed he last chose
+- `amc.v1.amadex` — the daily set, which questions he has answered, and the Saturday
+  review state
 
 It is per device and per browser: a phone and a laptop keep separate progress, and
 clearing site data clears it.
