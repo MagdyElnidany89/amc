@@ -33,6 +33,12 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  function bid(s) {
+    s = String(s == null ? '' : s);
+    var t = s.replace(/^\s+/, '');
+    return (/[\u0600-\u06FF]/.test(s) && !/^[\u0600-\u06FF]/.test(t)) ? '\u200F' + s : s;
+  }
+  function escT(s) { return esc(bid(s)); }
   function fmt(t) {
     if (!isFinite(t) || t < 0) t = 0;
     var m = Math.floor(t / 60), s = Math.floor(t % 60);
@@ -283,8 +289,8 @@
 
   /* ---------------- shared fragments ---------------- */
   function chapterHead(ch) {
-    return '<div class="chead"><h1>' + esc(ch.en) + '</h1>' +
-      '<span class="ar">' + esc(ch.ar) + '</span>' +
+    return '<div class="chead"><h1>' + escT(ch.en) + '</h1>' +
+      '<span class="ar">' + escT(ch.ar) + '</span>' +
       '<span class="pages">' + ch.pages + ' صفحة</span></div>';
   }
 
@@ -307,12 +313,12 @@
 
   function sectionCard(s) {
     return '<li><a class="chap ' + (s.ready ? 'ready' : 'soon') + '" href="#/' + s.id + '">' +
-      '<div class="body"><div class="nm">' + esc(s.en) + '</div>' +
-      '<div class="ar">' + esc(s.ar) + '</div>' +
-      (s.sub ? '<div class="sub">' + esc(s.sub) + '</div>' : '') +
+      '<div class="body"><div class="nm">' + escT(s.en) + '</div>' +
+      '<div class="ar">' + escT(s.ar) + '</div>' +
+      (s.sub ? '<div class="sub">' + escT(s.sub) + '</div>' : '') +
       '</div>' +
-      '<div class="meta"><span class="pages">' + esc(s.meta) + '</span>' +
-      '<span class="badge">' + esc(s.badge) + '</span></div>' +
+      '<div class="meta"><span class="pages">' + escT(s.meta) + '</span>' +
+      '<span class="badge">' + escT(s.badge) + '</span></div>' +
       '</a></li>';
   }
 
@@ -369,9 +375,9 @@
     D.chapters.forEach(function (ch) {
       var sub = homeSub(ch);
       html += '<li><a class="chap ' + (ch.ready ? 'ready' : 'soon') + '" href="#/' + ch.id + '">' +
-        '<div class="body"><div class="nm">' + esc(ch.en) + '</div>' +
-        '<div class="ar">' + esc(ch.ar) + '</div>' +
-        (sub ? '<div class="sub">' + esc(sub) + '</div>' : '') +
+        '<div class="body"><div class="nm">' + escT(ch.en) + '</div>' +
+        '<div class="ar">' + escT(ch.ar) + '</div>' +
+        (sub ? '<div class="sub">' + escT(sub) + '</div>' : '') +
         '</div>' +
         '<div class="meta"><span class="pages">' + ch.pages + ' صفحة</span>' +
         '<span class="badge">' + (ch.ready ? 'جاهز' : 'قريبًا') + '</span></div>' +
@@ -578,7 +584,7 @@
           else if (k === picked) { cls += ' bad'; mark = ' ✕'; }
         }
         return '<button class="' + cls + '" type="button" data-k="' + k + '"' +
-          (answered ? ' disabled' : '') + '>' + esc(o) + '<span class="mk">' + mark + '</span></button>';
+          (answered ? ' disabled' : '') + '>' + escT(o) + '<span class="mk">' + mark + '</span></button>';
       }).join('');
 
       var why = '';
@@ -586,11 +592,11 @@
         var right = picked === q.correct;
         var w = whyText(q);
         why = '<div class="why ' + (right ? 'good' : 'bad') + '">' +
-          '<span class="verdict">' + (right ? 'صح' : 'غلط — الصح: ' + esc(q.options[q.correct])) + '</span>' +
-          (w ? esc(w) : '') + '</div>';
+          '<span class="verdict">' + (right ? 'صح' : 'غلط — الصح: ' + escT(q.options[q.correct])) + '</span>' +
+          (w ? escT(w) : '') + '</div>';
       }
 
-      body.innerHTML = '<div class="qtext">' + esc(q.question) + '</div>' + opts + why;
+      body.innerHTML = '<div class="qtext">' + escT(q.question) + '</div>' + opts + why;
       qpos.textContent = 'سؤال ' + (st.index + 1) + ' من ' + total;
       qscore.textContent = 'نتيجتك: ' + setScore(st, list);
       eprog.style.width = (((st.index + (answered ? 1 : 0)) / total) * 100) + '%';
@@ -639,17 +645,17 @@
 
     var html = '<div class="scorebig">' + correct + ' <span>من ' + total + '</span></div>' +
       '<div class="scoreline">' + pct + '% · ' + (total - missed.length) + ' صح، ' + missed.length + ' غلط</div>' +
-      '<div class="verdictmsg">' + esc(msg) + '</div>';
+      '<div class="verdictmsg">' + escT(msg) + '</div>';
 
     if (missed.length) {
       html += '<div class="missed"><h3>اللي فاتك</h3>' + missed.map(function (id) {
         var q = bankQ(list, id);
         var picked = st.answers[id];
         return '<div class="mcard">' +
-          '<div class="mq">' + esc(q.question) + '</div>' +
-          '<div class="ma you">إجابتك: ' + esc(q.options[picked] || '—') + '</div>' +
-          '<div class="ma right">الصح: ' + esc(q.options[q.correct]) + '</div>' +
-          (whyText(q) ? '<div class="mw">' + esc(whyText(q)) + '</div>' : '') +
+          '<div class="mq">' + escT(q.question) + '</div>' +
+          '<div class="ma you">إجابتك: ' + escT(q.options[picked] || '—') + '</div>' +
+          '<div class="ma right">الصح: ' + escT(q.options[q.correct]) + '</div>' +
+          (whyText(q) ? '<div class="mw">' + escT(whyText(q)) + '</div>' : '') +
           '</div>';
       }).join('') + '</div>';
     }
@@ -674,10 +680,10 @@
       '<div class="missed">' + wrong.map(function (w) {
         var q = w.q;
         return '<div class="mcard">' +
-          '<div class="mq">' + esc(q.question) + '</div>' +
-          '<div class="ma you">إجابتك: ' + esc(q.options[w.a.pick] || '—') + '</div>' +
-          '<div class="ma right">الصح: ' + esc(q.options[q.correct]) + '</div>' +
-          (whyText(q) ? '<div class="mw">' + esc(whyText(q)) + '</div>' : '') +
+          '<div class="mq">' + escT(q.question) + '</div>' +
+          '<div class="ma you">إجابتك: ' + escT(q.options[w.a.pick] || '—') + '</div>' +
+          '<div class="ma right">الصح: ' + escT(q.options[q.correct]) + '</div>' +
+          (whyText(q) ? '<div class="mw">' + escT(whyText(q)) + '</div>' : '') +
           '</div>';
       }).join('') + '</div>';
     app.innerHTML = html;
@@ -698,13 +704,13 @@
       return '<button class="spd" type="button" data-rate="' + r + '" aria-pressed="' + (r === rate) + '">' + r + '×</button>';
     }).join('');
     return '<section class="player" data-pid="' + l.id + '">' +
-      '<div class="phead"><div><div class="ptitle">' + esc(l.title) + '</div>' +
-      '<div class="psub">' + esc(l.desc) + '</div></div>' +
-      '<div class="pdur">' + esc(l.dur) + '</div></div>' +
+      '<div class="phead"><div><div class="ptitle">' + escT(l.title) + '</div>' +
+      '<div class="psub">' + escT(l.desc) + '</div></div>' +
+      '<div class="pdur">' + escT(l.dur) + '</div></div>' +
       '<div class="seek" role="slider" tabindex="0" aria-label="مقدّم التشغيل — ' + esc(l.title) + '" ' +
       'aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">' +
       '<div class="track"><div class="fill"></div><div class="knob"></div></div></div>' +
-      '<div class="times"><span class="tcur">0:00</span><span class="tdur">' + esc(l.dur) + '</span></div>' +
+      '<div class="times"><span class="tcur">0:00</span><span class="tdur">' + escT(l.dur) + '</span></div>' +
       '<div class="controls">' +
       '<button class="cbtn" type="button" data-act="back" aria-label="ارجع 20 ثانية">−20</button>' +
       '<button class="cbtn play" type="button" data-act="toggle" aria-label="تشغيل">▶</button>' +
@@ -721,9 +727,9 @@
     var as = lesson ? lesson.sixa : null;
     return '<ol class="six">' + qs.map(function (q, i) {
       var ans = (as && as[i])
-        ? '<details class="ans"><summary>الإجابة</summary><div class="atxt">' + esc(as[i]) + '</div></details>'
+        ? '<details class="ans"><summary>الإجابة</summary><div class="atxt">' + escT(as[i]) + '</div></details>'
         : '';
-      return '<li><span class="n">' + (i + 1) + '</span><span class="t">' + esc(q) + ans + '</span></li>';
+      return '<li><span class="n">' + (i + 1) + '</span><span class="t">' + escT(q) + ans + '</span></li>';
     }).join('') + '</ol>';
   }
 
@@ -736,7 +742,7 @@
   function partTextHtml(lesson) {
     if (!lesson.text) return '';
     return '<details class="ptext"><summary>نص الجزء</summary>' +
-      '<div class="ptxt">' + esc(lesson.text) + '</div></details>';
+      '<div class="ptxt">' + escT(lesson.text) + '</div></details>';
   }
 
   function partSixHtml(lesson) {
@@ -757,9 +763,9 @@
       '<a class="row" href="#/' + ch.id + '/summary"><span class="ic">' + ICONS.doc + '</span><span class="rt"><b>ملخص الفصل</b>' +
       '<span>' + d.summary.pages + ' صفحات PDF، عربي</span></span><span class="go">›</span></a>' +
       '<a class="row" href="#/' + ch.id + '/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>الكروت</b>' +
-      '<span>' + esc(cardsSub) + '</span></span><span class="go">›</span></a>' +
+      '<span>' + escT(cardsSub) + '</span></span><span class="go">›</span></a>' +
       '<a class="row" href="#/' + ch.id + '/exam"><span class="ic">' + ICONS.check + '</span><span class="rt"><b>الامتحان</b>' +
-      '<span>' + esc(examSub) + '</span></span><span class="go">›</span></a>' +
+      '<span>' + escT(examSub) + '</span></span><span class="go">›</span></a>' +
       '</div>';
   }
 
@@ -880,9 +886,9 @@
 
     function draw() {
       var c = CARDS[i];
-      flash.innerHTML = '<div class="fq">' + esc(c.front) + '</div>' +
+      flash.innerHTML = '<div class="fq">' + escT(c.front) + '</div>' +
         (revealed
-          ? '<div class="fa">' + esc(c.back) + '</div>'
+          ? '<div class="fa">' + escT(c.back) + '</div>'
           : '<div class="tap">اضغط على الكارت للإجابة</div>');
       pos.textContent = 'كارت ' + (i + 1) + ' من ' + n;
       pct.textContent = Math.round(((i + 1) / n) * 100) + '%';
@@ -965,18 +971,18 @@
           else if (k === picked) { cls += ' bad'; mark = ' ✕'; }
         }
         return '<button class="' + cls + '" type="button" data-k="' + k + '"' +
-          (answered ? ' disabled' : '') + '>' + esc(o) + '<span class="mk">' + mark + '</span></button>';
+          (answered ? ' disabled' : '') + '>' + escT(o) + '<span class="mk">' + mark + '</span></button>';
       }).join('');
 
       var why = '';
       if (answered) {
         var right = picked === q.correct;
         why = '<div class="why ' + (right ? 'good' : 'bad') + '">' +
-          '<span class="verdict">' + (right ? 'صح' : 'غلط — الصح: ' + esc(q.options[q.correct])) + '</span>' +
-          esc(q.why) + '</div>';
+          '<span class="verdict">' + (right ? 'صح' : 'غلط — الصح: ' + escT(q.options[q.correct])) + '</span>' +
+          escT(q.why) + '</div>';
       }
 
-      body.innerHTML = '<div class="qtext">' + esc(q.question) + '</div>' + opts + why;
+      body.innerHTML = '<div class="qtext">' + escT(q.question) + '</div>' + opts + why;
       qpos.textContent = 'سؤال ' + (s.index + 1) + ' من ' + n;
       qscore.textContent = 'نتيجتك: ' + scoreOf(d, s);
       eprog.style.width = (((s.index + (answered ? 1 : 0)) / n) * 100) + '%';
@@ -1025,17 +1031,17 @@
     var html = tabsHtml(ch, 'exam') +
       '<div class="scorebig">' + correct + ' <span>من ' + n + '</span></div>' +
       '<div class="scoreline">' + pct + '% · ' + (n - missed.length) + ' صح، ' + missed.length + ' غلط</div>' +
-      '<div class="verdictmsg">' + esc(msg) + '</div>';
+      '<div class="verdictmsg">' + escT(msg) + '</div>';
 
     if (missed.length) {
       html += '<div class="missed"><h3>اللي فاتك</h3>';
       missed.forEach(function (q) {
         var picked = s.answers[q.id];
         html += '<div class="mcard">' +
-          '<div class="mq">' + esc(q.question) + '</div>' +
-          '<div class="ma you">إجابتك: ' + esc(q.options[picked] || '—') + '</div>' +
-          '<div class="ma right">الصح: ' + esc(q.options[q.correct]) + '</div>' +
-          '<div class="mw">' + esc(q.why) + '</div>' +
+          '<div class="mq">' + escT(q.question) + '</div>' +
+          '<div class="ma you">إجابتك: ' + escT(q.options[picked] || '—') + '</div>' +
+          '<div class="ma right">الصح: ' + escT(q.options[q.correct]) + '</div>' +
+          '<div class="mw">' + escT(q.why) + '</div>' +
           '</div>';
       });
       html += '</div>';

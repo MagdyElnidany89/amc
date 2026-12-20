@@ -243,7 +243,7 @@ window.AMC_DATA = {
    {
     "id": 31,
     "front": "أول خطوة لو شكيت في إساءة لطفل؟",
-    "back": "Photography، لأن الإصابات بتختفي بسرعة؛ وبعدها admission و report و STD search."
+    "back": "الترتيب: فحص كامل، ثم Photography لأن الإصابات بتختفي بسرعة، ثم report و admission و STD search."
    },
    {
     "id": 32,
