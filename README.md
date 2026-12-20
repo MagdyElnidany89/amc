@@ -18,7 +18,9 @@ no dependencies: plain HTML, CSS and JavaScript.
 - Psychiatry (chapter 2, Psychiatry): ready, built the same way.
   - eight lesson parts as audio players, same controls and the same saved position;
   - the six questions each part ends on, with the model answer behind a tap;
-  - 50 flashcards, a 49-question exam, and the 13-page summary PDF with thumbnails.
+  - 50 flashcards, a 49-question exam, and the 14-page summary PDF with thumbnails.
+- The five Arabic chapters (ethics, psychiatry, pediatrics, biostatistics, gynae) carry the
+  English name of every disease and condition beside the Arabic one in their summaries.
 - Every ready chapter keeps its own cards position, exam answers and audio positions,
   so the two chapters do not overwrite each other.
 - Amadex: a daily question set drawn from the question bank. 20 questions a day,
@@ -38,8 +40,11 @@ no dependencies: plain HTML, CSS and JavaScript.
     sw.js                         service worker: caches the shell for offline use
     icons/                        icon-192, icon-512, apple-touch-icon, favicon
     audio/                        ethics-ch1-part1/2.mp3, psych-ch2-part1..8.mp3
-    summary/                      amc-ch1-summary.pdf + amc-ch2-summary.pdf
-                                  pages/ (9 ethics page images), psych/ (13 page images)
+    summary/                      one summary PDF per chapter: amc-ch1-summary (ethics),
+                                  amc-ch2-summary (psych), amc-ch4-summary (oph),
+                                  amc-ch7-summary (peds), biostat-summary, amc-gynae-summary
+                                  pages/ (9 ethics + 7 biostat page images), psych/ (14),
+                                  oph/ (6), peds/ (6), gynae/ (5)
 
 Total size is about 80 MB, almost all of it the ten audio files. GitHub Pages allows
 1 GB per site and 100 MB per file, so this fits with room to spare.
