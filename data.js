@@ -87,7 +87,7 @@ window.AMC_DATA = {
    "مريض نفسي مستقر ومنتظم على الدوا، رافض العلاج.",
    "أم رافضة عملية زايدة حادة لابنها عنده 8 سنين.",
    "طفل محتاج عملية مش مستعجلة، والأهل رافضين بعد ما نصحتهم.",
-   "جراح بيطلب منك إنت الـ intern تأخد الـ consent مكانه."
+   "جراح بيطلب منك إنت الـ intern تأخد الـ consent مكانه."
   ],
   "cards": [
    {
@@ -97,13 +97,13 @@ window.AMC_DATA = {
    },
    {
     "id": 2,
-    "front": "لو الـ autonomy اتصادم مع الـ beneficence، مين يكسب؟",
-    "back": "الـ autonomy. رأي المريض فوق اللي إنت شايفه مصلحة ليه."
+    "front": "لو الـ autonomy اتصادم مع الـ beneficence، مين يكسب؟",
+    "back": "الـ autonomy. رأي المريض فوق اللي إنت شايفه مصلحة ليه."
    },
    {
     "id": 3,
     "front": "المريض عنده حق يرفض علاج منقذ للحياة؟",
-    "back": "أيوه. الـ autonomy بتديه حق إنه ياخد قرار غلط، حتى لو هيموت."
+    "back": "أيوه. الـ autonomy بتديه حق إنه ياخد قرار غلط، حتى لو هيموت."
    },
    {
     "id": 4,
@@ -197,8 +197,8 @@ window.AMC_DATA = {
    },
    {
     "id": 22,
-    "front": "إيه اللي بيفرق بين الـ euthanasia والتسكين بالـ morphine؟",
-    "back": "النية (double effect): لو النية تسكين الألم ادي الـ morphine حتى لو سرّع الموت؛ لو النية القتل، ممنوع."
+    "front": "إيه اللي بيفرق بين الـ euthanasia والتسكين بالـ morphine؟",
+    "back": "النية (double effect): لو النية تسكين الألم ادي الـ morphine حتى لو سرّع الموت؛ لو النية القتل، ممنوع."
    },
    {
     "id": 23,
@@ -430,7 +430,7 @@ window.AMC_DATA = {
     "id": 8,
     "question": "مريض سرطان منتشر وعنده ضيق نفس، ومحتاج morphine رغم إنه ممكن يسرّع الموت. الإجابة؟",
     "options": [
-     "ادي الـ morphine لو النية تسكين الألم",
+     "ادي الـ morphine لو النية تسكين الألم",
      "ادي نص الجرعة",
      "ممنوع لأن فيه خطر قتل الرحيم",
      "استنى موافقة الأهل"
@@ -460,7 +460,7 @@ window.AMC_DATA = {
      "الأم بس، مفيش موافقة من الأب"
     ],
     "correct": 3,
-    "why": "الـ consent في الإجهاض من الأم فقط. الأب مالوش أي موافقة، والقاصر بتاخد موافقة الأهل إلا في الاستثناءات."
+    "why": "الـ consent في الإجهاض من الأم فقط. الأب مالوش أي موافقة، والقاصر بتاخد موافقة الأهل إلا في الاستثناءات."
    },
    {
     "id": 11,
@@ -572,15 +572,15 @@ window.AMC_DATA = {
    },
    {
     "id": 20,
-    "question": "مين اللي بياخد الـ consent للعملية؟",
+    "question": "مين اللي بياخد الـ consent للعملية؟",
     "options": [
      "الممرضة المسؤولة",
-     "الـ intern اللي في الوردية",
+     "الـ intern اللي في الوردية",
      "الطبيب اللي هيعمل الإجراء بنفسه",
      "أي دكتور في القسم"
     ],
     "correct": 2,
-    "why": "الـ consent بياخده اللي عارف كل حاجة عن المريض والإجراء، يعني اللي هيعمله. والـ consent بالتليفون صحيح."
+    "why": "الـ consent بياخده اللي عارف كل حاجة عن المريض والإجراء، يعني اللي هيعمله. والـ consent بالتليفون صحيح."
    },
    {
     "id": 21,
@@ -969,7 +969,7 @@ window.AMC_DATA = {
   "cards": [
    {
     "id": 1,
-    "front": "الكلمة الوحيدة اللي بتفرق الـ anorexia عن الـ bulimia وbinge؟",
+    "front": "الكلمة الوحيدة اللي بتفرق الـ anorexia عن الـ bulimia وbinge؟",
     "back": "الـ BMI: أقل من 18.5 = anorexia، طبيعي/عالي مع تعويض = bulimia، طبيعي/عالي من غير تعويض = binge."
    },
    {
@@ -979,12 +979,12 @@ window.AMC_DATA = {
    },
    {
     "id": 3,
-    "front": "إيه أهم تحليل تعمله في الـ anorexia؟",
-    "back": "electrolytes / potassium. الـ potassium الواطي هو سبب الوفاة (arrhythmia)."
+    "front": "إيه أهم تحليل تعمله في الـ anorexia؟",
+    "back": "electrolytes / potassium. الـ potassium الواطي هو سبب الوفاة (arrhythmia)."
    },
    {
     "id": 4,
-    "front": "الـ FSH والـ LH في الـ anorexia: روتيني ولا لأ؟",
+    "front": "الـ FSH والـ LH في الـ anorexia: روتيني ولا لأ؟",
     "back": "مش روتيني، مش بيفرق في التشخيص ولا في القرار."
    },
    {
@@ -994,42 +994,42 @@ window.AMC_DATA = {
    },
    {
     "id": 6,
-    "front": "أول خطوة في علاج الـ anorexia؟",
+    "front": "أول خطوة في علاج الـ anorexia؟",
     "back": "زيادة الوزن وتقليل الرياضة، مش دواء. الدورة بترجع بعد ما تتخن."
    },
    {
     "id": 7,
     "front": "علامة lanugo hair بتدل على إيه؟",
-    "back": "anorexia (شعر ناعم خفيف على الجسم زي الـ baby)."
+    "back": "anorexia (شعر ناعم خفيف على الجسم زي الـ baby)."
    },
    {
     "id": 8,
     "front": "بنت باليه أو model عندها ألم في الرجل + BMI قليل = ؟",
-    "back": "stress fracture من الـ anorexia (عضم ضعيف + تمرين عنيف)."
+    "back": "stress fracture من الـ anorexia (عضم ضعيف + تمرين عنيف)."
    },
    {
     "id": 9,
-    "front": "أكتر حاجة بتقتل مريضة الـ anorexia؟",
+    "front": "أكتر حاجة بتقتل مريضة الـ anorexia؟",
     "back": "hypokalemia ← cardiac arrhythmia."
    },
    {
     "id": 10,
     "front": "الفرق الأساسي بين bulimia وbinge eating؟",
-    "back": "الـ bulimia فيها compensatory behaviour (قيء/ملينات/مدرات/صيام/تمرين)، والـ binge من غير تعويض."
+    "back": "الـ bulimia فيها compensatory behaviour (قيء/ملينات/مدرات/صيام/تمرين)، والـ binge من غير تعويض."
    },
    {
     "id": 11,
-    "front": "إيه أشهر علامة في إيد مريضة الـ bulimia؟",
+    "front": "إيه أشهر علامة في إيد مريضة الـ bulimia؟",
     "back": "erosions وخدوش على ظهر اليد (من الأسنان وحمض المعدة) + aphthous ulcers في البق."
    },
    {
     "id": 12,
-    "front": "Risk factor بيتسأل في الـ bulimia؟",
-    "back": "family history of obesity. وفي الـ anorexia: عيلة مهووسة بالجسم/gym + child abuse."
+    "front": "Risk factor بيتسأل في الـ bulimia؟",
+    "back": "family history of obesity. وفي الـ anorexia: عيلة مهووسة بالجسم/gym + child abuse."
    },
    {
     "id": 13,
-    "front": "الدوا اللي بيتسأل في الـ bulimia؟",
+    "front": "الدوا اللي بيتسأل في الـ bulimia؟",
     "back": "SSRI (fluoxetine) مع CBT، لأن الاكتئاب شائع معاها."
    },
    {
@@ -1054,7 +1054,7 @@ window.AMC_DATA = {
    },
    {
     "id": 18,
-    "front": "الـ key word بتاعة borderline personality؟",
+    "front": "الـ key word بتاعة borderline personality؟",
     "back": "unstable relationships + marked impulsivity + mood swings + splitting + recurrent self-injury."
    },
    {
@@ -1094,7 +1094,7 @@ window.AMC_DATA = {
    },
    {
     "id": 26,
-    "front": "الـ key word بتاعة histrionic؟",
+    "front": "الـ key word بتاعة histrionic؟",
     "back": "over makeup + revealing clothes + sexual seduction + درامية، ولو مش مركز الانتباه بتمشي."
    },
    {
@@ -1124,7 +1124,7 @@ window.AMC_DATA = {
    },
    {
     "id": 32,
-    "front": "الـ key word بتاعة autism؟",
+    "front": "الـ key word بتاعة autism؟",
     "back": "repetitive behaviour + significant language delay + مفيش eye contact + مش بيلعب مع حد."
    },
    {
@@ -1155,7 +1155,7 @@ window.AMC_DATA = {
    {
     "id": 38,
     "front": "الفرق بين transvestic fetishism وgender identity disorder؟",
-    "back": "الأول متعة من لبس الطرف التاني والـ gender سليم؛ التاني مشكلة في الـ gender نفسه («اتولدت في الجسم الغلط»)."
+    "back": "الأول متعة من لبس الطرف التاني والـ gender سليم؛ التاني مشكلة في الـ gender نفسه («اتولدت في الجسم الغلط»)."
    },
    {
     "id": 39,
@@ -1169,12 +1169,12 @@ window.AMC_DATA = {
    },
    {
     "id": 41,
-    "front": "conversion disorder: الـ key word؟",
+    "front": "conversion disorder: الـ key word؟",
     "back": "عرض عصبي مفاجئ بعد psychological stress + فحص وأشعة سليمة + la belle indifference."
    },
    {
     "id": 42,
-    "front": "hypochondriasis: الـ key word؟",
+    "front": "hypochondriasis: الـ key word؟",
     "back": "مقتنع بمرض خطير (غالبًا سرطان) رغم كل الفحوصات السليمة."
    },
    {
@@ -1225,23 +1225,23 @@ window.AMC_DATA = {
     "options": [
      "هرمونات FSH وLH",
      "أشعة مقطعية على المخ",
-     "electrolytes والـ potassium",
+     "electrolytes والـ potassium",
      "تحليل TSH"
     ],
     "correct": 2,
-    "why": "الإجابة الصح: electrolytes والـ potassium."
+    "why": "الإجابة الصح: electrolytes والـ potassium."
    },
    {
     "id": 2,
     "question": "نفس البنت السابقة، إمتى يبقى عندك حق تحجزها في المستشفى غصب عنها؟",
     "options": [
-     "لو الـ BMI أقل من 14 أو الـ potassium واطي أو المؤشرات الحيوية غير مستقرة",
+     "لو الـ BMI أقل من 14 أو الـ potassium واطي أو المؤشرات الحيوية غير مستقرة",
      "لو رفضت العلاج النفسي",
      "لو أمها طلبت الحجز",
      "لو الوزن أقل من الطبيعي بشوية"
     ],
     "correct": 0,
-    "why": "الإجابة الصح: لو الـ BMI أقل من 14 أو الـ potassium واطي أو المؤشرات الحيوية غير مستقرة."
+    "why": "الإجابة الصح: لو الـ BMI أقل من 14 أو الـ potassium واطي أو المؤشرات الحيوية غير مستقرة."
    },
    {
     "id": 3,
@@ -1461,7 +1461,7 @@ window.AMC_DATA = {
    },
    {
     "id": 21,
-    "question": "عيانة 66 سنة عندها delusions إن مفيش عندها أمعاء، وبقالها أسبوع مابتاكلش ومابتشربش. محتاجة ECT. مين يمضي الـ consent؟",
+    "question": "عيانة 66 سنة عندها delusions إن مفيش عندها أمعاء، وبقالها أسبوع مابتاكلش ومابتشربش. محتاجة ECT. مين يمضي الـ consent؟",
     "options": [
      "ابنها الأكبر",
      "المدير الطبي للمستشفى",
@@ -1499,21 +1499,21 @@ window.AMC_DATA = {
     "id": 24,
     "question": "عيان ماشي على lithium عنده رعشة خفيفة في إيديه ومفيش أي أعراض تانية. إيه الخطوة؟",
     "options": [
-     "كمّل الـ lithium وأضف beta blocker",
-     "وقف الـ lithium فورًا",
+     "كمّل الـ lithium وأضف beta blocker",
+     "وقف الـ lithium فورًا",
      "اعمل غسيل كلوي",
-     "قلل جرعة الـ lithium للنص"
+     "قلل جرعة الـ lithium للنص"
     ],
     "correct": 0,
-    "why": "الإجابة الصح: كمّل الـ lithium وأضف beta blocker."
+    "why": "الإجابة الصح: كمّل الـ lithium وأضف beta blocker."
    },
    {
     "id": 25,
-    "question": "عيان ماشي على lithium عنده رعشة عنيفة وارتباك وغثيان وقيء وهبوط في الوعي، ومستوى الـ lithium 3. إيه العلاج؟",
+    "question": "عيان ماشي على lithium عنده رعشة عنيفة وارتباك وغثيان وقيء وهبوط في الوعي، ومستوى الـ lithium 3. إيه العلاج؟",
     "options": [
      "beta blocker",
      "غسيل كلوي (dialysis)",
-     "بيكربونات الـ sodium",
+     "بيكربونات الـ sodium",
      "dantrolene"
     ],
     "correct": 1,
@@ -1521,11 +1521,11 @@ window.AMC_DATA = {
    },
    {
     "id": 26,
-    "question": "أي مجموعة أدوية بترفع مستوى الـ lithium وتدخله في تسمم؟",
+    "question": "أي مجموعة أدوية بترفع مستوى الـ lithium وتدخله في تسمم؟",
     "options": [
      "المضادات الحيوية",
      "مضادات الحموضة",
-     "الـ paracetamol",
+     "الـ paracetamol",
      "ACE inhibitors وNSAIDs ومدرات البول (thiazides)"
     ],
     "correct": 3,
@@ -1569,7 +1569,7 @@ window.AMC_DATA = {
    },
    {
     "id": 30,
-    "question": "إيه أشهر سبب للوفاة في مرضى الـ schizophrenia؟",
+    "question": "إيه أشهر سبب للوفاة في مرضى الـ schizophrenia؟",
     "options": [
      "أمراض القلب والأوعية الدموية",
      "الانتحار",
@@ -1619,37 +1619,37 @@ window.AMC_DATA = {
     "id": 34,
     "question": "عيان ماشي على clozapine جاله التهاب رئوي. إيه الخطوة؟",
     "options": [
-     "كمّل الـ clozapine وادي مضاد حيوي",
-     "زود جرعة الـ clozapine",
+     "كمّل الـ clozapine وادي مضاد حيوي",
+     "زود جرعة الـ clozapine",
      "شفت لـ risperidone فورًا",
-     "وقف الـ clozapine واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس"
+     "وقف الـ clozapine واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس"
     ],
     "correct": 3,
-    "why": "الإجابة الصح: وقف الـ clozapine واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس."
+    "why": "الإجابة الصح: وقف الـ clozapine واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس."
    },
    {
     "id": 35,
-    "question": "ست ماشية على risperidone، دورتها وقفت ولبن بيطلع من صدرها، والـ prolactin 6000. إيه الخطوة؟",
+    "question": "ست ماشية على risperidone، دورتها وقفت ولبن بيطلع من صدرها، والـ prolactin 6000. إيه الخطوة؟",
     "options": [
      "شفت olanzapine",
-     "زود جرعة الـ risperidone",
-     "ابحث عن prolactinoma، لأن الـ risperidone ما يرفعش الـ prolactin بالآلاف",
-     "اديها bromocriptine وكمّل الـ risperidone"
+     "زود جرعة الـ risperidone",
+     "ابحث عن prolactinoma، لأن الـ risperidone ما يرفعش الـ prolactin بالآلاف",
+     "اديها bromocriptine وكمّل الـ risperidone"
     ],
     "correct": 2,
-    "why": "الإجابة الصح: ابحث عن prolactinoma، لأن الـ risperidone ما يرفعش الـ prolactin بالآلاف."
+    "why": "الإجابة الصح: ابحث عن prolactinoma، لأن الـ risperidone ما يرفعش الـ prolactin بالآلاف."
    },
    {
     "id": 36,
-    "question": "ست بعد الولادة بأسبوع، بتهلوس وبتقول إن الـ baby بتاع الشيطان ولازم يتخلص منه. إيه أول حاجة تعملها؟",
+    "question": "ست بعد الولادة بأسبوع، بتهلوس وبتقول إن الـ baby بتاع الشيطان ولازم يتخلص منه. إيه أول حاجة تعملها؟",
     "options": [
      "تبدأ SSRI",
-     "تاخد الـ baby منها وتبلغ child protection",
+     "تاخد الـ baby منها وتبلغ child protection",
      "تعمل تحليل بول للمخدرات وتسيبه معاها",
      "تحجزها في قسم باطنة عادي"
     ],
     "correct": 1,
-    "why": "الإجابة الصح: تاخد الـ baby منها وتبلغ child protection."
+    "why": "الإجابة الصح: تاخد الـ baby منها وتبلغ child protection."
    },
    {
     "id": 37,
@@ -2149,7 +2149,7 @@ window.AMC_DATA = {
    },
    {
     "id": 3,
-    "front": "إيه الـ supplement اللي بيحسن الـ recovery في الـ measles؟",
+    "front": "إيه الـ supplement اللي بيحسن الـ recovery في الـ measles؟",
     "back": "فيتامين A"
    },
    {
@@ -2159,13 +2159,13 @@ window.AMC_DATA = {
    },
    {
     "id": 5,
-    "front": "تعرضت لـ measles، امتى الـ vaccine وامتى immunoglobulin؟",
+    "front": "تعرضت لـ measles، امتى الـ vaccine وامتى immunoglobulin؟",
     "back": "أول 3 أيام vaccine - بعد 3 أيام immunoglobulin"
    },
    {
     "id": 6,
     "front": "صورة: خدود حمرا على الناحيتين عند طفل؟",
-    "back": "parvovirus - erythema infectiosum - الخطر على الحامل والأمراض الـ haematological"
+    "back": "parvovirus - erythema infectiosum - الخطر على الحامل والأمراض الـ haematological"
    },
    {
     "id": 7,
@@ -2179,8 +2179,8 @@ window.AMC_DATA = {
    },
    {
     "id": 9,
-    "front": "أمراض الـ physical اللي بتمنع المدرسة، وامتى يرجع؟",
-    "back": "hand foot mouth والـ chicken pox - لما الـ physical تنشف"
+    "front": "أمراض الـ physical اللي بتمنع المدرسة، وامتى يرجع؟",
+    "back": "hand foot mouth والـ chicken pox - لما الـ physical تنشف"
    },
    {
     "id": 10,
@@ -2204,7 +2204,7 @@ window.AMC_DATA = {
    },
    {
     "id": 14,
-    "front": "Kawasaki: الـ criteria من فوق لتحت؟",
+    "front": "Kawasaki: الـ criteria من فوق لتحت؟",
     "back": "عين - لسان - رقبة - إيد ورجل"
    },
    {
@@ -2214,7 +2214,7 @@ window.AMC_DATA = {
    },
    {
     "id": 16,
-    "front": "Kawasaki: الـ investigation وليه بيتكرر؟",
+    "front": "Kawasaki: الـ investigation وليه بيتكرر؟",
     "back": "echo - لأن تغيرات الكوروناري ممكن تظهر بعد فترة"
    },
    {
@@ -2239,7 +2239,7 @@ window.AMC_DATA = {
    },
    {
     "id": 21,
-    "front": "طفل عنده fever ومفيش أي فوكس. التشخيص وأول خطوة في الـ baby؟",
+    "front": "طفل عنده fever ومفيش أي فوكس. التشخيص وأول خطوة في الـ baby؟",
     "back": "UTI - عينة نظيفة - suprapubic aspiration"
    },
    {
@@ -2411,7 +2411,7 @@ window.AMC_DATA = {
      "echo وأشعة صدر"
     ],
     "correct": 2,
-    "why": "تبليغ و isolation، Koplik في الـ measles."
+    "why": "تبليغ و isolation، Koplik في الـ measles."
    },
    {
     "id": 3,
@@ -2427,7 +2427,7 @@ window.AMC_DATA = {
    },
    {
     "id": 4,
-    "question": "طفل عنده ألسر على الـ belt والـ uvula بس، ومفيش حاجة على الإيد والرجل. التشخيص؟",
+    "question": "طفل عنده ألسر على الـ belt والـ uvula بس، ومفيش حاجة على الإيد والرجل. التشخيص؟",
     "options": [
      "herpangina",
      "scarlet fever",
@@ -2439,7 +2439,7 @@ window.AMC_DATA = {
    },
    {
     "id": 5,
-    "question": "baby 9 شهور، ويز و fever ورشح، saturation 91%. إيه الـ investigation المطلوب؟",
+    "question": "baby 9 شهور، ويز و fever ورشح، saturation 91%. إيه الـ investigation المطلوب؟",
     "options": [
      "تحليل دم",
      "PCR",
@@ -2451,7 +2451,7 @@ window.AMC_DATA = {
    },
    {
     "id": 6,
-    "question": "نفس الـ baby، إيه الدواء الممنوع؟",
+    "question": "نفس الـ baby، إيه الدواء الممنوع؟",
     "options": [
      "bronchodilator",
      "paracetamol",
@@ -2471,7 +2471,7 @@ window.AMC_DATA = {
      "مضاد حيوي"
     ],
     "correct": 0,
-    "why": "prednisolone, لأنه بيقلل الـ inflammation."
+    "why": "prednisolone, لأنه بيقلل الـ inflammation."
    },
    {
     "id": 8,
@@ -2547,7 +2547,7 @@ window.AMC_DATA = {
    },
    {
     "id": 14,
-    "question": "طفل عنده fever ومفيش أي فوكس. إيه الـ investigation المطلوب؟",
+    "question": "طفل عنده fever ومفيش أي فوكس. إيه الـ investigation المطلوب؟",
     "options": [
      "serology",
      "أشعة صدر",
@@ -2585,17 +2585,17 @@ window.AMC_DATA = {
     "id": 17,
     "question": "طفل عنده راش على الجسم كله. امتى يرجع المدرسة؟",
     "options": [
-     "لما الـ physical تنشف",
+     "لما الـ physical تنشف",
      "بعد 5 أيام",
      "بعد 24 ساعة من المضاد الحيوي",
      "بعد 3 أسابيع"
     ],
     "correct": 0,
-    "why": "لما الـ physical تنشف."
+    "why": "لما الـ physical تنشف."
    },
    {
     "id": 18,
-    "question": "طفل عنده كحة طويلة المفعول بقالها 4 أسابيع. إيه الـ investigation؟",
+    "question": "طفل عنده كحة طويلة المفعول بقالها 4 أسابيع. إيه الـ investigation؟",
     "options": [
      "مزرعة بلغم",
      "أشعة صدر",
@@ -2619,7 +2619,7 @@ window.AMC_DATA = {
    },
    {
     "id": 20,
-    "question": "راجل طويل جدا و genitalia صغيرة ومخلفش. الـ investigation؟",
+    "question": "راجل طويل جدا و genitalia صغيرة ومخلفش. الـ investigation؟",
     "options": [
      "ultrasound",
      "FSH",
@@ -2631,7 +2631,7 @@ window.AMC_DATA = {
    },
    {
     "id": 21,
-    "question": "ست قصيرة مفيش طمث. الـ investigation الأول؟",
+    "question": "ست قصيرة مفيش طمث. الـ investigation الأول؟",
     "options": [
      "ultrasound حوض",
      "karyotyping",
@@ -2679,7 +2679,7 @@ window.AMC_DATA = {
    },
    {
     "id": 25,
-    "question": "baby الـ bilirubin 290. العلاج؟",
+    "question": "baby الـ bilirubin 290. العلاج؟",
     "options": [
      "phototherapy",
      "مضاد حيوي",
@@ -2727,7 +2727,7 @@ window.AMC_DATA = {
    },
    {
     "id": 29,
-    "question": "نفس الـ baby ومفيش وريد. إيه البديل؟",
+    "question": "نفس الـ baby ومفيش وريد. إيه البديل؟",
     "options": [
      "cortisone",
      "glucagon",
@@ -2871,7 +2871,7 @@ window.AMC_DATA = {
    },
    {
     "id": 41,
-    "question": "طفل عنده عرجة بقالها 3 شهور، عنده 4 سنين، والأشعة بتوريك جزء من رأس الـ femur متاكل. التشخيص والعلاج؟",
+    "question": "طفل عنده عرجة بقالها 3 شهور، عنده 4 سنين، والأشعة بتوريك جزء من رأس الـ femur متاكل. التشخيص والعلاج؟",
     "options": [
      "Perthes - حوله للعظام",
      "SCFE - جراحة",
@@ -3178,7 +3178,7 @@ window.AMC_DATA = {
    },
    {
     "id": 9,
-    "front": "الـ key word بتاع الـ RCT في الامتحان إيه؟",
+    "front": "الـ key word بتاع الـ RCT في الامتحان إيه؟",
     "back": "دواء جديد أو vaccine جديد (شركات الأدوية)، وبتقيس الـ efficacy، وهي الـ gold standard لدراستها."
    },
    {
@@ -3273,8 +3273,8 @@ window.AMC_DATA = {
    },
    {
     "id": 28,
-    "front": "في رسمة الـ curves، أعلى sensitivity و specificity و accuracy فين؟",
-    "back": "أعلى sensitivity عند لمس curve المصابين للـ baseline، وأعلى specificity عند لمس curve السليمين للـ baseline، وأعلى accuracy عند تقاطع الـ curves."
+    "front": "في رسمة الـ curves، أعلى sensitivity و specificity و accuracy فين؟",
+    "back": "أعلى sensitivity عند لمس curve المصابين للـ baseline، وأعلى specificity عند لمس curve السليمين للـ baseline، وأعلى accuracy عند تقاطع الـ curves."
    },
    {
     "id": 29,
@@ -3964,7 +3964,7 @@ window.AMC_DATA = {
    {
     "id": 2,
     "front": "أشهر سبب للوكوريا في الكبار، وأخطر سبب في الأطفال؟",
-    "back": "الكبار: cataract. الأطفال: retinoblastoma (مع congenital cataract في الـ differential)."
+    "back": "الكبار: cataract. الأطفال: retinoblastoma (مع congenital cataract في الـ differential)."
    },
    {
     "id": 3,
@@ -3974,17 +3974,17 @@ window.AMC_DATA = {
    {
     "id": 4,
     "front": "ليه بندي topical antibiotic في corneal abrasion وهي مجرد جروح؟",
-    "back": "Prophylaxis من الـ infection، لأن الـ cornea قدام الـ pupil وأي clouding فيها بيأثر على الـ vision."
+    "back": "Prophylaxis من الـ infection، لأن الـ cornea قدام الـ pupil وأي clouding فيها بيأثر على الـ vision."
    },
    {
     "id": 5,
     "front": "أول خطوة في عيان عنده foreign body صغير سطحي وإنت شايفه؟",
-    "back": "غسل بمية أو saline كثير، وبعدها قطن مبلولة تشيل الـ foreign body."
+    "back": "غسل بمية أو saline كثير، وبعدها قطن مبلولة تشيل الـ foreign body."
    },
    {
     "id": 6,
-    "front": "إمتى تحوّل الـ foreign body للـ ophthalmology؟",
-    "back": "كبير، أو metallic، أو داخل في العين، أو مزروع في الـ cornea، أو في نصها. والpenetrating injury أورجنت referral."
+    "front": "إمتى تحوّل الـ foreign body للـ ophthalmology؟",
+    "back": "كبير، أو metallic، أو داخل في العين، أو مزروع في الـ cornea، أو في نصها. والpenetrating injury أورجنت referral."
    },
    {
     "id": 7,
@@ -3999,7 +3999,7 @@ window.AMC_DATA = {
    {
     "id": 9,
     "front": "Inv of choice في الأوربيتال cellulitis؟",
-    "back": "CT scan + admission + IV antibiotics. الـ CT مهم لأن الـ infection ممكن توصل للـ brain."
+    "back": "CT scan + admission + IV antibiotics. الـ CT مهم لأن الـ infection ممكن توصل للـ brain."
    },
    {
     "id": 10,
@@ -4028,13 +4028,13 @@ window.AMC_DATA = {
    },
    {
     "id": 15,
-    "front": "الـ strabismus لازم يتصحح قبل سن كام، وليه؟",
+    "front": "الـ strabismus لازم يتصحح قبل سن كام، وليه؟",
     "back": "قبل 7–9 سنين، لتجنب amblyopia."
    },
    {
     "id": 16,
     "front": "Amblyopia تعريفها؟",
-    "back": "الـ brain بيعمل inhibition لواحدة من العينين، غالبا المصابة، ومع الوقت العين دي بتفقد النظر."
+    "back": "الـ brain بيعمل inhibition لواحدة من العينين، غالبا المصابة، ومع الوقت العين دي بتفقد النظر."
    },
    {
     "id": 17,
@@ -4043,7 +4043,7 @@ window.AMC_DATA = {
    },
    {
     "id": 18,
-    "front": "Subconjunctival hemorrhage: الـ treatment؟",
+    "front": "Subconjunctival hemorrhage: الـ treatment؟",
     "back": "No treatment، بيخف لوحده. أشهر scenario: كحة شديدة أو pertussis."
    },
    {
@@ -4054,12 +4054,12 @@ window.AMC_DATA = {
    {
     "id": 20,
     "front": "Neonatal conjunctivitis من 2 لـ 5 أيام؟",
-    "back": "Gonococcal، والـ treatment IV ceftriaxone."
+    "back": "Gonococcal، والـ treatment IV ceftriaxone."
    },
    {
     "id": 21,
     "front": "Neonatal conjunctivitis من 5 لـ 14 يوم؟",
-    "back": "Chlamydia، والـ treatment: refer + oral erythromycin أو azithromycin."
+    "back": "Chlamydia، والـ treatment: refer + oral erythromycin أو azithromycin."
    },
    {
     "id": 22,
@@ -4069,7 +4069,7 @@ window.AMC_DATA = {
    {
     "id": 23,
     "front": "إمتى الطفل المصاب بـ bacterial conjunctivitis يرجع المدرسة؟",
-    "back": "لما الـ discharge تقف، مش بعد أول جرعة."
+    "back": "لما الـ discharge تقف، مش بعد أول جرعة."
    },
    {
     "id": 24,
@@ -4093,22 +4093,22 @@ window.AMC_DATA = {
    },
    {
     "id": 28,
-    "front": "HSV في العين: العرض والـ treatment؟",
+    "front": "HSV في العين: العرض والـ treatment؟",
     "back": "Dendritic ulcer. Refer + acyclovir."
    },
    {
     "id": 29,
     "front": "Herpes zoster ophthalmicus؟",
-    "back": "Rash في توزيع الـ trigeminal + dendriform ulcer. Refer + acyclovir."
+    "back": "Rash في توزيع الـ trigeminal + dendriform ulcer. Refer + acyclovir."
    },
    {
     "id": 30,
-    "front": "DD الـ photophobia حسب الـ pupil؟",
+    "front": "DD الـ photophobia حسب الـ pupil؟",
     "back": "Normal: keratitis. Constricted: iritis/uveitis. Dilated fixed بلا light reflex: acute glaucoma. مفيش photophobia: conjunctivitis bacterial أو viral."
    },
    {
     "id": 31,
-    "front": "Acute angle closure glaucoma: الـ key words؟",
+    "front": "Acute angle closure glaucoma: الـ key words؟",
     "back": "Sudden severe unilateral pain، halos around lights، dilated fixed pupil، مع photophobia وlacrimation وblurring وeye injection."
    },
    {
@@ -4133,12 +4133,12 @@ window.AMC_DATA = {
    },
    {
     "id": 36,
-    "front": "دواء ممنوع في الـ closed إنجل وليه؟",
+    "front": "دواء ممنوع في الـ closed إنجل وليه؟",
     "back": "Atropine، لأنه بيوسع القزحية فتقفل الزاوية ويعمل attack."
    },
    {
     "id": 37,
-    "front": "Open angle glaucoma: العرض والـ risk فاكتورز؟",
+    "front": "Open angle glaucoma: العرض والـ risk فاكتورز؟",
     "back": "Gradual bilateral loss of peripheral vision لحد tunnel vision، مع cupping of optic disc. RF: DM و myopia."
    },
    {
@@ -4153,82 +4153,82 @@ window.AMC_DATA = {
    },
    {
     "id": 40,
-    "front": "CRAO: الـ fundoscopy ومصدر الـ emboli؟",
+    "front": "CRAO: الـ fundoscopy ومصدر الـ emboli؟",
     "back": "Cherry red spot. المصدر ipsilateral carotid artery، الـ internal carotid بالتحديد لأنه بيكوّن ophthalmic artery."
    },
    {
     "id": 41,
     "front": "CRAO: أول خطوة وإيه اللي في أول 90 دقيقة؟",
-    "back": "Breathing in a bag لزيادة CO2 والـ perfusion، وocular massage في أول 90 دقيقة، مع high flow oxygen وIV acetazolamide وurgent referral."
+    "back": "Breathing in a bag لزيادة CO2 والـ perfusion، وocular massage في أول 90 دقيقة، مع high flow oxygen وIV acetazolamide وurgent referral."
    },
    {
     "id": 42,
-    "front": "CRVO: الـ fundoscopy؟",
-    "back": "Swollen dilated veins مع hemorrhage في الشبكية، والـ treatment refer to ophthalmology."
+    "front": "CRVO: الـ fundoscopy؟",
+    "back": "Swollen dilated veins مع hemorrhage في الشبكية، والـ treatment refer to ophthalmology."
    },
    {
     "id": 43,
-    "front": "Retinal detachment: الـ risk فاكتورز والأعراض؟",
+    "front": "Retinal detachment: الـ risk فاكتورز والأعراض؟",
     "back": "Myopia، DM، trauma. flashes of light، curtain coming down، floaters."
    },
    {
     "id": 44,
-    "front": "Retinal detachment: أول خطوة والـ treatment؟",
-    "back": "Tilt the head back لتقليل امتداد الـ detachment، والـ treatment laser photocoagulation."
+    "front": "Retinal detachment: أول خطوة والـ treatment؟",
+    "back": "Tilt the head back لتقليل امتداد الـ detachment، والـ treatment laser photocoagulation."
    },
    {
     "id": 45,
-    "front": "فقدان النظر بعد الـ trauma: فورا، بفلاشات، وتاني يوم؟",
+    "front": "فقدان النظر بعد الـ trauma: فورا، بفلاشات، وتاني يوم؟",
     "back": "فورا: vitreous hemorrhage. فلاشات: retinal detachment. تاني يوم: retinal detachment."
    },
    {
     "id": 46,
     "front": "Amaurosis fugax: أهم investigation ودواء الاختيار؟",
-    "back": "Carotid Doppler US، والدواء aspirin. المصدر ipsilateral carotid، والـ bruit على الـ carotid علامة."
+    "back": "Carotid Doppler US، والدواء aspirin. المصدر ipsilateral carotid، والـ bruit على الـ carotid علامة."
    },
    {
     "id": 47,
-    "front": "Macular degeneration: أهم risk factor والـ treatment؟",
-    "back": "Smoking. Refer to ophthalmology، والـ dry مفيش لها treatment، والويت laser."
+    "front": "Macular degeneration: أهم risk factor والـ treatment؟",
+    "back": "Smoking. Refer to ophthalmology، والـ dry مفيش لها treatment، والويت laser."
    },
    {
     "id": 48,
-    "front": "Diabetic retinopathy: treatment المرحلتين والـ screening؟",
+    "front": "Diabetic retinopathy: treatment المرحلتين والـ screening؟",
     "back": "Non-proliferative: control DM. Proliferative: laser photocoagulation. Screening كل سنتين، وكل سنة لو فيه RF تاني زي HTN أو HLD."
    },
    {
     "id": 49,
-    "front": "Hypertensive retinopathy: علامات الـ fundoscopy وإيه الطارئ؟",
-    "back": "AV nicking، exudates، blot hemorrhage، cotton wool spots، disc edema، arteriolar narrowing. Papilledema هي الـ emergency."
+    "front": "Hypertensive retinopathy: علامات الـ fundoscopy وإيه الطارئ؟",
+    "back": "AV nicking، exudates، blot hemorrhage، cotton wool spots، disc edema، arteriolar narrowing. Papilledema هي الـ emergency."
    },
    {
     "id": 50,
-    "front": "Cataract: أهم risk factor والـ treatment؟",
-    "back": "Age. والـ treatment phacoemulsification. العرض: ما يقراش كويس بالليل في الأول، وفي النهاية ما يشوفش في النور."
+    "front": "Cataract: أهم risk factor والـ treatment؟",
+    "back": "Age. والـ treatment phacoemulsification. العرض: ما يقراش كويس بالليل في الأول، وفي النهاية ما يشوفش في النور."
    },
    {
     "id": 51,
     "front": "Floaters: أشهر سبب وأهم investigation؟",
-    "back": "أشهر سبب DM. الـ investigation fundoscopy، والـ treatment حسب الـ cause."
+    "back": "أشهر سبب DM. الـ investigation fundoscopy، والـ treatment حسب الـ cause."
    },
    {
     "id": 52,
-    "front": "Constricted pupil: الأسباب والـ antidote؟",
+    "front": "Constricted pupil: الأسباب والـ antidote؟",
     "back": "Opioids: naloxone. Organophosphorus: atropine + oximes. Intracranial bleeding: CT واجب. Iritis/uveitis: معاها photophobia."
    },
    {
     "id": 53,
-    "front": "Dilated fixed pupil: الـ differential؟",
+    "front": "Dilated fixed pupil: الـ differential؟",
     "back": "Acute glaucoma، وthird cranial nerve palsy (مع ptosis وophthalmoplegia)."
    },
    {
     "id": 54,
     "front": "Trachoma: أهم نصيحة، الدواء، ومين بيتعالج؟",
-    "back": "غسل الإيدين. Oral azithromycin جرعة واحدة، مش topical. بيتعالج العيان وأهله وقريته، خصوصا في الـ epidemic."
+    "back": "غسل الإيدين. Oral azithromycin جرعة واحدة، مش topical. بيتعالج العيان وأهله وقريته، خصوصا في الـ epidemic."
    },
    {
     "id": 55,
-    "front": "Dacryocystitis: التشخيص والـ treatment؟",
+    "front": "Dacryocystitis: التشخيص والـ treatment؟",
     "back": "infection في اللاكرمل ساك، swelling في الناحية الداخلية من الجفن السفلي. Oral flucloxacillin + كمادات دافية، و I&D لو abscess."
    },
    {
@@ -4262,7 +4262,7 @@ window.AMC_DATA = {
    },
    {
     "id": 2,
-    "question": "عيان دخلت في عينه حتة حديد صغيرة، وهو شايفها في نص الـ cornea. تعمل إيه؟",
+    "question": "عيان دخلت في عينه حتة حديد صغيرة، وهو شايفها في نص الـ cornea. تعمل إيه؟",
     "options": [
      "تشيلها بقطنة مبلولة",
      "تغسل بمية كثير وتحاول تشيلها",
@@ -4270,7 +4270,7 @@ window.AMC_DATA = {
      "تدي قطرة antibiotic وتستنى"
     ],
     "correct": 2,
-    "why": "الـ foreign body metallic أو المزروع في الـ cornea أو في نصها: ما تحاولش، refer للـ ophthalmology."
+    "why": "الـ foreign body metallic أو المزروع في الـ cornea أو في نصها: ما تحاولش، refer للـ ophthalmology."
    },
    {
     "id": 3,
@@ -4282,11 +4282,11 @@ window.AMC_DATA = {
      "مسكن ومراجعة بعد يوم"
     ],
     "correct": 0,
-    "why": "الـ irrigation الفوري هو اللي بيخفف تركيز المادة وينقذ العين، وبعدها refer."
+    "why": "الـ irrigation الفوري هو اللي بيخفف تركيز المادة وينقذ العين، وبعدها refer."
    },
    {
     "id": 4,
-    "question": "طفل عنده swelling و oedema حوالين عينه، عينه بتتحرك في كل الاتجاهات، مفيش diplopia، وعنده حرارة. التشخيص والـ investigation؟",
+    "question": "طفل عنده swelling و oedema حوالين عينه، عينه بتتحرك في كل الاتجاهات، مفيش diplopia، وعنده حرارة. التشخيص والـ investigation؟",
     "options": [
      "Orbital cellulitis، CT",
      "Periorbital cellulitis، FBC وblood culture",
@@ -4294,11 +4294,11 @@ window.AMC_DATA = {
      "Allergic reaction، مفيش investigation"
     ],
     "correct": 1,
-    "why": "حركة العين سليمة وما فيش diplopia = periorbital. والـ investigation FBC وblood culture بدون CT."
+    "why": "حركة العين سليمة وما فيش diplopia = periorbital. والـ investigation FBC وblood culture بدون CT."
    },
    {
     "id": 5,
-    "question": "طفل عنده swelling حوالين العين، مش قادر يحرك عينه، وعنده diplopia وحرارة. أهم خطوة في الـ treatment؟",
+    "question": "طفل عنده swelling حوالين العين، مش قادر يحرك عينه، وعنده diplopia وحرارة. أهم خطوة في الـ treatment؟",
     "options": [
      "Oral amoxicillin/clavulanate في البيت",
      "Admission + IV ceftriaxone + IV flucloxacillin",
@@ -4306,7 +4306,7 @@ window.AMC_DATA = {
      "متابعة في العيادة بعد يومين"
     ],
     "correct": 1,
-    "why": "دي orbital cellulitis، محتاجة admission وCT وIV antibiotics، لأن الـ infection ممكن توصل للـ brain."
+    "why": "دي orbital cellulitis، محتاجة admission وCT وIV antibiotics، لأن الـ infection ممكن توصل للـ brain."
    },
    {
     "id": 6,
@@ -4318,7 +4318,7 @@ window.AMC_DATA = {
      "Chlamydial conjunctivitis"
     ],
     "correct": 3,
-    "why": "الكلاميديا بتتعالج بـ oral azithromycin، والـ trachoma كمان. الـ flucloxacillin للـ cellulitis والـ mastitis والـ dacryocystitis والـ pneumonia."
+    "why": "الكلاميديا بتتعالج بـ oral azithromycin، والـ trachoma كمان. الـ flucloxacillin للـ cellulitis والـ mastitis والـ dacryocystitis والـ pneumonia."
    },
    {
     "id": 7,
@@ -4334,7 +4334,7 @@ window.AMC_DATA = {
    },
    {
     "id": 8,
-    "question": "عيان عنده بقعة حمرا في بياض العين بعد نوبة كحة شديدة، مفيش وجع ومفيش ضعف نظر. الـ treatment؟",
+    "question": "عيان عنده بقعة حمرا في بياض العين بعد نوبة كحة شديدة، مفيش وجع ومفيش ضعف نظر. الـ treatment؟",
     "options": [
      "قطرة antibiotic",
      "No treatment",
@@ -4346,7 +4346,7 @@ window.AMC_DATA = {
    },
    {
     "id": 9,
-    "question": "baby عنده 3 أيام، عينه فيها صديد، والجفون متورمة. أشهر مسبب والـ treatment؟",
+    "question": "baby عنده 3 أيام، عينه فيها صديد، والجفون متورمة. أشهر مسبب والـ treatment؟",
     "options": [
      "Chemical، مفيش treatment",
      "Gonococcal، IV ceftriaxone",
@@ -4358,7 +4358,7 @@ window.AMC_DATA = {
    },
    {
     "id": 10,
-    "question": "baby عنده 10 أيام، عنده discharge من العين. التشخيص والـ treatment؟",
+    "question": "baby عنده 10 أيام، عنده discharge من العين. التشخيص والـ treatment؟",
     "options": [
      "Chemical، مراقبة",
      "Gonococcal، IV ceftriaxone",
@@ -4370,7 +4370,7 @@ window.AMC_DATA = {
    },
    {
     "id": 11,
-    "question": "عيان عنده discharge صديدي من عين واحدة، العين حمرا، مفيش وجع ولا ضعف نظر. الـ treatment؟",
+    "question": "عيان عنده discharge صديدي من عين واحدة، العين حمرا، مفيش وجع ولا ضعف نظر. الـ treatment؟",
     "options": [
      "Eye toilet + topical chloramphenicol",
      "Oral azithromycin",
@@ -4378,7 +4378,7 @@ window.AMC_DATA = {
      "Acyclovir"
     ],
     "correct": 0,
-    "why": "Bacterial conjunctivitis، والـ treatment تنظيف العين و chloramphenicol topical."
+    "why": "Bacterial conjunctivitis، والـ treatment تنظيف العين و chloramphenicol topical."
    },
    {
     "id": 12,
@@ -4390,11 +4390,11 @@ window.AMC_DATA = {
      "Keratitis"
     ],
     "correct": 1,
-    "why": "bilateral + itching + history atopic = allergic، والـ treatment antihistamine ودموع صناعية."
+    "why": "bilateral + itching + history atopic = allergic، والـ treatment antihistamine ودموع صناعية."
    },
    {
     "id": 13,
-    "question": "عيان عنده photophobia، والـ pupil contracted. التشخيص الأقرب؟",
+    "question": "عيان عنده photophobia، والـ pupil contracted. التشخيص الأقرب؟",
     "options": [
      "Keratitis",
      "Iritis/uveitis",
@@ -4402,11 +4402,11 @@ window.AMC_DATA = {
      "Bacterial conjunctivitis"
     ],
     "correct": 1,
-    "why": "الـ pupil الضيقة مع الـ photophobia = iritis/uveitis. normal = keratitis، والـ dilated fixed = acute glaucoma."
+    "why": "الـ pupil الضيقة مع الـ photophobia = iritis/uveitis. normal = keratitis، والـ dilated fixed = acute glaucoma."
    },
    {
     "id": 14,
-    "question": "عيان جاله وجع شديد مفاجئ في عين واحدة، بيشوف دواير حوالين النور، والـ pupil dilated fixed. أول خطوة في الـ treatment؟",
+    "question": "عيان جاله وجع شديد مفاجئ في عين واحدة، بيشوف دواير حوالين النور، والـ pupil dilated fixed. أول خطوة في الـ treatment؟",
     "options": [
      "Oral acetazolamide",
      "Topical atropine",
@@ -4414,11 +4414,11 @@ window.AMC_DATA = {
      "متابعة بعد يوم"
     ],
     "correct": 0,
-    "why": "Acute angle closure glaucoma، والـ first line oral acetazolamide، والـ atropine ممنوع لأنه بيعمل attack."
+    "why": "Acute angle closure glaucoma، والـ first line oral acetazolamide، والـ atropine ممنوع لأنه بيعمل attack."
    },
    {
     "id": 15,
-    "question": "acute glaucoma closed إنجل: الـ lung ترم؟",
+    "question": "acute glaucoma closed إنجل: الـ lung ترم؟",
     "options": [
      "Trabeculectomy",
      "Iridotomy",
@@ -4426,11 +4426,11 @@ window.AMC_DATA = {
      "مفيش treatment"
     ],
     "correct": 1,
-    "why": "الـ closed إنجل long term = iridotomy، والأوبن إنجل = trabeculectomy."
+    "why": "الـ closed إنجل long term = iridotomy، والأوبن إنجل = trabeculectomy."
    },
    {
     "id": 16,
-    "question": "عيان عنده فقدان تدريجي bilateral للنظر من الجوانب، والـ fundoscopy بيورّي cupping في optic disc. الـ lung ترم؟",
+    "question": "عيان عنده فقدان تدريجي bilateral للنظر من الجوانب، والـ fundoscopy بيورّي cupping في optic disc. الـ lung ترم؟",
     "options": [
      "Iridotomy",
      "Trabeculectomy",
@@ -4438,7 +4438,7 @@ window.AMC_DATA = {
      "Phacoemulsification"
     ],
     "correct": 1,
-    "why": "Open angle glaucoma، والـ lung ترم trabeculectomy."
+    "why": "Open angle glaucoma، والـ lung ترم trabeculectomy."
    },
    {
     "id": 17,
@@ -4454,7 +4454,7 @@ window.AMC_DATA = {
    },
    {
     "id": 18,
-    "question": "عيان عنده فقدان نظر مفاجئ بلا وجع، والـ fundoscopy بيورّي شحوب في الشبكية مع بقعة حمرا في النص. المصدر المتوقع للـ emboli؟",
+    "question": "عيان عنده فقدان نظر مفاجئ بلا وجع، والـ fundoscopy بيورّي شحوب في الشبكية مع بقعة حمرا في النص. المصدر المتوقع للـ emboli؟",
     "options": [
      "External carotid artery",
      "Ipsilateral internal carotid artery",
@@ -4462,7 +4462,7 @@ window.AMC_DATA = {
      "Femoral artery"
     ],
     "correct": 1,
-    "why": "CRAO، والمصدر ipsilateral carotid، والـ internal بالتحديد لأنه بيكوّن ophthalmic artery."
+    "why": "CRAO، والمصدر ipsilateral carotid، والـ internal بالتحديد لأنه بيكوّن ophthalmic artery."
    },
    {
     "id": 19,
@@ -4474,11 +4474,11 @@ window.AMC_DATA = {
      "Laser photocoagulation"
     ],
     "correct": 0,
-    "why": "المساج ممكن يزحزح الـ emboli، بس في أول 90 دقيقة، ومعاه breathing in a bag وoxygen وacetazolamide."
+    "why": "المساج ممكن يزحزح الـ emboli، بس في أول 90 دقيقة، ومعاه breathing in a bag وoxygen وacetazolamide."
    },
    {
     "id": 20,
-    "question": "عيان عنده فقدان نظر مفاجئ بلا وجع، والـ fundoscopy بيورّي أوردة متضخمة ومتسعة مع نزف. التشخيص؟",
+    "question": "عيان عنده فقدان نظر مفاجئ بلا وجع، والـ fundoscopy بيورّي أوردة متضخمة ومتسعة مع نزف. التشخيص؟",
     "options": [
      "CRAO",
      "CRVO",
@@ -4486,7 +4486,7 @@ window.AMC_DATA = {
      "Amaurosis fugax"
     ],
     "correct": 1,
-    "why": "CRVO: congested vessels with hemorrhage، والـ treatment refer."
+    "why": "CRVO: congested vessels with hemorrhage، والـ treatment refer."
    },
    {
     "id": 21,
@@ -4498,7 +4498,7 @@ window.AMC_DATA = {
      "قطرة antibiotic"
     ],
     "correct": 0,
-    "why": "Retinal detachment، وأول خطوة tilt the head back لتقليل امتداد الـ detachment، والـ treatment laser."
+    "why": "Retinal detachment، وأول خطوة tilt the head back لتقليل امتداد الـ detachment، والـ treatment laser."
    },
    {
     "id": 22,
@@ -4522,7 +4522,7 @@ window.AMC_DATA = {
      "MRI و clopidogrel"
     ],
     "correct": 1,
-    "why": "Amaurosis fugax، إنذار بجلطة. الـ Doppler هو أهم investigation، والأسبرين هو الدواء."
+    "why": "Amaurosis fugax، إنذار بجلطة. الـ Doppler هو أهم investigation، والأسبرين هو الدواء."
    },
    {
     "id": 24,
@@ -4534,11 +4534,11 @@ window.AMC_DATA = {
      "السكر"
     ],
     "correct": 1,
-    "why": "Macular degeneration، وأهم risk factor هو التدخين، والـ dry مفيش لها treatment والويت laser."
+    "why": "Macular degeneration، وأهم risk factor هو التدخين، والـ dry مفيش لها treatment والويت laser."
    },
    {
     "id": 25,
-    "question": "مريض سكري عنده proliferative diabetic retinopathy. الـ treatment المختار؟",
+    "question": "مريض سكري عنده proliferative diabetic retinopathy. الـ treatment المختار؟",
     "options": [
      "Control DM فقط",
      "Laser photocoagulation",
@@ -4570,11 +4570,11 @@ window.AMC_DATA = {
      "Arteriolar narrowing"
     ],
     "correct": 2,
-    "why": "Hypertensive retinopathy، والـ papilloedema هي الـ emergency."
+    "why": "Hypertensive retinopathy، والـ papilloedema هي الـ emergency."
    },
    {
     "id": 28,
-    "question": "عيان عنده 80 سنة، ما بقاش يقرا كويس بالليل، والدنيا ضباب. الـ treatment؟",
+    "question": "عيان عنده 80 سنة، ما بقاش يقرا كويس بالليل، والدنيا ضباب. الـ treatment؟",
     "options": [
      "Phacoemulsification",
      "Laser photocoagulation",
@@ -4582,7 +4582,7 @@ window.AMC_DATA = {
      "نظارة فقط"
     ],
     "correct": 0,
-    "why": "Cataract، وأهم risk factor السن، والـ treatment phacoemulsification."
+    "why": "Cataract، وأهم risk factor السن، والـ treatment phacoemulsification."
    },
    {
     "id": 29,
@@ -4594,7 +4594,7 @@ window.AMC_DATA = {
      "Ultrasound"
     ],
     "correct": 0,
-    "why": "Floaters، الـ investigation fundoscopy، وأشهر سبب DM."
+    "why": "Floaters، الـ investigation fundoscopy، وأشهر سبب DM."
    },
    {
     "id": 30,
@@ -4606,7 +4606,7 @@ window.AMC_DATA = {
      "مراقبة"
     ],
     "correct": 2,
-    "why": "الـ intracranial بليدينج بيتشخص بـ CT بدون contrast، وده واجب مع أي neurological sign بعد الخبطة."
+    "why": "الـ intracranial بليدينج بيتشخص بـ CT بدون contrast، وده واجب مع أي neurological sign بعد الخبطة."
    },
    {
     "id": 31,
@@ -4618,7 +4618,7 @@ window.AMC_DATA = {
      "Iritis"
     ],
     "correct": 1,
-    "why": "Dilated fixed pupil مع ptosis وophthalmoplegia = third nerve palsy. الـ differential التاني هو acute glaucoma."
+    "why": "Dilated fixed pupil مع ptosis وophthalmoplegia = third nerve palsy. الـ differential التاني هو acute glaucoma."
    },
    {
     "id": 32,
@@ -4634,7 +4634,7 @@ window.AMC_DATA = {
    },
    {
     "id": 33,
-    "question": "عيان عنده swelling مؤلم في الناحية الداخلية من الجفن السفلي. التشخيص والـ treatment؟",
+    "question": "عيان عنده swelling مؤلم في الناحية الداخلية من الجفن السفلي. التشخيص والـ treatment؟",
     "options": [
      "Dacryocystitis، oral flucloxacillin",
      "Orbital cellulitis، IV antibiotics",
@@ -4642,11 +4642,11 @@ window.AMC_DATA = {
      "Chalazion، كمادات"
     ],
     "correct": 0,
-    "why": "الدَاكروستايتس infection في اللاكرمل ساك، والـ treatment oral flucloxacillin وكمادات دافية، و I&D لو abscess."
+    "why": "الدَاكروستايتس infection في اللاكرمل ساك، والـ treatment oral flucloxacillin وكمادات دافية، و I&D لو abscess."
    },
    {
     "id": 34,
-    "question": "عيان عنده احمرار focal في الـ sclera مع وجع شديد. التشخيص؟",
+    "question": "عيان عنده احمرار focal في الـ sclera مع وجع شديد. التشخيص؟",
     "options": [
      "Episcleritis",
      "Scleritis",
@@ -4654,7 +4654,7 @@ window.AMC_DATA = {
      "Keratitis"
     ],
     "correct": 1,
-    "why": "الـ episcleritis مش بوجع، والـ scleritis بوجع شديد وبتدي NSAIDs أو topical steroid."
+    "why": "الـ episcleritis مش بوجع، والـ scleritis بوجع شديد وبتدي NSAIDs أو topical steroid."
    },
    {
     "id": 35,
@@ -4666,7 +4666,7 @@ window.AMC_DATA = {
      "Bifocal"
     ],
     "correct": 0,
-    "why": "الـ myopia بتتعالج بـ concave lens، والـ hypermetropia بـ convex."
+    "why": "الـ myopia بتتعالج بـ concave lens، والـ hypermetropia بـ convex."
    }
   ],
   "summary": {
@@ -5062,7 +5062,7 @@ window.AMC_DATA = {
    },
    {
     "id": 5,
-    "front": "Turner syndrome: الـ chromosome؟",
+    "front": "Turner syndrome: الـ chromosome؟",
     "back": "45,X0، والـ X التانية مش موجودة، والمبيض بيتحول لـ streak."
    },
    {
@@ -5072,7 +5072,7 @@ window.AMC_DATA = {
    },
    {
     "id": 7,
-    "front": "ليه الـ estrogen بيتأجل في Turner؟",
+    "front": "ليه الـ estrogen بيتأجل في Turner؟",
     "back": "لأنه بيقفل نهايات العظم، وهي أساسا قصيرة، فنسيبها تطول الأول."
    },
    {
@@ -5093,7 +5093,7 @@ window.AMC_DATA = {
    {
     "id": 11,
     "front": "Imperforate hymen: العرض المميز؟",
-    "back": "ألم شهري منتظم من غير دم، والـ ultrasound بيقول hematocolpos، والعلاج فتح الغشاء."
+    "back": "ألم شهري منتظم من غير دم، والـ ultrasound بيقول hematocolpos، والعلاج فتح الغشاء."
    },
    {
     "id": 12,
@@ -5176,7 +5176,7 @@ window.AMC_DATA = {
      "تكيس مبايض"
     ],
     "correct": 1,
-    "why": "الألم المتكرر كل شهر مع عدم وجود دورة = دم حيض بيتجمع ورا غشاء مقفول، والتشخيص بالفحص والـ ultrasound."
+    "why": "الألم المتكرر كل شهر مع عدم وجود دورة = دم حيض بيتجمع ورا غشاء مقفول، والتشخيص بالفحص والـ ultrasound."
    },
    {
     "question": "ست عندها primary amenorrhea ومفيش breast. إيه التحليل اللي بيوجه التشخيص؟",
@@ -5187,7 +5187,7 @@ window.AMC_DATA = {
      "CA 125"
     ],
     "correct": 1,
-    "why": "غياب الـ breast معناه مشكلة هرمونية (hypogonadism)، فبنقيس FSH و LH: عالي = فشل مبيض، منخفض = مشكلة في الـ pituitary أو hypothalamus."
+    "why": "غياب الـ breast معناه مشكلة هرمونية (hypogonadism)، فبنقيس FSH و LH: عالي = فشل مبيض، منخفض = مشكلة في الـ pituitary أو hypothalamus."
    },
    {
     "question": "الست اللي بتاخد حبوب منع الحمل المزدوجة، إيه أخطر مضاعفة لازم تحذرها منها؟",
@@ -5198,7 +5198,7 @@ window.AMC_DATA = {
      "فقر الدم"
     ],
     "correct": 1,
-    "why": "الـ estrogen في الحبوب بيزود عوامل التجلط، والخطر بيزيد مع التدخين والسن فوق 35 والسمنة."
+    "why": "الـ estrogen في الحبوب بيزود عوامل التجلط، والخطر بيزيد مع التدخين والسن فوق 35 والسمنة."
    },
    {
     "question": "مريضة عندها 38 سنة، بتدخن، عايزة وسيلة منع حمل. إيه الأنسب؟",
@@ -5212,15 +5212,15 @@ window.AMC_DATA = {
     "why": "التدخين مع سن فوق 35 مانع للـ combined، والبديل وسيلة من غير estrogen."
    },
    {
-    "question": "الـ toxic shock syndrome مرتبط بالـ tampon. إيه أول خطوة في العلاج؟",
+    "question": "الـ toxic shock syndrome مرتبط بالـ tampon. إيه أول خطوة في العلاج؟",
     "options": [
      "مضاد حيوي وريدی",
-     "شيل الـ tampon",
+     "شيل الـ tampon",
      "غسيل كلى",
      "نقل دم"
     ],
     "correct": 1,
-    "why": "أول وأسرع خطوة هي شيل الـ tampon، وبعدها سوائل ومضاد حيوي ودعم الضغط."
+    "why": "أول وأسرع خطوة هي شيل الـ tampon، وبعدها سوائل ومضاد حيوي ودعم الضغط."
    },
    {
     "question": "ست عندها 70 سنة، كسرت رسغها من وقعة بسيطة. إيه التشخيص؟",
@@ -5271,11 +5271,11 @@ window.AMC_DATA = {
     "options": [
      "عشان يقلل الهبّات السخنة",
      "عشان يحمي بطانة الرحم من hyperplasia والسرطان",
-     "عشان يزود الـ estrogen",
+     "عشان يزود الـ estrogen",
      "عشان يمنع الحمل"
     ],
     "correct": 1,
-    "why": "الـ estrogen لوحده بيخلي البطانة تتكاثر، والـ progestogen هو اللي بيحميها."
+    "why": "الـ estrogen لوحده بيخلي البطانة تتكاثر، والـ progestogen هو اللي بيحميها."
    },
    {
     "question": "مين ما ينفعش تاخد HRT؟",
@@ -5322,7 +5322,7 @@ window.AMC_DATA = {
     "why": "الـ HSG بيحقن صبغة ويبين الأنابيب والتجويف، والمنظار أدق ويشوف الحوض من جوه."
    },
    {
-    "question": "ست عندها وجع حاد مفاجئ في ناحية واحدة مع قيء، والـ ultrasound بيبان كيسة مع اضطراب في تدفق الدم. إيه التشخيص؟",
+    "question": "ست عندها وجع حاد مفاجئ في ناحية واحدة مع قيء، والـ ultrasound بيبان كيسة مع اضطراب في تدفق الدم. إيه التشخيص؟",
     "options": [
      "كيسة وظيفية",
      "كيسة ملتوية (torsion)",
@@ -6676,24 +6676,24 @@ window.AMC_DATA = {
     "options": [
      "هرمونات FSH وLH",
      "أشعة مقطعية على المخ",
-     "electrolytes والـ potassium",
+     "electrolytes والـ potassium",
      "تحليل TSH"
     ],
     "correct": 2,
-    "why": "الإجابة الصح: electrolytes والـ potassium."
+    "why": "الإجابة الصح: electrolytes والـ potassium."
    },
    {
     "id": "psychiatry:2",
     "chapter": "psychiatry",
     "question": "نفس البنت السابقة، إمتى يبقى عندك حق تحجزها في المستشفى غصب عنها؟",
     "options": [
-     "لو الـ BMI أقل من 14 أو الـ potassium واطي أو المؤشرات الحيوية غير مستقرة",
+     "لو الـ BMI أقل من 14 أو الـ potassium واطي أو المؤشرات الحيوية غير مستقرة",
      "لو رفضت العلاج النفسي",
      "لو أمها طلبت الحجز",
      "لو الوزن أقل من الطبيعي بشوية"
     ],
     "correct": 0,
-    "why": "الإجابة الصح: لو الـ BMI أقل من 14 أو الـ potassium واطي أو المؤشرات الحيوية غير مستقرة."
+    "why": "الإجابة الصح: لو الـ BMI أقل من 14 أو الـ potassium واطي أو المؤشرات الحيوية غير مستقرة."
    },
    {
     "id": "psychiatry:3",
@@ -6932,7 +6932,7 @@ window.AMC_DATA = {
    {
     "id": "psychiatry:21",
     "chapter": "psychiatry",
-    "question": "عيانة 66 سنة عندها delusions إن مفيش عندها أمعاء، وبقالها أسبوع مابتاكلش ومابتشربش. محتاجة ECT. مين يمضي الـ consent؟",
+    "question": "عيانة 66 سنة عندها delusions إن مفيش عندها أمعاء، وبقالها أسبوع مابتاكلش ومابتشربش. محتاجة ECT. مين يمضي الـ consent؟",
     "options": [
      "ابنها الأكبر",
      "المدير الطبي للمستشفى",
@@ -6973,22 +6973,22 @@ window.AMC_DATA = {
     "chapter": "psychiatry",
     "question": "عيان ماشي على lithium عنده رعشة خفيفة في إيديه ومفيش أي أعراض تانية. إيه الخطوة؟",
     "options": [
-     "كمّل الـ lithium وأضف beta blocker",
-     "وقف الـ lithium فورًا",
+     "كمّل الـ lithium وأضف beta blocker",
+     "وقف الـ lithium فورًا",
      "اعمل غسيل كلوي",
-     "قلل جرعة الـ lithium للنص"
+     "قلل جرعة الـ lithium للنص"
     ],
     "correct": 0,
-    "why": "الإجابة الصح: كمّل الـ lithium وأضف beta blocker."
+    "why": "الإجابة الصح: كمّل الـ lithium وأضف beta blocker."
    },
    {
     "id": "psychiatry:25",
     "chapter": "psychiatry",
-    "question": "عيان ماشي على lithium عنده رعشة عنيفة وارتباك وغثيان وقيء وهبوط في الوعي، ومستوى الـ lithium 3. إيه العلاج؟",
+    "question": "عيان ماشي على lithium عنده رعشة عنيفة وارتباك وغثيان وقيء وهبوط في الوعي، ومستوى الـ lithium 3. إيه العلاج؟",
     "options": [
      "beta blocker",
      "غسيل كلوي (dialysis)",
-     "بيكربونات الـ sodium",
+     "بيكربونات الـ sodium",
      "dantrolene"
     ],
     "correct": 1,
@@ -6997,11 +6997,11 @@ window.AMC_DATA = {
    {
     "id": "psychiatry:26",
     "chapter": "psychiatry",
-    "question": "أي مجموعة أدوية بترفع مستوى الـ lithium وتدخله في تسمم؟",
+    "question": "أي مجموعة أدوية بترفع مستوى الـ lithium وتدخله في تسمم؟",
     "options": [
      "المضادات الحيوية",
      "مضادات الحموضة",
-     "الـ paracetamol",
+     "الـ paracetamol",
      "ACE inhibitors وNSAIDs ومدرات البول (thiazides)"
     ],
     "correct": 3,
@@ -7049,7 +7049,7 @@ window.AMC_DATA = {
    {
     "id": "psychiatry:30",
     "chapter": "psychiatry",
-    "question": "إيه أشهر سبب للوفاة في مرضى الـ schizophrenia؟",
+    "question": "إيه أشهر سبب للوفاة في مرضى الـ schizophrenia؟",
     "options": [
      "أمراض القلب والأوعية الدموية",
      "الانتحار",
@@ -7103,39 +7103,39 @@ window.AMC_DATA = {
     "chapter": "psychiatry",
     "question": "عيان ماشي على clozapine جاله التهاب رئوي. إيه الخطوة؟",
     "options": [
-     "كمّل الـ clozapine وادي مضاد حيوي",
-     "زود جرعة الـ clozapine",
+     "كمّل الـ clozapine وادي مضاد حيوي",
+     "زود جرعة الـ clozapine",
      "شفت لـ risperidone فورًا",
-     "وقف الـ clozapine واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس"
+     "وقف الـ clozapine واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس"
     ],
     "correct": 3,
-    "why": "الإجابة الصح: وقف الـ clozapine واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس."
+    "why": "الإجابة الصح: وقف الـ clozapine واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس."
    },
    {
     "id": "psychiatry:35",
     "chapter": "psychiatry",
-    "question": "ست ماشية على risperidone، دورتها وقفت ولبن بيطلع من صدرها، والـ prolactin 6000. إيه الخطوة؟",
+    "question": "ست ماشية على risperidone، دورتها وقفت ولبن بيطلع من صدرها، والـ prolactin 6000. إيه الخطوة؟",
     "options": [
      "شفت olanzapine",
-     "زود جرعة الـ risperidone",
-     "ابحث عن prolactinoma، لأن الـ risperidone ما يرفعش الـ prolactin بالآلاف",
-     "اديها bromocriptine وكمّل الـ risperidone"
+     "زود جرعة الـ risperidone",
+     "ابحث عن prolactinoma، لأن الـ risperidone ما يرفعش الـ prolactin بالآلاف",
+     "اديها bromocriptine وكمّل الـ risperidone"
     ],
     "correct": 2,
-    "why": "الإجابة الصح: ابحث عن prolactinoma، لأن الـ risperidone ما يرفعش الـ prolactin بالآلاف."
+    "why": "الإجابة الصح: ابحث عن prolactinoma، لأن الـ risperidone ما يرفعش الـ prolactin بالآلاف."
    },
    {
     "id": "psychiatry:36",
     "chapter": "psychiatry",
-    "question": "ست بعد الولادة بأسبوع، بتهلوس وبتقول إن الـ baby بتاع الشيطان ولازم يتخلص منه. إيه أول حاجة تعملها؟",
+    "question": "ست بعد الولادة بأسبوع، بتهلوس وبتقول إن الـ baby بتاع الشيطان ولازم يتخلص منه. إيه أول حاجة تعملها؟",
     "options": [
      "تبدأ SSRI",
-     "تاخد الـ baby منها وتبلغ child protection",
+     "تاخد الـ baby منها وتبلغ child protection",
      "تعمل تحليل بول للمخدرات وتسيبه معاها",
      "تحجزها في قسم باطنة عادي"
     ],
     "correct": 1,
-    "why": "الإجابة الصح: تاخد الـ baby منها وتبلغ child protection."
+    "why": "الإجابة الصح: تاخد الـ baby منها وتبلغ child protection."
    },
    {
     "id": "psychiatry:37",
@@ -7330,7 +7330,7 @@ window.AMC_DATA = {
      "echo وأشعة صدر"
     ],
     "correct": 2,
-    "why": "تبليغ و isolation، Koplik في الـ measles."
+    "why": "تبليغ و isolation، Koplik في الـ measles."
    },
    {
     "id": "pediatrics:3",
@@ -7348,7 +7348,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:4",
     "chapter": "pediatrics",
-    "question": "طفل عنده ألسر على الـ belt والـ uvula بس، ومفيش حاجة على الإيد والرجل. التشخيص؟",
+    "question": "طفل عنده ألسر على الـ belt والـ uvula بس، ومفيش حاجة على الإيد والرجل. التشخيص؟",
     "options": [
      "herpangina",
      "scarlet fever",
@@ -7361,7 +7361,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:5",
     "chapter": "pediatrics",
-    "question": "baby 9 شهور، ويز و fever ورشح، saturation 91%. إيه الـ investigation المطلوب؟",
+    "question": "baby 9 شهور، ويز و fever ورشح، saturation 91%. إيه الـ investigation المطلوب؟",
     "options": [
      "تحليل دم",
      "PCR",
@@ -7374,7 +7374,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:6",
     "chapter": "pediatrics",
-    "question": "نفس الـ baby، إيه الدواء الممنوع؟",
+    "question": "نفس الـ baby، إيه الدواء الممنوع؟",
     "options": [
      "bronchodilator",
      "paracetamol",
@@ -7395,7 +7395,7 @@ window.AMC_DATA = {
      "مضاد حيوي"
     ],
     "correct": 0,
-    "why": "prednisolone, لأنه بيقلل الـ inflammation."
+    "why": "prednisolone, لأنه بيقلل الـ inflammation."
    },
    {
     "id": "pediatrics:8",
@@ -7478,7 +7478,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:14",
     "chapter": "pediatrics",
-    "question": "طفل عنده fever ومفيش أي فوكس. إيه الـ investigation المطلوب؟",
+    "question": "طفل عنده fever ومفيش أي فوكس. إيه الـ investigation المطلوب؟",
     "options": [
      "serology",
      "أشعة صدر",
@@ -7519,18 +7519,18 @@ window.AMC_DATA = {
     "chapter": "pediatrics",
     "question": "طفل عنده راش على الجسم كله. امتى يرجع المدرسة؟",
     "options": [
-     "لما الـ physical تنشف",
+     "لما الـ physical تنشف",
      "بعد 5 أيام",
      "بعد 24 ساعة من المضاد الحيوي",
      "بعد 3 أسابيع"
     ],
     "correct": 0,
-    "why": "لما الـ physical تنشف."
+    "why": "لما الـ physical تنشف."
    },
    {
     "id": "pediatrics:18",
     "chapter": "pediatrics",
-    "question": "طفل عنده كحة طويلة المفعول بقالها 4 أسابيع. إيه الـ investigation؟",
+    "question": "طفل عنده كحة طويلة المفعول بقالها 4 أسابيع. إيه الـ investigation؟",
     "options": [
      "مزرعة بلغم",
      "أشعة صدر",
@@ -7556,7 +7556,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:20",
     "chapter": "pediatrics",
-    "question": "راجل طويل جدا و genitalia صغيرة ومخلفش. الـ investigation؟",
+    "question": "راجل طويل جدا و genitalia صغيرة ومخلفش. الـ investigation؟",
     "options": [
      "ultrasound",
      "FSH",
@@ -7569,7 +7569,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:21",
     "chapter": "pediatrics",
-    "question": "ست قصيرة مفيش طمث. الـ investigation الأول؟",
+    "question": "ست قصيرة مفيش طمث. الـ investigation الأول؟",
     "options": [
      "ultrasound حوض",
      "karyotyping",
@@ -7621,7 +7621,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:25",
     "chapter": "pediatrics",
-    "question": "baby الـ bilirubin 290. العلاج؟",
+    "question": "baby الـ bilirubin 290. العلاج؟",
     "options": [
      "phototherapy",
      "مضاد حيوي",
@@ -7673,7 +7673,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:29",
     "chapter": "pediatrics",
-    "question": "نفس الـ baby ومفيش وريد. إيه البديل؟",
+    "question": "نفس الـ baby ومفيش وريد. إيه البديل؟",
     "options": [
      "cortisone",
      "glucagon",
@@ -7829,7 +7829,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:41",
     "chapter": "pediatrics",
-    "question": "طفل عنده عرجة بقالها 3 شهور، عنده 4 سنين، والأشعة بتوريك جزء من رأس الـ femur متاكل. التشخيص والعلاج؟",
+    "question": "طفل عنده عرجة بقالها 3 شهور، عنده 4 سنين، والأشعة بتوريك جزء من رأس الـ femur متاكل. التشخيص والعلاج؟",
     "options": [
      "Perthes - حوله للعظام",
      "SCFE - جراحة",
