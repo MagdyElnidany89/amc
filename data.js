@@ -3001,5 +3001,2486 @@ window.AMC_DATA = {
    ]
   }
  },
+ "amadex": {
+  "questions": [
+   {
+    "id": "ethics:99",
+    "chapter": "ethics",
+    "question": "A 42-year-old woman comes to your clinic complaining of a headache and requesting a sick leave certificate. She separated two years ago and currently lives with her two children, Sarah and Beth, 7 and 4 years old, respectively. She admits to smoking cigarettes and using alcohol regularly. During the examination, she looks depressed. More probing causes her to break into tears and confess that she cannot resist gambling. She has lost all of her money and cannot provide care for her children anymore. Which of the following would be the most appropriate next step in management?",
+    "options": [
+     "Refer her to specialist gambling treatment bodies (e.g., gamblers anonymous).",
+     "Inform the Child Protection Service.",
+     "Arrange for financial support.",
+     "Arrange for cognitive behaviour therapy.",
+     "Perform motivational interview."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:424",
+    "chapter": "ethics",
+    "question": "A 26-year-old female comes for cervical cancer screening by HPV testing. She never had sexual activity with a man but is a lesbian and has a girlfriend. She prefers to see a lesbian-friendly healthcare provider for her test. Which of the following would be the most appropriate action in this situation?",
+    "options": [
+     "She does not need cervical cancer screening.",
+     "Refer her to a lesbian-friendly clinic in the area.",
+     "Do the test yourself and then refer her to a gynecologist.",
+     "Ask your clinic nurse to do the test in your clinic.",
+     "Advise her to follow safe sex practice principles even with a female partner."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:593",
+    "chapter": "ethics",
+    "question": "A 31-year-old woman presents to your GP clinic to plan her mode of delivery at 38 weeks gestation. She insists that her mode of delivery be a cesarean section because she strongly believes that this is best for both her and her baby. She has had an uneventful pregnancy so far and has no indications for cesarea. You fully explain the risks of cesarean delivery and its complications to her and the baby, but she insists. Which one of the following statements is correct regarding this situation?",
+    "options": [
+     "Comply with her wish because she is right about the safety of cesarean section.",
+     "She should take a second opinion from an obstetrician.",
+     "Refuse to refer her for cesarean delivery because it is not indicated.",
+     "Refer her to an obstetrician for cesarean delivery.",
+     "Ask her to bring her husband for more discussion on the issue."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:605",
+    "chapter": "ethics",
+    "question": "You are a medical officer in a tertiary hospital. A patient is about to undergo abdominal surgery. When the patient is being transferred to the operating theatre, the nurse informs you that consent for the surgery has not yet been obtained. Which one of the following is the most appropriate step regarding consent?",
+    "options": [
+     "Send the patient to the operating room and ask the anesthesiologist to obtain the consent.",
+     "Obtain the consent yourself and send the patient for the surgery.",
+     "Download information from the internet and discuss it with the patient and obtain consent.",
+     "Call the treating surgeon and ask him to obtain consent.",
+     "Ask the attending nurse to obtain consent from the patient on his way to the operating theatre."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:606",
+    "chapter": "ethics",
+    "question": "A 67-year-old man presents to the emergency department with severe chest pain. An ECG is consistent with inferior myocardial infarction. Initial management with aspirin, oxygen, and morphine is done. While arrangements are made to transfer the patient for percutaneous coronary intervention, he becomes pulseless and unconscious. Cardiac monitoring shows ventricular fibrillation. He is immediately managed with defibrillation and regains his consciousness and pulse again. He then asks you not to resuscitate him again if anything happened to him. Which of the following is the most appropriate approach?",
+    "options": [
+     "Assess his mental competence.",
+     "Write \"do not resuscitate\" order in his file.",
+     "Overrule his request as this decision is irrational.",
+     "Ask his wife to convince him otherwise.",
+     "Refer the case to the Guardianship Court."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:607",
+    "chapter": "ethics",
+    "question": "A 49-year-old married man is brought to the Emergency Department with internal bleeding from injuries sustained in a motor vehicle crash. The patient has been stabilized but requires a blood transfusion prior to planned emergency surgery. When he is asked to give consent for the transfusion, he states that blood transfusion is forbidden in his religion. Which one of the following is the most appropriate next step in management?",
+    "options": [
+     "Assess the patient's decision-making capacity to refuse the transfusion.",
+     "Call the patient's wife to obtain consent for the transfusion.",
+     "Call the Guardianship Court for consent.",
+     "Proceed with transfusion against the patient's wish.",
+     "Talk to the patient about blood substitutes and ask him if he would like to consider them."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:639",
+    "chapter": "ethics",
+    "question": "The mother of an eight-year-old boy brings him to your practice with complaints about his behavior. She believes that her son has recently become rude and does not listen to her. She sometimes beats him and locks him up in a room as a punishment for his behavior. The mother also mentions that she has become irritable recently and cannot sleep as usual. Which one of the following is the most appropriate step in management?",
+    "options": [
+     "Talk to the boy.",
+     "Notify the Child Protection Service.",
+     "Refer the mother to Good Parenting programs.",
+     "Inform the police about the child abuse.",
+     "Refer the mother for psychiatric counselling."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:713",
+    "chapter": "ethics",
+    "question": "A 17-year-old boy is admitted to the emergency department due to progressive right lower quadrant abdominal pain. The patient is febrile and confused. Investigation establishes the diagnosis of a perforated appendicitis. He is booked for emergency laparotomy. His 18-year-old sister accompanies her. Which one of the following is correct regarding the consent for the surgery?",
+    "options": [
+     "The consent should be obtained from the patient.",
+     "The consent should be obtained from the sister.",
+     "Two doctors are required to give consent.",
+     "The consent should be obtained from the parents.",
+     "There is no need for the consent as the case is an emergency."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:714",
+    "chapter": "ethics",
+    "question": "A 75-year-old man is brought to the hospital with a reduced level of consciousness. CT scan of the head shows epidural hematoma requiring non-urgent surgery. You are unable to discuss the procedure with the patient due to his decreased level of consciousness. His spouse and the eldest son are present. His spouse says that her husband never wanted to come to the hospital and would never want to be resuscitated or have any surgery on him. His son requests you to do everything possible to save his father's life. Which one of the following is the most appropriate action?",
+    "options": [
+     "Listen to his son.",
+     "Arrange a family meeting to reach a consensus.",
+     "Apply for guardianship.",
+     "Listen to his wife.",
+     "Request the medical superintendent to assess the patient capacity."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:715",
+    "chapter": "ethics",
+    "question": "After a course of full investigation on a 67-year-old woman, the diagnosis of pancreatic cancer is established. You, as the treating doctor, are approaching the patient's room to break the news to her when the patient's son steps forward and asks you not to tell her mother about the diagnosis. He argues that his mother is very fragile at the moment and that telling her about the diagnosis will make her worse. You assess the patient's file. The consent form does not have any instructions regarding the patient's wish as to whether she wants to be informed of the diagnosis. Which one of the following is the most appropriate action to take?",
+    "options": [
+     "Tell the son that your decision cannot be based on the relatives' recommendations.",
+     "Do not inform the patient of the diagnosis as it is not mentioned in the file whether she wants to be informed of the diagnosis.",
+     "Arrange a family meeting to further discuss the issue.",
+     "Refer the case to the Guardianship Court.",
+     "Withhold the information from the patient as it may lead to an emotional breakdown."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:716",
+    "chapter": "ethics",
+    "question": "Sue, an 18-year-old girl, presents to your clinic with lower abdominal pain and fishy-smelling vaginal discharge for the past three days. You are a male doctor and a female nurse is on duty at the clinic. You mention to the patient that she needs a vaginal examination, but she declines to be examined by you and says that she wants a female doctor to examine her. Which one of the following is the most appropriate action in this situation?",
+    "options": [
+     "Call her boyfriend to be present while you are examining her.",
+     "Treat the patient without vaginal examination.",
+     "Convince the patient that female chaperon will be present during the examination.",
+     "Defer the examination and inform the patient about the associated risks of not doing the examination.",
+     "Ask the nurse to perform the vaginal examination."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:717",
+    "chapter": "ethics",
+    "question": "A mother brings her 18-year-old mentally retarded daughter who is eight weeks pregnant. The mother requests an abortion for her daughter as she is unable to look after herself. The patient does not want an abortion. Which one of the following is the most appropriate action to take?",
+    "options": [
+     "Perform medical abortion as it is close to nine weeks; otherwise she will require surgical abortion.",
+     "Do not perform abortion as the patient did not consent.",
+     "Refer the matter to Family Court.",
+     "Get consent from the local council.",
+     "Discuss the matter with the father of the girl in a week."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:814",
+    "chapter": "ethics",
+    "question": "A 34-year-old man is brought to the emergency department with a fever, headache, and a change in mental status leading to significant disorientation. Head CT scan is obtained which is normal. Based on the diagnosis of meningitis, he is planned to be started on intravenous antibiotics after a lumbar puncture is performed. The patient is agitated and is fighting with anyone who tries to get near him. Some of his friends from work accompany him. Every time an LP is about to be attempted, the patient pushes away the LP needle. Which one of the following would be the most appropriate action to take in this situation?",
+    "options": [
+     "Sedate the patient and perform the LP.",
+     "Wait for his relatives to arrive for consent.",
+     "Use blood cultures as an alternative.",
+     "Arrange for a brain MRI.",
+     "Ask his co-workers to sign the consent form."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:818",
+    "chapter": "ethics",
+    "question": "A 25-year-old man is involuntarily admitted to the mental health ward for treatment of psychosis. On physical examination, he is found to have a 5x5 cm ulcer on the plantar surface of his left foot, requiring wound debridement, irrigation, and intravenous antibiotics. Which one of the following is the most appropriate approach regarding consent for the treatment of his wound?",
+    "options": [
+     "No consent is required as the patient is already involuntarily admitted.",
+     "Take consent from the treating psychiatrist.",
+     "Take consent from the patient.",
+     "Contact the patient's family for informed consent.",
+     "Apply to the mental health tribunal for consent for wound debridement."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:834",
+    "chapter": "ethics",
+    "question": "An Indigenous woman brings her four-month-old boy for vaccination. During the interview, she does not make any eye contact and avoids conversations. When you ask her to hold the child for you so that you can inject the vaccine she denies it. Which one of the following would be the most appropriate management?",
+    "options": [
+     "Send a nurse for a home visit.",
+     "Check her behavior in the next visit.",
+     "Ask one of her family members to accompany her in the next visit.",
+     "Call the Child Protection Service.",
+     "Involve her in a parental program."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:840",
+    "chapter": "ethics",
+    "question": "A 73-year-old woman has a living will clearly mentioning that she does not wish to be admitted if she is terminally ill. Today, she is brought to the Emergency Department after she sustained a fall at home and had a femoral neck fracture. In the emergency department, she becomes drowsy after a morphine shot is given to her for pain control. Regarding her will, which one of the following would be the next best step in management?",
+    "options": [
+     "Arrange for transferring to the operating room for surgical fixation of the fracture.",
+     "Arrange a family meeting.",
+     "Admit her.",
+     "Refer her for palliative care.",
+     "Check the validity of her will."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:847",
+    "chapter": "ethics",
+    "question": "A 26-year-old immigrant man stole a car and while on the run he hits a woman on the road, eventually he ended up hitting the guardrail in a highway and injuring himself. He is in the hospital now and behaves aggressively and rude. He requires orthopaedic attention and care. While in the ward, he insists to smoke a cigarette but smoking is not allowed in the ward. He warns you, as his treating doctor, that he will sue you because he knows many influential people and will make you lose your job. Which one of the following is the most appropriate action in this situation?",
+    "options": [
+     "Discharge him because he is not cooperative.",
+     "Contact immigration authorities to take over for legal proceeding.",
+     "Tell him that you can only give him nicotine gum or patch.",
+     "Call the police to arrest him and take over.",
+     "Take him to a safe place and let him smoke under supervision."
+    ],
+    "correct": 4,
+    "why": null
+   },
+   {
+    "id": "ethics:874",
+    "chapter": "ethics",
+    "question": "You are the on-call psychiatrist on a night shift when you are informed by the nurse of the psychiatric ward that a 48-year-old lady with severe depression has refused to eat or drink for the past two days. She believes she does not have bowels. She was brought to the hospital by her son. On examination, she is severely dehydrated but refuses to receive any oral intake. Electroconvulsive therapy (ECT) is considered for her by you as an authorized psychiatrist for ECT, but she refuses to give consent to the procedure. Which one of the following is the most appropriate next step in her management?",
+    "options": [
+     "Take consent for ECT from her son.",
+     "Take consent from the Mental Health Tribunal.",
+     "Take consent from hospital administrator.",
+     "Treat her with ECT without consent under duty of care.",
+     "Give her nasogastric feeding and anti-depressants."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:876",
+    "chapter": "ethics",
+    "question": "A 52-year-old woman is involuntarily admitted to the psychiatric ward due to major depression with psychotic features. She refuses to take anything by mouth including her medications because she believes that she will die if she eats. Electroconvulsive therapy (ECT) has been decided for her as a life-saving measure and explained to her but she refuses to consent to this treatment. She is clinically stable for now. Which one of the following is the next best step in her management?",
+    "options": [
+     "Take consent from the Mental Health Tribunal.",
+     "Give ECT without consent under duty of care.",
+     "Obtain consent from her husband.",
+     "Give her nasogastric feeding and anti-depressants.",
+     "Obtain consent from the hospital administrator."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:913",
+    "chapter": "ethics",
+    "question": "You are a resident of the emergency department. An angry father approaches you because the social worker has been asking him if he has punished his child physically. The child is five years old and has been in the Emergency Department four times this year with several episodes of trauma not consistent with the alleged history given by the parents. Today, the child is brought with a complaint of slipping into a hot bathtub with a burn wound on his legs. The father threatens to sue you and says how dare you think about that about me, I love my son! Which one of the following would be the most appropriate next step in management?",
+    "options": [
+     "Admit the child to remove him from the possibly dangerous environment.",
+     "Call the police.",
+     "Ask the parents if there has been any abuse.",
+     "Speak to the wife privately about possible child abuse.",
+     "Report the family to child protective services."
+    ],
+    "correct": 4,
+    "why": null
+   },
+   {
+    "id": "ethics:916",
+    "chapter": "ethics",
+    "question": "During visiting an 82-year-old man for an upper respiratory tract infection, you notice multiple bruises on different body parts. He lives with his daughter and her boyfriend and confides in you that the bruises are the result of being physically abused by her daughter's boyfriend. He adamantly insists that you should not inform the police or any other authorities because he can deal with his problem by himself. You perform a mental status exam, including a Serial seven, the result of which is normal. Which one of the following would be the most appropriate management option in this situation?",
+    "options": [
+     "Discharge him home after the management of the bruises.",
+     "Obey his wish but arrange for regular follow-ups.",
+     "Ask him to see a social worker before he leaves the hospital.",
+     "Inform the daughter about abuse so that she knows what is happening with her father.",
+     "Notify the police immediately."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:929",
+    "chapter": "ethics",
+    "question": "A 22-year-old Aboriginal man is on the waiting list for a kidney transplant due to end-stage renal disease (ESRD). In the meanwhile, he is on dialysis three times a week. He has presented to you as his treating physician and says he does not want to undergo dialysis and wants to withdraw from treatment. Which one of the following would be the most appropriate action to take?",
+    "options": [
+     "Arrange for a donor for him.",
+     "Ignore his wish and treat him.",
+     "Arrange a family meeting.",
+     "Discuss his decision with him to make sure he understands the consequences.",
+     "Refer the case to the court."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:934",
+    "chapter": "ethics",
+    "question": "A mother brings her two-year-old daughter to your clinic because she is concerned about a lesion on her child's external genitalia. On examination, the lesions turn out to be genital warts (condyloma acuminata). The mother has a history of treatment for CIN1 cervical dysplasia. Which one of the following can be the most likely cause of her genital wart?",
+    "options": [
+     "Perinatal infection from the mother.",
+     "Sexual abuse.",
+     "Primary infection.",
+     "Breastfeeding.",
+     "Autoinoculation."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:958",
+    "chapter": "ethics",
+    "question": "You are assessing a 16-year-old girl, who has cut her wrist intentionally. You talk to her and after a thorough assessment you are reassured that she is not suicidal, nor does she have any suicidal ideations at the moment. Her parents separated two years ago. Currently, she is living with her mother, but she wishes to live with her father. Both her parents and the school psychologist are concerned about her and insist to be informed of her condition. Which one of them should you inform?",
+    "options": [
+     "Only the father.",
+     "Only the mother.",
+     "Both parents.",
+     "Only the school psychologist.",
+     "None of them."
+    ],
+    "correct": 4,
+    "why": null
+   },
+   {
+    "id": "ethics:968",
+    "chapter": "ethics",
+    "question": "One of your patients is a 37-year-old doctor who is just recently been diagnosed to be HIV positive. You are the only one who knows about this. Which one of the following are you legally obliged to inform?",
+    "options": [
+     "His hospital administrator.",
+     "Medical Board.",
+     "His patients.",
+     "His patients only if he performs surgeries where transmission is possible.",
+     "No one without his consent."
+    ],
+    "correct": 4,
+    "why": null
+   },
+   {
+    "id": "ethics:975",
+    "chapter": "ethics",
+    "question": "A 34-year-old construction worker presents to your clinic after a foreign body entered his left eye while working. He is from Algeria and does not speak English. His supervisor is accompanying him in the visiting room and asks if he could translate for the patient. Which one of the following is the most appropriate action to take in this situation?",
+    "options": [
+     "Ask for an accredited translator to be present.",
+     "Bring an accredited interpreter on the phone.",
+     "Ask the supervisor to leave the room and do not intervene because the patient's privacy could be breached.",
+     "Ask the patient if he wants his supervisor to do the interpretation.",
+     "Let the supervisor to do the interpretation."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:976",
+    "chapter": "ethics",
+    "question": "All of the following situations allow the doctor-patient confidentiality to be breached except:",
+    "options": [
+     "When the patient consents to allow personal details to be revealed to a third party.",
+     "If there are other health professionals who have a legitimate therapeutic interest in the care of the patient including medical students.",
+     "If there are other health professionals who have a legitimate therapeutic interest in the care of the patient excluding medical students.",
+     "If there is overriding public interest.",
+     "Where disclosure of the information is required or permitted by operation of the law."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:990",
+    "chapter": "ethics",
+    "question": "A mother brings her 6-month-old daughter for advice regarding the vaccination of her baby. The child has not received any vaccine so far because the mother believed it is more natural, but she was a little concerned after she read in an article that vaccination is beneficial for children. You explain to her the benefits of the child being vaccinated. In the end, she decides not to vaccinate her child. Which one of the following is the most appropriate approach in this situation?",
+    "options": [
+     "Inform child protection services.",
+     "Call the police as she is putting the baby's health at risk.",
+     "Inform the local community council.",
+     "Respect her decision.",
+     "Apply for guardianship to the guardianship court."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1035",
+    "chapter": "ethics",
+    "question": "A 6-year-old child is presented with multiple bruises. Based on reasonable grounds, you form the idea that the child has sustained physical abuse. Which one of the following is the most appropriate next action you should take?",
+    "options": [
+     "Full blood exam.",
+     "PT, APTT.",
+     "X ray.",
+     "Take photographs of the lesions.",
+     "Notify the Child Protection Service."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1036",
+    "chapter": "ethics",
+    "question": "A 13-year old girl comes to your GP clinic asking for options regarding abortion. She left home 12 months ago and is living with his 18-year-old boyfriend. Last evening, she went to a party where she became drunk and was forced to have unwanted sex with a man. She wants to know if she could have an abortion in case she gets pregnant. On examination, there is no evidence of trauma. Which one of the following should be notified first?",
+    "options": [
+     "Sexual assault service.",
+     "The police.",
+     "Her parents.",
+     "School.",
+     "Child protection services."
+    ],
+    "correct": 4,
+    "why": null
+   },
+   {
+    "id": "ethics:1037",
+    "chapter": "ethics",
+    "question": "A 13-year-old girl presents to your clinic asking for the termination of pregnancy. Three weeks ago, she was at a party where she was coerced to have unwanted sex with a stranger. Yesterday, using a home pregnancy test, she realised she is pregnant. She is a schoolgirl and lives with her parents. Which one of the following is the most appropriate next step in management?",
+    "options": [
+     "Inform the Child Protection Service.",
+     "Inform her parents of the event.",
+     "Terminate the pregnancy.",
+     "Inform the police.",
+     "Inform the Sexual Assault Services."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1038",
+    "chapter": "ethics",
+    "question": "A 17-year-old girl presents to your clinic requesting an abortion at 12 weeks of pregnancy. Her pregnancy is the result of a rape that happened a while back at a party while she was drunk. You are against abortion morally and think that abortion can be only ethical in cases of severe congenital anomalies. Which one of the following should be the most appropriate step in the management of this patient?",
+    "options": [
+     "Refer to another GP for a second opinion.",
+     "Inform her parents.",
+     "Inform the Sexual Assault Services.",
+     "Refer to a tertiary hospital for further management.",
+     "Perform the abortion despite your will."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1039",
+    "chapter": "ethics",
+    "question": "Melisa, 14 years old, presents to your practice for termination of pregnancy at 13 weeks gestation. She left home at the age of 12 years and has been living with her 20-year-old boyfriend for the last eight months against her parents' wishes. Her boyfriend left her after he knew she is pregnant. Which one of the following is the most appropriate next step in her management?",
+    "options": [
+     "Inform the Child Protection Service.",
+     "Refuse her request because she is underage.",
+     "Refer her for termination of pregnancy after consultation and obtaining informed consent.",
+     "Tell her that her parents should consent to pregnancy termination.",
+     "Contact the police because the sexual relationship was illegal due to the age difference."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1083",
+    "chapter": "ethics",
+    "question": "You have a patient with severe multiple sclerosis that is advanced and progressive, who now has developed renal failure secondary to diabetes. The patient is alert and has elected to put the DNR order in place at her own discretion. Today, he has presented for follow-up and you notice that he has a markedly elevated serum potassium of 8 mmol/L. Which one of the following is the most appropriate management for this patient?",
+    "options": [
+     "Dialysis cannot be done because of the DNR order.",
+     "You can do the dialysis if the DNR is reversed for the procedure.",
+     "Proceed with the dialysis; ignore the DNR order.",
+     "Give insulin and glucose until the DNR status is discussed with the family.",
+     "Seek a court order to overrule the DNR order."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1084",
+    "chapter": "ethics",
+    "question": "Robert, aged 68 years, is in the operating theatre undergoing a colon resection due to colon cancer. Prior to the surgery, the risks of the surgery were fully explained to him. After a discussion with the treating surgeon, he decided to sign a 'Not for Resuscitation (NFR)' form, if anything happens to him during the surgery or afterward. During the operation, he starts bleeding suddenly and profusely, and in a matter of seconds, before anything can be done, he becomes pulseless and his heart stops beating. The blood pressure is not recordable. Which one of the following is correct regarding this situation?",
+    "options": [
+     "Transfuse fluids and blood products, and resuscitate him as this has occurred as a complication of the surgery.",
+     "Do not resuscitate because the patient's blood pressure and pulse are not recordable and he has arrested.",
+     "You can give fluid, blood products and medications, but no chest compression or electric cardioversion.",
+     "Only administer intravenous fluids and blood products to restore circulating volume but do not perform chest compression or cardioversion.",
+     "DNR orders are not valid when they are not related to the underlying disease."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1085",
+    "chapter": "ethics",
+    "question": "A patient with Alzheimer's disease from a skilled-nursing facility is admitted to the hospital for severe upper gastrointestinal bleeding. The bleeding has not stopped despite multiple transfusions, octreotide, proton pump inhibitors, and endoscopy. He needs monitoring and evaluation in an intensive care unit. The patient has a DNR order in place by his legal guardian. Which one of the following is correct regarding this situation?",
+    "options": [
+     "Reverse the DNR order and transfer to the ICU as needed.",
+     "He cannot be DNR and be in the ICU.",
+     "Transfer to the ICU as needed; it is okay to be DNR in the ICU.",
+     "He can go to the ICU with the DNR but cannot go for surgery.",
+     "He can go to the ICU with the DNR but cannot be intubated."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1086",
+    "chapter": "ethics",
+    "question": "Sophia is an 82-year-old patient of yours, who has been under your care for the past eight years due to chronic obstructive pulmonary disease (COPD). A few months back she informed you that she had written a 'Do Not Resuscitate (DNR)' order. Today, she is brought to you by her family member with a complaint of severe dyspnoea. She looks drowsy and confused. Her family members appear quite concerned and ask you to treat her by any means. Which one of the following is the most appropriate action?",
+    "options": [
+     "Arrange a family meeting.",
+     "Do not give any treatment as she has a DNR order in place.",
+     "Admit her and assess for any need for ICU care.",
+     "Refer the case to guardianship tribunal.",
+     "Insert intravenous line and nasogastric tube and nothing more."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1087",
+    "chapter": "ethics",
+    "question": "An 86-year-old woman with a longstanding history of chronic obstructive pulmonary disease (COPD), has an advance directive of a DNR (do not resuscitate) order in place. She is now in the emergency department with a femoral neck fracture sustained at home. She is drowsy and disoriented. Her son and daughter are in the emergency department asking you to do whatever it takes to treat her. Which one of the following should be your next appropriate action?",
+    "options": [
+     "Inform her son and daughter that she will be given all necessary treatment.",
+     "Wait until she regains her consciousness and discuss the matter with her.",
+     "Inform your senior doctor.",
+     "Inform her son and daughter that there is nothing you can do as she is DNR.",
+     "Refer the case to Guardianship Tribunal."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1088",
+    "chapter": "ethics",
+    "question": "An 82-year-old man is admitted to the hospital with complicated bowel obstruction and booked for emergency surgery. He has a DNR order in place after he had a previous admission for another reason last year. He still wishes to be DNR. What should you do about the surgery?",
+    "options": [
+     "No surgery can be done on a patient who is DNR.",
+     "Reverse the DNR order for the surgery.",
+     "DNR is acceptable only if the surgery does not require intubation.",
+     "Surgery is acceptable while DNR if an additional consent is signed.",
+     "DNR does not preclude surgery; proceed with the surgery."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1089",
+    "chapter": "ethics",
+    "question": "A 76-year-old lady is brought to the Emergency Department by her daughter with a fractured femoral neck. She is unconscious and the 'Do Not Resuscitate (DNR)' status is unknown. Based on evaluations, she is in need of surgery for the fracture. Which one of the following is the most appropriate action in this situation?",
+    "options": [
+     "Ask if there is a DNR order in place first.",
+     "Proceed to the surgery without consent.",
+     "Ask for consent from her daughter.",
+     "Ask for consent from guardianship tribunal.",
+     "Refer her for palliative care."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1127",
+    "chapter": "ethics",
+    "question": "A 42-year-old patient of yours, who suffers from schizophrenia and is on controlled-release ziprasidone, presents for a follow-up. During the visit, you notice a mole on his face that is highly suspected to be melanoma. You explain that the mole should be excised and sent for pathology and further follow-up will be required, but he refuses and says the mole will heal on itself. Which one of the following is the most appropriate next step in management?",
+    "options": [
+     "Tell him about the risks of melanoma and the benefits of treatment.",
+     "Formal mental state examination.",
+     "Refer him for a psychiatric opinion.",
+     "Admit him involuntarily.",
+     "Refer the case to Mental Health Tribunal."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1180",
+    "chapter": "ethics",
+    "question": "A 38-year-old man, who is a known case of schizophrenia and is currently well-controlled on ziprasidone, sustains a bilateral fracture of his legs after he is hit by a car as a pedestrian. He is now in the emergency department and required surgery to fix the fractures, but he refuses the surgery despite being fully informed of his condition and the consequences of refusal. Which one of the following concepts should guide further management?",
+    "options": [
+     "Informed consent.",
+     "Utilitarianism.",
+     "Patient's autonomy.",
+     "Patient's best interest.",
+     "Incompetency."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1188",
+    "chapter": "ethics",
+    "question": "Nathalie, 72 years old, is a patient of yours with Alzheimer's disease. Today, she is in your office for a health check before she goes on a European tour for bushwalking. On examination, she has a mini-mental status exam (MMSE) score of 21/30. Which one of the following is the most appropriate action for you to take?",
+    "options": [
+     "Report her to immigration department.",
+     "Tell her that she should cancel her trip as she is unfit.",
+     "Tell her that she can go to the trip but should use her medications regularly.",
+     "Call her family and discuss the issue with them.",
+     "Reassure that she can take the trip."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1189",
+    "chapter": "ethics",
+    "question": "A 78-year-old woman, who is a patient in your GP clinic, presents to you for a health check-up before she goes on a European tour that includes bush walking and traveling through mountains. On examination, you notice a decline in her recent memory, as well as having trouble remembering new people's names and addresses. You perform a Mini-mental state exam (MMSE) for her, the result of which is 24/30. You recommend that she cancel her tour until a further assessment is carried out because due to her current condition, you think she is unfit to travel alone. She refuses and tells you that she will stick to her plan. Which one of the following is the next best step in management?",
+    "options": [
+     "Apply the case to Guardianship court.",
+     "Admit her to the hospital.",
+     "Contact the department of immigration and tell them about her condition.",
+     "Send her to a nursing home.",
+     "Do nothing."
+    ],
+    "correct": 4,
+    "why": null
+   },
+   {
+    "id": "ethics:1190",
+    "chapter": "ethics",
+    "question": "You are asked by community service to check on an old woman who lives alone and is reported by her neighbors. When you arrive, you knock but there is no response. After you find the front door open, you call her by name and introduce yourself as you step in. When you enter her house, the first thing you notice is a messy living room and a dirty kitchen with unwashed dishes piling up in the sink and rotting food on a plate. An old woman, who is disheveled and unkempt, walks out of a room, comes towards you, and calls you by another name. You have just started introducing yourself when she suddenly shouts at you to get out and leave her alone. When you try to calm her down and explain who you are and why you are at her home, she suddenly attacks you and takes a swing at you. Which one of the following should be the immediate response in this situation?",
+    "options": [
+     "Leave the house immediately.",
+     "Call the police.",
+     "Restrain her.",
+     "Sedate her.",
+     "Get a court order."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1191",
+    "chapter": "ethics",
+    "question": "You are a surgeon in the emergency department. A 71-year-old man with a documented history of Alzheimer's disease, who lives with his daughter, is brought to you. The patient is confused, cannot communicate with you, and does not appear to understand the situation. He is in urgent need of an immediate colostomy. You try to reach his daughter on the phone for consent but she is not available. Which one of the following is the most appropriate next step in management?",
+    "options": [
+     "Proceed with the surgery.",
+     "Wait until you can find the daughter and obtain consent.",
+     "Do not perform the surgery.",
+     "Perform the surgery after signatures from two other doctors.",
+     "Apply the case to the court for guardianship."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1192",
+    "chapter": "ethics",
+    "question": "A pregnant woman has presented for an antenatal visit. During the session, she admits to being beaten by her husband at home. She adds that her husband is an alcoholic and aggressive and sometimes he even punches and kicks her. However, he is very careful not to leave any marks or bruises as proof of physical abuse. Which one of the following is the most important step in response to this woman's alleged situation?",
+    "options": [
+     "Call the police.",
+     "Admit her to the hospital.",
+     "Talk her into calling the police.",
+     "Talk to her husband.",
+     "Refer them for marital counselling."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1203",
+    "chapter": "ethics",
+    "question": "One of your friends calls and tells you that he has come across some negative comments about you as a general practitioner on Facebook. You check and realize that a Tom has written many negative posts about you and the way you practice and approach your patients. One of his posts is a detailed story about how you mismanaged him for a sore throat 3 weeks ago. You check your files and you recognize him, a patient you treated for viral pharyngitis and refused to give antibiotics despite his insistence. Which one of the following is the most appropriate action you should take in the management of this situation?",
+    "options": [
+     "Inform your medical defense organization and seek advice.",
+     "Give feedback on his posts by explaining the nature of his condition and why you refused his requested treatment.",
+     "Write to ask him to remove the post.",
+     "Ignore him and his posts.",
+     "Contact Facebook and use its policies for removing the post."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1228",
+    "chapter": "ethics",
+    "question": "Martha, 54 years old, is a patient of yours, who has come to your office today for a health check. During the session, you notice that she is sad and worried, and is vaguely trying to communicate her concerns. Further probing reveals the issue: Her 16-year-old son is an addict and a drug dealer. She has been frequently beaten by him when she refuses to give him money for drugs. Which one of the following is the most important next step to consider regarding her problem?",
+    "options": [
+     "Call the police.",
+     "Tell her to seek shelter in a women's refuge center.",
+     "Inform the child protection service.",
+     "Admit the son to a rehabilitation center.",
+     "Arrange an appointment with the son."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1229",
+    "chapter": "ethics",
+    "question": "A 32-year-old woman presents to your GP practice with complaints of disturbed sleep, colicky abdominal pain, and headaches. During the examination, you notice several bruises over her arms, legs, and chest. Upon further inquiry, she confides in you that she has been beaten by her husband and this happens almost every few days. She then breaks into tears and tells you that she feels hopeless and helpless and is living in constant fear and stress. She insists that you not tell anybody about this, especially the police. Which one of the following is the most appropriate next step in management?",
+    "options": [
+     "Take photos of the bruises.",
+     "Call the police.",
+     "Tell her that she should call the police.",
+     "Give her the contact numbers for a safe shelter.",
+     "Counsel her about domestic violence."
+    ],
+    "correct": 4,
+    "why": null
+   },
+   {
+    "id": "ethics:1333",
+    "chapter": "ethics",
+    "question": "After a night shift, an emergency department physician goes to a public bar where he meets his friend. There, they use amphetamines for pleasure and spend some hours together in the bar drinking alcohol. You, as another doctor working in the same hospital, see him using drugs. His next shift starts in two hours. Which one of the following is the most appropriate next action to take?",
+    "options": [
+     "Inform the Medical Board.",
+     "Inform the Australian Health Practitioner Regulation Agency (AHPRA).",
+     "Leave him and say nothing.",
+     "Talk to him about not going to work under drug influence.",
+     "Report to the director of the emergency department."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1341",
+    "chapter": "ethics",
+    "question": "You are an intern in the surgery ward. There is an attending surgeon, who has had several anger outbursts since you started the ward. Once he becomes angry, he shouts at ward nurses and other staff. At one occasion, he confronted an operating room nurse during a surgery due to what he believed was irresponsibly from the nurse. When she tried to explain to him, he became angry and left the operating room after he shouted and insulted the nurse. Which one of the following is the best action you should take?",
+    "options": [
+     "Talk to the surgeon directly.",
+     "Talk to one of the attending surgeons.",
+     "Raise the problem at the interns meeting.",
+     "Report to the director of clinical training.",
+     "Report to the hospital manager."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1389",
+    "chapter": "ethics",
+    "question": "During your shifts, you come to know that one of the interns in your ward has been giving inappropriate doses of medications to patients on different occasions for the past several weeks. Which one of the following is the best action to take?",
+    "options": [
+     "Talk to the intern about your concern and his mistake.",
+     "Report to the supervisor of intern training.",
+     "Tell the ward nurse to help the intern.",
+     "Report to Medical Board.",
+     "Report to the hospital manager."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1480",
+    "chapter": "ethics",
+    "question": "You are a general practitioner in a general clinic. Albert and Mandy, husband and wife, are your regular patients. Albert has diabetes and recently survived a myocardial infarction. Mandy has come to you today and shows you a will that she says is signed by Albert. She says that Albert has made changes to his previous will and now this new will is signed by him. She asks you to sign the will as a witness. What should be your response to her request?",
+    "options": [
+     "Sign the will.",
+     "Refuse to sign the will.",
+     "Call Albert and ask if he confirms the will.",
+     "Seek legal advice from your medical indemnity.",
+     "Ask you clinic manager if you can sign the will."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1482",
+    "chapter": "ethics",
+    "question": "Jane is in your office for the laboratory test results you ordered 15 days ago when you suspected she may have systemic lupus erythematosus (SLE) based on her history and clinical findings. The test results confirm your diagnosis. You write a referral letter to a local rheumatologist for consultation. She wants to know for how long this referral letter is valid. Which one of the following would be your correct response to her question?",
+    "options": [
+     "Three months from the date of issue.",
+     "Three months from the first visit by the specialist.",
+     "Six months from the first visit by the specialist.",
+     "One year from the date of issue.",
+     "One year from the first visit by the specialist."
+    ],
+    "correct": 4,
+    "why": null
+   },
+   {
+    "id": "ethics:1498",
+    "chapter": "ethics",
+    "question": "You are a hospital medical officer (HMO) in a public hospital. An intern in your ward approaches you and says he has just started his rotation in this ward and has been under lots of stress lately. He cannot get enough sleep and feels down and irritated most of the time. He asks you for a prescription for some benzodiazepine to help him. Which one of the following should be the most appropriate response to this situation?",
+    "options": [
+     "Report him to the coordinator of interns program.",
+     "Report him to the medical board.",
+     "Ask him to see his general practitioner (GP).",
+     "Prescribe benzodiazepines for him.",
+     "Refer him to a support group."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1518",
+    "chapter": "ethics",
+    "question": "A 14-year-old girl presents to you, accompanied by her mother, for a health check. She asks to be examined alone without her mother in the room. During the examination, she requests a Chlamydia test. Based on your assessment, she appears to fully understand the test and the impact of the results. You take a swab to send to a local laboratory. After one week you receive the test result which is negative. Today, the mother called your office and tells you that she knows about her daughter being tested for Chlamydia and she wants to know the result. Which one of the following would be the most appropriate response to her request?",
+    "options": [
+     "Do not tell her.",
+     "Tell her that the test result is negative.",
+     "Tell her that the results have not come through yet.",
+     "Ask her to come with her daughter for the next appointment.",
+     "Tell her that you can disclose the results only to her daughter."
+    ],
+    "correct": 4,
+    "why": null
+   },
+   {
+    "id": "ethics:1520",
+    "chapter": "ethics",
+    "question": "Glen is a 32 years old patient of yours who has been recently found out to be HIV positive. Maggie, his wife, is also a patient in your office. In the last visit and after telling Glen about his diagnosis and counselling him about treatment options and preventive measures, you advised that he should tell her about his diagnosis and that she needs HIV testing, and if positive, treatment. Despite full explanations about the risks to his wife and the methods to inform her, he still refuses to tell his wife because he believes this could ruin their marriage and that he cannot afford to lose her in such a situation. You again explain to him that it is necessary for her good. He still refuses. Which one of the following would be the most appropriate next step in management?",
+    "options": [
+     "Inform health authorities.",
+     "Inform his wife.",
+     "Respect his confidentiality.",
+     "Tell him that she should practice safe sex as of now.",
+     "Apply for a court order for notification."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1526",
+    "chapter": "ethics",
+    "question": "You are counselling a 42-year-old patient who was diagnosed with HIV infection last month. He has been in a stable relationship with his girlfriend for the past eight months. He has had three visits to your office for consultation regarding referral, antiretroviral therapy, and further investigations for other sexually transmissible infections (STIs). He has STI once more than HIV. In the past visits, you talked about the importance of contact tracing. You told him that he should speak to her girlfriend about his disease and brings her in for HIV testing but every time he adamantly insists that it is his secret and he does not want anyone to know about it, in particular. During this visit, her girlfriend accompanies him and sits in the waiting room. You again emphasise that he should inform her; otherwise, her health is at more risk. He again refuses to tell her. Which one of the following is the most appropriate action you should take?",
+    "options": [
+     "Respect the patient's wishes.",
+     "Obtain a court order to inform his partner.",
+     "Consult with the ethics committee.",
+     "Personally notify her or notify the health department.",
+     "Advise safe sex."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1532",
+    "chapter": "ethics",
+    "question": "A mother brings her 16-year-old daughter for an assessment of her knee pain. In the examination room and while you are examining the girl, she privately tells you that she has had unprotected sex and asks for Chlamydia testing. You take a swab for testing and send it to the laboratory, the result of which comes back positive. A few days later, the mother calls you and says that her daughter has told her all about it and the test you performed and wants to know the test results. Which one of the following is the most appropriate action you should take?",
+    "options": [
+     "Tell the mother about the test result.",
+     "Tell her: \"I cannot tell you anything about your daughter's test results. No STD test result can be discussed or revealed over the phone, not even to the patient.\"",
+     "Tell her \"please ask your daughter to call for the results.\"",
+     "Tell her \"please bring your daughter for another appointment.\"",
+     "Tell her \"you should come over for test results because the issue cannot be discussed over the phone.\""
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1540",
+    "chapter": "ethics",
+    "question": "Nicole, 72 years, is one of your patients, who presented with a breast lump. Physical exam findings of an inverted nipple and peau-de-orange made you highly suspicious of breast cancer. You ordered a mammogram, the result of which confirmed the diagnosis of breast cancer. Her eldest son calls and tells you that he thinks that her mother has breast cancer and asks that you do not tell her mother of the diagnosis, if it turned out to be cancer, because she might become depressed. Which one of the following would be the most appropriate action in this situation?",
+    "options": [
+     "Tell her son that you should meet Nicole alone and you have to inform her of the diagnosis anyway.",
+     "Tell her son to bring all family members for a family meeting.",
+     "Arrange an appointment with the son for further discussion.",
+     "Call Nicole and ask her to bring a family member with her for the appointment.",
+     "Follow the son's wish, as breaking the news might put Nicole at risk."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1592",
+    "chapter": "ethics",
+    "question": "An 18-year-old Aboriginal man is brought to the emergency department of a local hospital. He is very agitated, hostile, and aggressive. When approached for care, he becomes even more distressed and starts yelling at the staff and threatening to kill them if they touch him. Verbal de-escalation fails to calm him down. After calling the security staff to take over the situation, which one of the following would be the most appropriate next step in management?",
+    "options": [
+     "Discharge him.",
+     "Call the police.",
+     "Involuntary admission to the hospital.",
+     "Asking for an Aboriginal health worker.",
+     "Restrain him."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1594",
+    "chapter": "ethics",
+    "question": "You, as medical doctors in a hospital, are assigned to review the files of doctors who have applied for a certain position in that hospital and report the eligible doctors to the hospital manager for further assessment. You realize that one of your colleagues, who is not involved in this process, is reading the applicants' files. Which one of the following is the most appropriate next step in this situation?",
+    "options": [
+     "Inform the medical board.",
+     "Report the issue to the hospital administrator.",
+     "Report the issue to AHPRA.",
+     "Talk to your colleague.",
+     "Report to your supervisor."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1618",
+    "chapter": "ethics",
+    "question": "You prescribe olanzapine for a female patient of yours. When she goes to fill her prescription, the pharmacist tells her that olanzapine can cause diabetes. She calls you and shares what the pharmacist mentioned and says she won't take it because her mother died of diabetes, and does not want to have the same fate. Which one of the following is the most appropriate action to take?",
+    "options": [
+     "Call the pharmacist and tell him it is not his area to discuss such issues with patients.",
+     "Advise that she should take another antipsychotic.",
+     "Arrange an early appointment to discuss the medication and adverse effects with her.",
+     "Report the pharmacist to AHPRA as he has acted beyond his professional boundaries and expertise.",
+     "Advise that she should stick to your treatment plan."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1670",
+    "chapter": "ethics",
+    "question": "You are assessing a patient presenting with a pilonidal sinus cyst. He consents to you taking a photo of the lesion and using it only to assess his condition. Regarding his consent, which one of the following are you legally allowed to do with the photos?",
+    "options": [
+     "Saving the photo on your mobile phone to assess the clinical course of the condition.",
+     "Transferring the photo to a colleague's phone for consultation.",
+     "Sharing the photo on your social media.",
+     "Sharing the photo with a group of medical doctors for case discussion.",
+     "Using the photo for an academic conference."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1684",
+    "chapter": "ethics",
+    "question": "Mary and John, an infertile couple, finally conceive through in-vitro fertilization (IVF). They are in your office today for prenatal care and discussing whether they can sell the leftover eggs, sperm, and embryos. Which of the following is correct regarding selling sperm, eggs, or embryos in Australia?",
+    "options": [
+     "It is illegal to sell the embryos, but eggs and sperms can be sold.",
+     "It is legal to sell the eggs, sperms, and embryos.",
+     "It is illegal to sell sperms, egg, or embryos.",
+     "It is illegal to sell eggs and embryos but legal to sell sperms.",
+     "It is illegal to sell sperms, but embryos and eggs can be sold."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1698",
+    "chapter": "ethics",
+    "question": "Concerned parents of a 2-week old male baby have brought him to the Emergency Department after he was found dead in the cot. Which one of the following should be considered first?",
+    "options": [
+     "Notifying the coroner.",
+     "Notifying the police.",
+     "Reporting to the registry of deaths.",
+     "Filling out the cause of death form and issuing a death certificate.",
+     "Notifying the child protection service."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1724",
+    "chapter": "ethics",
+    "question": "A 56-year-old woman presents to your GP practice requesting a prescription of oxycodone for her painful knees due to long-standing osteoarthritis. She is from interstate and arrived in Victoria 2 weeks ago to stay with her daughter. She hands over a prescription letter from her local GP back at home. On further questioning about the medication history and if she is having any concerns, she admits to having an addiction to narcotics years ago but not anymore. Which one of the following would be the most appropriate approach in this situation?",
+    "options": [
+     "Give her a prescription for oxycodone.",
+     "Call her doctor and ask about the prescription.",
+     "Deny her request.",
+     "Call your local pharmacy and ask if you can give her a prescription.",
+     "Give her a non-opiate painkiller instead."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1742",
+    "chapter": "ethics",
+    "question": "You are an intern in a psychiatric ward in a teaching hospital where you are approached by Melany who is a patient's sister admitted to the ward. She is quite distressed and worried as her brother just confided in her that he is going to kill himself and end it tomorrow. She asks for help with that. Which one of the following would be the most appropriate approach in this situation?",
+    "options": [
+     "Inform the police immediately.",
+     "Do not interfere as it is the patient's wish and decision.",
+     "Advise her to persuade her brother to talk to you.",
+     "Call the intern program supervisor.",
+     "Talk to a senior doctor in the ward."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1786",
+    "chapter": "ethics",
+    "question": "An 85-year-old woman, a frequent patient of the hospital where you work, visits you to inquire about the contents of her living will. You have previously attended to her case as one of her physicians. She is very friendly with the hospital staff, nurses, and other medical workers and tells you that 'she sees you as family'. She lives alone and has an estranged relationship with her children, who live abroad. She would like to know if you would be willing to inherit her possessions should the time come for her death. What is the most appropriate course of action?",
+    "options": [
+     "Politely ask her to leave the hospital.",
+     "Call security to escort her out.",
+     "Refer her to a lawyer who is knowledgeable regarding a living will.",
+     "Tell her that you can only explain the medical terms.",
+     "Help her write the living will."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1802",
+    "chapter": "ethics",
+    "question": "A 25-year-old man is brought to the emergency department by an ambulance after he was found on the streets behaving bizarrely and reported to the police. During the initial assessment, he cooperates nicely and interacts appropriately and seems to be oriented to time, place, and people but at some point, he mentions that he is feeling the urge to punch you in the face as you do not understand him. He believes that neighbors represent the spirit and elections are a way of telecommunication with the higher realm. When you ask him how he knows these, he says God speaks to him and gives him directions to save the world from a network of sinister beings crawling over the internet. Which one of the following is the most appropriate next step in management?",
+    "options": [
+     "Give him 10mg of haloperidol and wait to see if it works.",
+     "Ask a nurse to help you restrain him.",
+     "Call security immediately.",
+     "Perform a urinary drug screen test.",
+     "Involuntary psychiatric admission."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1820",
+    "chapter": "ethics",
+    "question": "You are an intern in a teaching hospital. To the best of your knowledge, you are aware that cases of accidental needle injuries are managed appropriately and based on local protocols. There is an ongoing accreditation process in place, in that regard, from health authorities, and you are asked to express your opinion about the subject. Which one of the following would be the most appropriate approach?",
+    "options": [
+     "Say there is no problem executing the protocol and all needle stick injuries are managed appropriately.",
+     "Share your understanding of the protocol and how it runs in the hospital.",
+     "Give an example of a case you know and how it was managed.",
+     "Leave the answer to your supervisors.",
+     "Tell them you do not know all the details and cannot give them accurate information."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1832",
+    "chapter": "ethics",
+    "question": "You have been assigned to visit Martha, a 13-year-old girl living in a shelter home because the shelter staff has raised concerns about her well-being and safety. During the visit, you notice several bruises of different ages over her legs, arms, and forearms and a few superficial cuts on her left wrist. Which of the following is the most appropriate action to take?",
+    "options": [
+     "With her consent, take a psychiatric history.",
+     "Refer her for psychological assessment.",
+     "Ask her if she wants you to inform the child protection service.",
+     "Call the police and share your concerns.",
+     "Find a safer shelter for her."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1834",
+    "chapter": "ethics",
+    "question": "Tara, 6 years old, was brought in by her foster parents to the clinic for cold symptoms. She has been living with the family for the past six months and has just started school. During the consultation, she seemed withdrawn and avoided eye contact. To you, she seems a bit worried and anxious. You consider the possibility of child abuse. Of the following options, which one is least likely to be present in a child victim of sexual abuse?",
+    "options": [
+     "Delaying the foster parents.",
+     "Bruises on the buttocks.",
+     "Vaginal discharge.",
+     "Anxiety.",
+     "Bedwetting."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1836",
+    "chapter": "ethics",
+    "question": "Which of the following is a reliable indicator of Neisseria gonorrhea in children less than 12 years old who are suspicious of being sexually abused?",
+    "options": [
+     "Painful vagina examination.",
+     "Excoriation marks around the genitalia.",
+     "Wider-than-usual hymenal opening.",
+     "Painless urethral purulent discharge.",
+     "Child's disclosure of sexual abuse."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1840",
+    "chapter": "ethics",
+    "question": "Will, 13 years old, is brought in for the assessment of back pain by his mother. When you want to examine him, he asks if the examination can be carried out in the absence of his mother as he feels embarrassed to take off his clothes in front of her. When alone in the room with you, he confides that he has been molested by his stepfather, who married his mother two years ago. Which one of the following is the most appropriate next step in management?",
+    "options": [
+     "Call the police.",
+     "Talk to the mother regarding the potential sexual abuse and their options.",
+     "Perform a complete forensic examination and document the details.",
+     "Ask for his permission to contact the child protection services.",
+     "Refer for a second opinion."
+    ],
+    "correct": 0,
+    "why": null
+   },
+   {
+    "id": "ethics:1842",
+    "chapter": "ethics",
+    "question": "David, 7 years old, had a preliminary diagnosis of acute lymphoblastic leukemia (ALL), for which he was referred to an oncologist. The oncology team has decided to start him on chemotherapy, and it is believed that without treatment, David's condition will deteriorate progressively and will have less chance of survival. David's parents hold a strong belief that chemotherapy is toxic and will not benefit David. Instead, they believe in the healing power of faith and prayer, and they insist that they treat him in their own way, with measures such as cleansing diet and energy healing. Explaining the importance of prompt treatment for David is to no avail, as they seem as possible fails to convince them otherwise. Which of the following will be the most appropriate course of action in this situation?",
+    "options": [
+     "Ignore the parents' wishes and beliefs and proceed to the chemotherapy in David's best interest.",
+     "Follow their wishes, as they are David's decision-makers, and no one can force them to act against their beliefs.",
+     "Seek an urgent court hearing for decision-making regarding the treatment.",
+     "Refer the case to the child protection services as this is a case of negligence.",
+     "Ask for the advice of an Ethics Committee to resolve the conflict between the parents' decision and David's best interest."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1846",
+    "chapter": "ethics",
+    "question": "You are working as an internal medicine registrar in a hospital ward when you have frequently noticed that one of the ward doctors attending his workplace smelled of alcohol. On several occasions, he had written the wrong dose of medications for his patients, and you noticed that directly or were notified of such errors by the nursing staff. Which of the following is the most appropriate action to take?",
+    "options": [
+     "Report him to AHPRA.",
+     "Talk to him privately and share with him your concerns.",
+     "Call the police.",
+     "Report him to your supervisor.",
+     "Report him to the hospital manager."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1850",
+    "chapter": "ethics",
+    "question": "Martha brought Daniel, her 8-year-old son, to your practice because he had not felt good this morning and vomited twice. Your diagnosis is viral gastroenteritis, and you explain your management plan to her and issue a medical certificate for him for school. Martha also requests a medical certificate for herself because she did not go to work today to bring Daniel to you. Which of the following is the appropriate action regarding her request?",
+    "options": [
+     "Tell her you need a written request from her employer before issuing a certificate.",
+     "Consult with your clinic manager.",
+     "Issue a carer's certificate.",
+     "Refuse to give the certificate.",
+     "Tell her that Daniel's medical certificate is all she needs to present to her employer."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1854",
+    "chapter": "ethics",
+    "question": "As a male doctor, you receive a call from a female patient of yours. She invites you out for a coffee and makes it clear that the purpose of this meeting is to discuss her recent changes in mood with you. Which of the following is the action you have to take?",
+    "options": [
+     "Report the patient to the clinic manager.",
+     "Accept the invitation, but make sure you set clear professional boundaries.",
+     "Terminate your doctor-patient relationship.",
+     "Decline the invitation and explain why you cannot do it.",
+     "Report the patient to AHPRA."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "ethics:1856",
+    "chapter": "ethics",
+    "question": "Fatima, eight years old, has been referred to you for an assessment of her unusual behaviour at school. She recently started exhibiting sexual mannerisms and showing her genitalia to her classmates at school. She is distracted in class, and her school performance is dropping. Which of the following is the most important action in this situation?",
+    "options": [
+     "Reassurance as sexual curiosity can be a normal developmental stage.",
+     "Inform the police.",
+     "Inform the child protection service.",
+     "Refer for psychological assessments.",
+     "Review in one month."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1864",
+    "chapter": "ethics",
+    "question": "During a pelvic examination on a 35-year-old female patient presenting with vaginal discharge, she expresses discomfort and pain and asks you to stop. Which of the following is the best immediate action?",
+    "options": [
+     "Explain to her that the examination is crucial to reaching a diagnosis and ask her to bear with you for a bit longer.",
+     "Immediately stop the examination, ensure her comfort, and provide support.",
+     "Tell her you can give her sedatives for the discomfort so the examination can be resumed and concluded.",
+     "Shorten the examination.",
+     "Stop the examination, document the patient's refusal to continue the exam, and arrange another appointment for further management."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1865",
+    "chapter": "ethics",
+    "question": "During a pelvic examination on a 35-year-old female patient presenting with vaginal discharge, she expresses discomfort and pain and asks you to stop. Which of the following is the best immediate action?",
+    "options": [
+     "Explain to her that the examination is crucial to reaching a diagnosis and ask her to bear with you for a bit longer.",
+     "Immediately stop the examination, ensure her comfort, and provide support.",
+     "Tell her you can give her sedatives for the discomfort so the examination can be resumed and concluded.",
+     "Shorten the examination.",
+     "Stop the examination, document the patient's refusal to continue the exam, and arrange another appointment for further management."
+    ],
+    "correct": 1,
+    "why": null
+   },
+   {
+    "id": "ethics:1868",
+    "chapter": "ethics",
+    "question": "Janet, a 30-year-old woman who has been under your care for over five years, is very pleased, satisfied, and happy with the care you have provided her, and offers to give you an expensive watch as a token of her appreciation. Which of the following is the best response in this situation?",
+    "options": [
+     "Refuse the gift and refer her to another doctor, as the professional boundaries are at risk of erosion.",
+     "Tell her it would be unnecessary. Instead, she may write a positive review on social media or send you a letter expressing her satisfaction.",
+     "Acknowledge her appreciation but politely decline her offer and explain the importance of professional boundaries.",
+     "Accept the gift from her as a gesture of appreciation.",
+     "Accept the gift, but inform your clinic manager about it."
+    ],
+    "correct": 2,
+    "why": null
+   },
+   {
+    "id": "ethics:1870",
+    "chapter": "ethics",
+    "question": "Assane, 78 years old, is admitted to the hospital due to flu. He has advanced Alzheimer's disease and is no longer able to eat, drink, or communicate independently. A court of law has appointed her daughter, Fatima, his legal guardian. The treating doctor recommends artificial nutrition and hydration for Assane. At the same time, his daughter is unsure whether this decision is aligned with her father's expressed wishes and best interests and advises against this proposed treatment. Which of the following is the best action in this scenario?",
+    "options": [
+     "Withhold the treatment, instead, concentrate on providing comfort for Assane.",
+     "Respect Fatima's decision as Assane's legal guardian.",
+     "Proceed with initiating artificial nutrition and hydration (ANH) based on the healthcare team's recommendation.",
+     "Consult with the ethics committee.",
+     "Convince Fatima that her decision is against her father's best interest."
+    ],
+    "correct": 3,
+    "why": null
+   },
+   {
+    "id": "psychiatry:1",
+    "chapter": "psychiatry",
+    "question": "بنت 15 سنة، جابتها أمها لأن الدورة مجتش عليها أبدًا والثدي مش متطور، والـ BMI 15. إيه أهم تحليل تعمله؟",
+    "options": [
+     "هرمونات FSH وLH",
+     "أشعة مقطعية على المخ",
+     "electrolytes والبوتاسيوم",
+     "تحليل TSH"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: electrolytes والبوتاسيوم."
+   },
+   {
+    "id": "psychiatry:2",
+    "chapter": "psychiatry",
+    "question": "نفس البنت السابقة، إمتى يبقى عندك حق تحجزها في المستشفى غصب عنها؟",
+    "options": [
+     "لو الـ BMI أقل من 14 أو البوتاسيوم واطي أو المؤشرات الحيوية غير مستقرة",
+     "لو رفضت العلاج النفسي",
+     "لو أمها طلبت الحجز",
+     "لو الوزن أقل من الطبيعي بشوية"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: لو الـ BMI أقل من 14 أو البوتاسيوم واطي أو المؤشرات الحيوية غير مستقرة."
+   },
+   {
+    "id": "psychiatry:3",
+    "chapter": "psychiatry",
+    "question": "بنت وزنها طبيعي، بتاكل كميات كبيرة وبعدها ترجع، وعندها جروح في ظهر إيدها وقرح في بقها. إيه الدوا المفضل؟",
+    "options": [
+     "مضاد ذهان",
+     "ليثيوم",
+     "بنزوديازيبين",
+     "SSRI (fluoxetine)"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: SSRI (fluoxetine)."
+   },
+   {
+    "id": "psychiatry:4",
+    "chapter": "psychiatry",
+    "question": "بنت شايفة مناخيرها مش عاجباها، وبتقعد تبص في المراية بالساعات، ومش بتخرج من البيت، والـ BMI طبيعي. التشخيص؟",
+    "options": [
+     "anorexia nervosa",
+     "body dysmorphic disorder",
+     "bulimia nervosa",
+     "social phobia"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: body dysmorphic disorder."
+   },
+   {
+    "id": "psychiatry:5",
+    "chapter": "psychiatry",
+    "question": "ست عندها 25 سنة، اتطلقت من قريب، صحابها في الشغل مش بيطيقوها، مودها بيقلب بسرعة، وبتقطع في رس إيديها. أفضل علاج نفسي؟",
+    "options": [
+     "cognitive behavioural therapy للوسواس",
+     "exposure and response therapy",
+     "anger management",
+     "dialectical behaviour therapy (DBT)"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: dialectical behaviour therapy (DBT)."
+   },
+   {
+    "id": "psychiatry:6",
+    "chapter": "psychiatry",
+    "question": "ست حياتها كلها روتين ومواعيد، ومهتمة بالتفاصيل لدرجة إن شغلها بيتأخر، ومفيش عندها أفكار وسواسية بتحاربها. التشخيص؟",
+    "options": [
+     "obsessive compulsive disorder",
+     "borderline personality disorder",
+     "obsessive compulsive personality disorder",
+     "dependent personality disorder"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: obsessive compulsive personality disorder."
+   },
+   {
+    "id": "psychiatry:7",
+    "chapter": "psychiatry",
+    "question": "طفل 8 سنين، حركته كتيرة جدًا ودرجاته في المدرسة قليلة، لكن المدرس بيقول إنه هادي في الفصل ومش بيشتكي منه. إيه اللي لازم تعمله؟",
+    "options": [
+     "تجمع collateral history من الأب والمدرسة قبل أي تشخيص",
+     "تشخصه ADHD وتبدأ methylphenidate",
+     "تشخصه autism",
+     "تحوله لطبيب نفسي فورًا"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: تجمع collateral history من الأب والمدرسة قبل أي تشخيص."
+   },
+   {
+    "id": "psychiatry:8",
+    "chapter": "psychiatry",
+    "question": "طفل 3 سنين، مبيتكلمش غير كلمتين، مش بيعمل eye contact، وبيلعب بنفس اللعبة مية مرة. إيه اللي يفرقه عن Asperger؟",
+    "options": [
+     "العمر عند التشخيص",
+     "اللغة والدرجات الدراسية: Asperger لغته سليمة ودرجاته كويسة",
+     "وجود الحركات المتكررة",
+     "نوع العلاج"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: اللغة والدرجات الدراسية: Asperger لغته سليمة ودرجاته كويسة."
+   },
+   {
+    "id": "psychiatry:9",
+    "chapter": "psychiatry",
+    "question": "طفل عنده 9 سنين، عنده رمش متكرر وصوت من زوره مش متحكم فيهم، وحركته كتيرة ودرجاته قليلة. التشخيص؟",
+    "options": [
+     "ADHD",
+     "selective mutism",
+     "Tourette syndrome",
+     "conduct disorder"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: Tourette syndrome."
+   },
+   {
+    "id": "psychiatry:10",
+    "chapter": "psychiatry",
+    "question": "طفل عنده 6 سنين، عنده إمساك وتسريب براز، وزمايله بيتريقوا عليه، فبيتخانق معاهم ويضربهم. التشخيص؟",
+    "options": [
+     "conduct disorder",
+     "autism spectrum disorder",
+     "intermittent explosive disorder",
+     "oppositional defiant disorder"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: oppositional defiant disorder."
+   },
+   {
+    "id": "psychiatry:11",
+    "chapter": "psychiatry",
+    "question": "راجل بيلبس هدوم ستات ويحط مكياج للوصول للمتعة الجنسية، وماعندوش مشكلة إنه راجل. التشخيص؟",
+    "options": [
+     "gender identity disorder",
+     "transvestic fetishism",
+     "homosexuality",
+     "exhibitionism"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: transvestic fetishism."
+   },
+   {
+    "id": "psychiatry:12",
+    "chapter": "psychiatry",
+    "question": "ست عندها 35 سنة، عندها شكاوي في الراس والبطن والودن، ولفت على دكاترة كتير، وكل الفحوصات سليمة. إيه الخطوة الصح؟",
+    "options": [
+     "مفيش تحاليل تاني وماتحولهاش لاستشاري، تابعها بنفسك",
+     "تحولها لاستشاري تالت",
+     "تعمل أشعة مقطعية تانية",
+     "تبدأ SSRI فورًا"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: مفيش تحاليل تاني وماتحولهاش لاستشاري، تابعها بنفسك."
+   },
+   {
+    "id": "psychiatry:13",
+    "chapter": "psychiatry",
+    "question": "بنت 18 سنة، عميت فجأة بعد خناقة مع أبوها، والفحص والأشعة سليمة، ومش مهتمة إنها اتشلت. التشخيص؟",
+    "options": [
+     "somatization disorder",
+     "hypochondriasis",
+     "factitious disorder",
+     "conversion disorder"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: conversion disorder."
+   },
+   {
+    "id": "psychiatry:14",
+    "chapter": "psychiatry",
+    "question": "عيان جاي يتبرع بكليته لشخص ما يعرفهوش ومن غير أي سبب واضح. إيه أهم حاجة تدور عليها؟",
+    "options": [
+     "التاريخ العائلي لأمراض الكلى",
+     "وظايف الكلى عنده",
+     "altruism كميكانيزم دفاع (احتمال دافع نفسي لاواعي)",
+     "فصيلة الدم"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: altruism كميكانيزم دفاع (احتمال دافع نفسي لاواعي)."
+   },
+   {
+    "id": "psychiatry:15",
+    "chapter": "psychiatry",
+    "question": "عيان مشخص بالاكتئاب، شكوته الأساسية إنه مش قادر ينام. إيه أهم سؤال تسأله؟",
+    "options": [
+     "بتشرب قهوة قد إيه؟",
+     "عندك أفكار انتحار؟",
+     "عندك تاريخ عائلي للاكتئاب؟",
+     "بتشتغل شغل فيه شفتات؟"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: عندك أفكار انتحار؟."
+   },
+   {
+    "id": "psychiatry:16",
+    "chapter": "psychiatry",
+    "question": "عيان ماشي على سيرترالين 50 ملغ من شهرين، ورجع لك بيقول فيه تحسن بسيط بس مش كامل. إيه الخطوة؟",
+    "options": [
+     "زود الجرعة بالتدريج لحد أقصى جرعة يتحملها (200)",
+     "وقف الدوا وابدأ SSRI تاني",
+     "أضف مضاد ذهان فورًا",
+     "كمّل بنفس الجرعة 6 أسابيع كمان"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: زود الجرعة بالتدريج لحد أقصى جرعة يتحملها (200)."
+   },
+   {
+    "id": "psychiatry:17",
+    "chapter": "psychiatry",
+    "question": "عيان خد SSRI ورجع لك بعد 10 أيام بيقول مفيش تحسن خالص. إيه الخطوة؟",
+    "options": [
+     "زود الجرعة فورًا",
+     "شفت لدوا تاني",
+     "كمّل الدوا، لأن التحسن بياخد من أسبوعين لست أسابيع",
+     "أضف ليثيوم"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: كمّل الدوا، لأن التحسن بياخد من أسبوعين لست أسابيع."
+   },
+   {
+    "id": "psychiatry:18",
+    "chapter": "psychiatry",
+    "question": "شاب 18 سنة ماشي على SSRI، رجع من حفلة مهيج وتاكيكارديك وضغطه عالي، والفحص بيبين زيادة توتر عضلي وزيادة ردود الفعل. التشخيص؟",
+    "options": [
+     "neuroleptic malignant syndrome",
+     "alcohol intoxication",
+     "panic attack",
+     "serotonin syndrome"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: serotonin syndrome."
+   },
+   {
+    "id": "psychiatry:19",
+    "chapter": "psychiatry",
+    "question": "عيان عنده اكتئاب شديد وأرق شديد ووزنه نازل جدًا. إيه الدوا المفضل؟",
+    "options": [
+     "mirtazapine",
+     "fluoxetine",
+     "sertraline",
+     "bupropion"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: mirtazapine."
+   },
+   {
+    "id": "psychiatry:20",
+    "chapter": "psychiatry",
+    "question": "عيان خرج من مستشفى نفسي من شهر وجاي يشتكي من مشاكل في الذاكرة. إيه أهم سؤال؟",
+    "options": [
+     "بتاخد بنزوديازيبين؟",
+     "هل اتعملت لك جلسات كهربا (ECT)؟",
+     "عندك تاريخ عائلي للخرف؟",
+     "بتشرب كحول؟"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: هل اتعملت لك جلسات كهربا (ECT)؟."
+   },
+   {
+    "id": "psychiatry:21",
+    "chapter": "psychiatry",
+    "question": "عيانة 66 سنة عندها ديلوجنز إن مفيش عندها أمعاء، وبقالها أسبوع مابتاكلش ومابتشربش. محتاجة ECT. مين يمضي الكونسنت؟",
+    "options": [
+     "ابنها الأكبر",
+     "المدير الطبي للمستشفى",
+     "هي بنفسها",
+     "Mental Health Tribunal"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: Mental Health Tribunal."
+   },
+   {
+    "id": "psychiatry:22",
+    "chapter": "psychiatry",
+    "question": "مريض عنده مينيا حادة، مهيج، وعنده ديلوجنز. إيه أول دواء تديله؟",
+    "options": [
+     "lithium",
+     "antipsychotic (risperidone)",
+     "SSRI",
+     "lamotrigine"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: antipsychotic (risperidone)."
+   },
+   {
+    "id": "psychiatry:23",
+    "chapter": "psychiatry",
+    "question": "عيان جالك بأعراض اكتئاب وهو في الأساس ثنائي القطب، وخد antidepressant فقلب مينيا. إيه أول خطوة؟",
+    "options": [
+     "ابدأ مضاد ذهان وكمّل مضاد الاكتئاب",
+     "زود جرعة مضاد الاكتئاب",
+     "وقف مضاد الاكتئاب",
+     "ابدأ ليثيوم وكمّل مضاد الاكتئاب"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: وقف مضاد الاكتئاب."
+   },
+   {
+    "id": "psychiatry:24",
+    "chapter": "psychiatry",
+    "question": "عيان ماشي على ليثيوم عنده رعشة خفيفة في إيديه ومفيش أي أعراض تانية. إيه الخطوة؟",
+    "options": [
+     "كمّل الليثيوم وأضف beta blocker",
+     "وقف الليثيوم فورًا",
+     "اعمل غسيل كلوي",
+     "قلل جرعة الليثيوم للنص"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: كمّل الليثيوم وأضف beta blocker."
+   },
+   {
+    "id": "psychiatry:25",
+    "chapter": "psychiatry",
+    "question": "عيان ماشي على ليثيوم عنده رعشة عنيفة وارتباك وغثيان وقيء وهبوط في الوعي، ومستوى الليثيوم 3. إيه العلاج؟",
+    "options": [
+     "beta blocker",
+     "غسيل كلوي (dialysis)",
+     "بيكربونات الصوديوم",
+     "دانترولين"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: غسيل كلوي (dialysis)."
+   },
+   {
+    "id": "psychiatry:26",
+    "chapter": "psychiatry",
+    "question": "أي مجموعة أدوية بترفع مستوى الليثيوم وتدخله في تسمم؟",
+    "options": [
+     "المضادات الحيوية",
+     "مضادات الحموضة",
+     "الباراسيتامول",
+     "ACE inhibitors وNSAIDs ومدرات البول (thiazides)"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: ACE inhibitors وNSAIDs ومدرات البول (thiazides)."
+   },
+   {
+    "id": "psychiatry:27",
+    "chapter": "psychiatry",
+    "question": "عيان كبير في السن لقوه على الأرض مرتبك، وجنبه علبة أدوية فاضية، والـ ECG بيبين طول في فترة معينة. إيه الترياق؟",
+    "options": [
+     "sodium bicarbonate",
+     "naloxone",
+     "dantrolene",
+     "benztropine"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: sodium bicarbonate."
+   },
+   {
+    "id": "psychiatry:28",
+    "chapter": "psychiatry",
+    "question": "شاب 19 سنة، بطل يخرج من البيت وبطل يستحمى ودرجاته وقعت، وبيقول إن أهله بيحطوا له سم في الأكل. إيه اللي يفرقه عن الاكتئاب؟",
+    "options": [
+     "نقص الوزن",
+     "الأرق",
+     "الأعراض الإيجابية (هلوسة وديلوجنز)",
+     "الانسحاب الاجتماعي"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: الأعراض الإيجابية (هلوسة وديلوجنز)."
+   },
+   {
+    "id": "psychiatry:29",
+    "chapter": "psychiatry",
+    "question": "نفس الشاب السابق، والأعراض بقالها 4 شهور. التشخيص؟",
+    "options": [
+     "brief psychotic disorder",
+     "schizophreniform disorder",
+     "schizophrenia",
+     "delusional disorder"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: schizophreniform disorder."
+   },
+   {
+    "id": "psychiatry:30",
+    "chapter": "psychiatry",
+    "question": "إيه أشهر سبب للوفاة في مرضى الشيزوفرينيا؟",
+    "options": [
+     "أمراض القلب والأوعية الدموية",
+     "الانتحار",
+     "الالتهاب الرئوي",
+     "أعراض الأدوية الحادة"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: أمراض القلب والأوعية الدموية."
+   },
+   {
+    "id": "psychiatry:31",
+    "chapter": "psychiatry",
+    "question": "عيان ماشي على هالوبيريدول، جسمه متخشب وحرارته 40. التشخيص والترياق؟",
+    "options": [
+     "acute dystonia — benztropine",
+     "serotonin syndrome — cyproheptadine",
+     "lithium toxicity — dialysis",
+     "neuroleptic malignant syndrome — dantrolene أو bromocriptine"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: neuroleptic malignant syndrome — dantrolene أو bromocriptine."
+   },
+   {
+    "id": "psychiatry:32",
+    "chapter": "psychiatry",
+    "question": "عيان ماشي على هالوبيريدول، عينه باصة لفوق ورقبته مايلة على جنب. التشخيص والعلاج؟",
+    "options": [
+     "akathisia — beta blocker",
+     "tardive dyskinesia — وقف الدوا",
+     "acute dystonia — benztropine أو diphenhydramine",
+     "NMS — dantrolene"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: acute dystonia — benztropine أو diphenhydramine."
+   },
+   {
+    "id": "psychiatry:33",
+    "chapter": "psychiatry",
+    "question": "عيان ماشي على مضاد ذهان، رجليه مش مريحاه وبيتحرك طول الوقت ومش قادر يقعد. إيه ده وإيه علاجه؟",
+    "options": [
+     "akathisia — beta blocker أو benzodiazepine",
+     "restless leg syndrome — dopamine agonist",
+     "tardive dyskinesia — وقف الدوا",
+     "dystonia — benztropine"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: akathisia — beta blocker أو benzodiazepine."
+   },
+   {
+    "id": "psychiatry:34",
+    "chapter": "psychiatry",
+    "question": "عيان ماشي على كلوزابين جاله التهاب رئوي. إيه الخطوة؟",
+    "options": [
+     "كمّل الكلوزابين وادي مضاد حيوي",
+     "زود جرعة الكلوزابين",
+     "شفت لريسبيريدون فورًا",
+     "وقف الكلوزابين واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: وقف الكلوزابين واطلب CBC واعتبرها agranulocytosis لحد ما يثبت العكس."
+   },
+   {
+    "id": "psychiatry:35",
+    "chapter": "psychiatry",
+    "question": "ست ماشية على ريسبيريدون، دورتها وقفت ولبن بيطلع من صدرها، والبرولاكتين 6000. إيه الخطوة؟",
+    "options": [
+     "شفت لأولانزابين",
+     "زود جرعة الريسبيريدون",
+     "ابحث عن prolactinoma، لأن الريسبيريدون ما يرفعش البرولاكتين بالآلاف",
+     "اديها بروموكريبتين وكمّل الريسبيريدون"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: ابحث عن prolactinoma، لأن الريسبيريدون ما يرفعش البرولاكتين بالآلاف."
+   },
+   {
+    "id": "psychiatry:36",
+    "chapter": "psychiatry",
+    "question": "ست بعد الولادة بأسبوع، بتهلوس وبتقول إن البيبي بتاع الشيطان ولازم يتخلص منه. إيه أول حاجة تعملها؟",
+    "options": [
+     "تبدأ SSRI",
+     "تاخد البيبي منها وتبلغ child protection",
+     "تعمل تحليل بول للمخدرات وتسيبه معاها",
+     "تحجزها في قسم باطنة عادي"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: تاخد البيبي منها وتبلغ child protection."
+   },
+   {
+    "id": "psychiatry:37",
+    "chapter": "psychiatry",
+    "question": "عيان في الطوارئ مهيج وعنده ارتفاع ضغط وتاكيكارديا وحرارته عالية، وقال إنه شرب كحول قبل ما ييجي. إيه العلاج؟",
+    "options": [
+     "haloperidol",
+     "risperidone",
+     "ليثيوم",
+     "benzodiazepine"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: benzodiazepine."
+   },
+   {
+    "id": "psychiatry:38",
+    "chapter": "psychiatry",
+    "question": "ست شايلة هم البيت والعيال وجوزها وأبوها، ونومها وحش، وبقالها شهر مش بتاكل ووزنها نزل وبطلت تستمتع بأي حاجة. التشخيص؟",
+    "options": [
+     "depression",
+     "generalized anxiety disorder",
+     "adjustment disorder",
+     "somatization"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: depression."
+   },
+   {
+    "id": "psychiatry:39",
+    "chapter": "psychiatry",
+    "question": "بنت بتخاف من الكلاب وجوزها عنده كلب، والاختيارات فيها: تفكر في الكلاب، تبص على صور كلاب، تعدي قدام كلب مربوط، تقعد جنب كلب. إيه الصح؟",
+    "options": [
+     "تبص على صور كلاب",
+     "تعدي قدام كلب مربوط",
+     "إنها تفكر في الكلاب",
+     "تقعد جنب كلب"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: إنها تفكر في الكلاب."
+   },
+   {
+    "id": "psychiatry:40",
+    "chapter": "psychiatry",
+    "question": "عيان رجع من حرب وكل ما ينام يشوف صاحبه اللي مات قدامه، وبقاله 3 شهور. التشخيص؟",
+    "options": [
+     "acute stress disorder",
+     "post-traumatic stress disorder",
+     "complicated grief",
+     "adjustment disorder"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: post-traumatic stress disorder."
+   },
+   {
+    "id": "psychiatry:41",
+    "chapter": "psychiatry",
+    "question": "ست بطنها مليانة آثار عمليات، ودخلت المستشفى مرات كتير من غير تشخيص، وعملت العمليات برة البلد. التشخيص؟",
+    "options": [
+     "factitious disorder",
+     "malingering",
+     "somatization disorder",
+     "hypochondriasis"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: factitious disorder."
+   },
+   {
+    "id": "psychiatry:42",
+    "chapter": "psychiatry",
+    "question": "عيان عنده 75 سنة، عنده خرف وبيشوف تعابين في البيت ومحدش شايفها. نوع الخرف؟",
+    "options": [
+     "Alzheimer disease",
+     "frontotemporal dementia",
+     "vascular dementia",
+     "Lewy body dementia"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: Lewy body dementia."
+   },
+   {
+    "id": "psychiatry:43",
+    "chapter": "psychiatry",
+    "question": "راجل 60 سنة كان مؤدب ومحبوب، وبقى بيشتم وعنيف ولبسه غريب، ومشاكل الذاكرة لسه بسيطة. نوع الخرف؟",
+    "options": [
+     "Alzheimer disease",
+     "frontotemporal dementia",
+     "Lewy body dementia",
+     "normal pressure hydrocephalus"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: frontotemporal dementia."
+   },
+   {
+    "id": "psychiatry:44",
+    "chapter": "psychiatry",
+    "question": "عيان عنده 80 سنة، اتحجز للالتهاب رئوي، وبالليل بقى مهيج وبيهلوس وبيشد القسطرة. إيه أول تحليل تعمله؟",
+    "options": [
+     "أشعة مقطعية على المخ",
+     "غازات الدم",
+     "تحليل بول (urinalysis)",
+     "تحليل دم شامل"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: تحليل بول (urinalysis)."
+   },
+   {
+    "id": "psychiatry:45",
+    "chapter": "psychiatry",
+    "question": "ست 68 سنة، جوزها مات من 7 شهور، ولسه بتعيط ومبتاكلش ووزنها نزل وبطلت تخرج، وبقت مش بتستمتع بأي حاجة. التشخيص؟",
+    "options": [
+     "depression",
+     "normal grief",
+     "complicated grief",
+     "adjustment disorder"
+    ],
+    "correct": 0,
+    "why": "الإجابة الصح: depression."
+   },
+   {
+    "id": "psychiatry:46",
+    "chapter": "psychiatry",
+    "question": "مريض بيشخر وتخين، وبيصحى مش مرتاح وبياخد نايم في الشغل. إيه أهم تحليل، وإيه العلاج النهائي؟",
+    "options": [
+     "أشعة على الجيوب، والعلاج مضاد حيوي",
+     "غازات الدم، والعلاج أوكسجين",
+     "تخطيط قلب، والعلاج beta blocker",
+     "polysomnography، والعلاج النهائي إنه يخس"
+    ],
+    "correct": 3,
+    "why": "الإجابة الصح: polysomnography، والعلاج النهائي إنه يخس."
+   },
+   {
+    "id": "psychiatry:47",
+    "chapter": "psychiatry",
+    "question": "عيان بيشرب كحول كل يوم، اتحجز لعملية، ومن اليوم التاني بقى مهيج ورعشة وضغطه عالي وقلبه سريع وبيهلوس، وعنده تليف كبدي. إيه العلاج؟",
+    "options": [
+     "haloperidol",
+     "lorazepam (بنزوديازيبين)",
+     "diazepam عضل",
+     "ليثيوم"
+    ],
+    "correct": 1,
+    "why": "الإجابة الصح: lorazepam (بنزوديازيبين)."
+   },
+   {
+    "id": "psychiatry:48",
+    "chapter": "psychiatry",
+    "question": "شاب جالك مدروخ، بؤبؤ عينه ضيق جدًا، ونفسه 6 في الدقيقة. إيه الترياق وإمتى تديه؟",
+    "options": [
+     "flumazenil، في أي حالة تخدير",
+     "naloxone، لكل واحد أخد جرعة",
+     "naloxone، بس لو بيموت (نفسه أو وعيه في الأرض)",
+     "atropine، لو النبض بطيء"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: naloxone، بس لو بيموت (نفسه أو وعيه في الأرض)."
+   },
+   {
+    "id": "psychiatry:49",
+    "chapter": "psychiatry",
+    "question": "عيان محشش عنده أعراض ذهان وهلوسة. إيه أول خطوة؟",
+    "options": [
+     "يبدأ مضاد ذهان فورًا",
+     "يتحجز في قسم نفسي",
+     "يوقف الحشيش قبل أي علاج للذهان",
+     "يبدأ SSRI"
+    ],
+    "correct": 2,
+    "why": "الإجابة الصح: يوقف الحشيش قبل أي علاج للذهان."
+   },
+   {
+    "id": "pediatrics:1",
+    "chapter": "pediatrics",
+    "question": "طفل عنده 14 شهر، 3 أيام حرارة 40، وبعدها راش ماكيول بابيلار. الفيروس؟",
+    "options": [
+     "HHV-6",
+     "كوكساكي",
+     "بارفوفيروس",
+     "HSV-1"
+    ],
+    "correct": 0,
+    "why": "HHV-6، الكلمة 3 fever."
+   },
+   {
+    "id": "pediatrics:2",
+    "chapter": "pediatrics",
+    "question": "طفل عنده فيفر وكحة، وبقع بيضا على الناحية الداخلية من الخد. أول خطوتين؟",
+    "options": [
+     "مضاد حيوي وفيتامين A",
+     "سيرولوجي وكومبس",
+     "إيزوليشن وتبليغ الهيلث ديبارتمنت",
+     "إيكو وأشعة صدر"
+    ],
+    "correct": 2,
+    "why": "تبليغ وإيزوليشن، Koplik في الميسلز."
+   },
+   {
+    "id": "pediatrics:3",
+    "chapter": "pediatrics",
+    "question": "ست حامل مش مطعمة اتعرضت لميسلز، والنهاردة اليوم الخامس. تعمل إيه؟",
+    "options": [
+     "فاكسين",
+     "أسيكلوفير",
+     "مفيش حاجة",
+     "إميونوجلوبيولين"
+    ],
+    "correct": 3,
+    "why": "بعد 3 أيام إميونوجلوبيولين."
+   },
+   {
+    "id": "pediatrics:4",
+    "chapter": "pediatrics",
+    "question": "طفل عنده ألسر على البلت واليوفيولا بس، ومفيش حاجة على الإيد والرجل. التشخيص؟",
+    "options": [
+     "هيربانجيا",
+     "سكارليت فيفر",
+     "هيربس",
+     "هاند فوت ماوس"
+    ],
+    "correct": 0,
+    "why": "هيربانجيا، البوستيريور بارت."
+   },
+   {
+    "id": "pediatrics:5",
+    "chapter": "pediatrics",
+    "question": "بيبي 9 شهور، ويز وفيفر ورشح، ساتوريشين 91%. إيه الانفيستيجيشن المطلوب؟",
+    "options": [
+     "تحليل دم",
+     "PCR",
+     "لا انفيستيجيشن",
+     "أشعة صدر"
+    ],
+    "correct": 2,
+    "why": "برونكيولايتس تشخيص كلينيكال."
+   },
+   {
+    "id": "pediatrics:6",
+    "chapter": "pediatrics",
+    "question": "نفس البيبي، إيه الدواء الممنوع؟",
+    "options": [
+     "برونكودايلاتور",
+     "باراسيتامول",
+     "أكسجين",
+     "سوائل"
+    ],
+    "correct": 0,
+    "why": "ممنوع برونكودايلاتور."
+   },
+   {
+    "id": "pediatrics:7",
+    "chapter": "pediatrics",
+    "question": "طفل عنده كحة باركينج وسترادور بيزيد لما ينام على ضهره. العلاج؟",
+    "options": [
+     "أورال بريدنيزولون",
+     "أكسجين بس",
+     "أدرينالين أنهيلد لكل الحالات",
+     "مضاد حيوي"
+    ],
+    "correct": 0,
+    "why": "بريدنيزولون، لأنه بيقلل الإنفلاميشن."
+   },
+   {
+    "id": "pediatrics:8",
+    "chapter": "pediatrics",
+    "question": "طفل عنده ريالة مش قادر يبلع ريقه وديسترس شديد. أول خطوة؟",
+    "options": [
+     "مضاد حيوي IV",
+     "انتيوبيشن",
+     "أكسجين",
+     "أشعة"
+    ],
+    "correct": 1,
+    "why": "انتيوبيشن، حماية للهوا واي."
+   },
+   {
+    "id": "pediatrics:9",
+    "chapter": "pediatrics",
+    "question": "طفل عنده سنتين، فيفر، عينيه حمرا، لسانه أحمر، رقبته فيها عقد، وإيديه ورجليه راش. إيه اللي بيخلي المرض خطير؟",
+    "options": [
+     "الشرايين التاجية",
+     "العين",
+     "التهاب المفاصل",
+     "الراش"
+    ],
+    "correct": 0,
+    "why": "الشرايين التاجية."
+   },
+   {
+    "id": "pediatrics:10",
+    "chapter": "pediatrics",
+    "question": "نفس الطفل، والاختيارات فيها IVIG وأسبرين. تختار؟",
+    "options": [
+     "كورتيزون",
+     "الاتنين مش مطلوبين",
+     "أسبرين",
+     "IVIG"
+    ],
+    "correct": 3,
+    "why": "IVIG لأنه بيقلل الكوروناري."
+   },
+   {
+    "id": "pediatrics:11",
+    "chapter": "pediatrics",
+    "question": "راجل عنده إنفيرتيليتي وتستس ضامرة. إيه المرض الطفولي المحتمل؟",
+    "options": [
+     "سكارليت فيفر",
+     "جدري مائي",
+     "حصبة",
+     "مامس"
+    ],
+    "correct": 3,
+    "why": "مامس ← أوركايتس ← أتروفي ← إنفيرتيليتي."
+   },
+   {
+    "id": "pediatrics:12",
+    "chapter": "pediatrics",
+    "question": "بيبي عنده سنة، عنده فيفر وبيشد في ودنه، والطبلة مدفوعة. إيه العلاج الأول؟",
+    "options": [
+     "باراسيتامول",
+     "ميرنجوتومي",
+     "دروبس",
+     "مضاد حيوي"
+    ],
+    "correct": 0,
+    "why": "باراسيتامول، معظم الحالات بتخف لوحدها."
+   },
+   {
+    "id": "pediatrics:13",
+    "chapter": "pediatrics",
+    "question": "بيبي عنده سنة وشهرين وما بيقولش ولا كلمة. أول حاجة؟",
+    "options": [
+     "أشعة مخ",
+     "تقييم تخاطب",
+     "فحص الغدة",
+     "تفحص السمع"
+    ],
+    "correct": 3,
+    "why": "افحص السمع، اللي ما بيسمعش ما بيتكلمش."
+   },
+   {
+    "id": "pediatrics:14",
+    "chapter": "pediatrics",
+    "question": "طفل عنده فيفر ومفيش أي فوكس. إيه الانفيستيجيشن المطلوب؟",
+    "options": [
+     "سيرولوجي",
+     "أشعة صدر",
+     "مزرعة بول بعينة نظيفة",
+     "سي تي مخ"
+    ],
+    "correct": 2,
+    "why": "مزرعة بول بعينة نظيفة."
+   },
+   {
+    "id": "pediatrics:15",
+    "chapter": "pediatrics",
+    "question": "بيبي عنده 6 شهور، محتاج عينة بول. الطريقة المضمونة؟",
+    "options": [
+     "من الحفاضة",
+     "كاتيتر",
+     "كيس بول",
+     "سوبرابوبيك أسبيريشن"
+    ],
+    "correct": 3,
+    "why": "سوبرابوبيك أسبيريشن."
+   },
+   {
+    "id": "pediatrics:16",
+    "chapter": "pediatrics",
+    "question": "طفل عنده حكة شرجية بالليل. التشخيص والتست؟",
+    "options": [
+     "أميبا - سيرولوجي",
+     "دودة دبوسية - سكوتش تيب",
+     "جيارديا - مزرعة",
+     "أسكاريس - ستول"
+    ],
+    "correct": 1,
+    "why": "دودة دبوسية وسكوتش تيب."
+   },
+   {
+    "id": "pediatrics:17",
+    "chapter": "pediatrics",
+    "question": "طفل عنده راش على الجسم كله. امتى يرجع المدرسة؟",
+    "options": [
+     "لما الفيزيكل تنشف",
+     "بعد 5 أيام",
+     "بعد 24 ساعة من المضاد الحيوي",
+     "بعد 3 أسابيع"
+    ],
+    "correct": 0,
+    "why": "لما الفيزيكل تنشف."
+   },
+   {
+    "id": "pediatrics:18",
+    "chapter": "pediatrics",
+    "question": "طفل عنده كحة طويلة المفعول بقالها 4 أسابيع. إيه الانفيستيجيشن؟",
+    "options": [
+     "مزرعة بلغم",
+     "أشعة صدر",
+     "سيرولوجي",
+     "PCR"
+    ],
+    "correct": 2,
+    "why": "بعد 3 أسابيع سيرولوجي."
+   },
+   {
+    "id": "pediatrics:19",
+    "chapter": "pediatrics",
+    "question": "طفل عنده برتوسيس وبيرجع المدرسة امتى؟",
+    "options": [
+     "بعد 5 أيام من المضاد الحيوي أو 3 أسابيع كحة",
+     "لما الكحة تخلص",
+     "مفيش منع",
+     "بعد أسبوع"
+    ],
+    "correct": 0,
+    "why": "5 أيام مضاد حيوي أو 3 أسابيع كحة."
+   },
+   {
+    "id": "pediatrics:20",
+    "chapter": "pediatrics",
+    "question": "راجل طويل جدا وجينيتاليا صغيرة ومخلفش. الانفيستيجيشن؟",
+    "options": [
+     "سونار",
+     "FSH",
+     "كاريوتايبينج",
+     "تستوستيرون"
+    ],
+    "correct": 2,
+    "why": "كاريوتايبينج، كلاينفلتر XXY."
+   },
+   {
+    "id": "pediatrics:21",
+    "chapter": "pediatrics",
+    "question": "ست قصيرة مفيش طمث. الانفيستيجيشن الأول؟",
+    "options": [
+     "سونار حوض",
+     "كاريوتايبينج",
+     "إستروجين",
+     "FSH"
+    ],
+    "correct": 3,
+    "why": "FSH في تيرنر."
+   },
+   {
+    "id": "pediatrics:22",
+    "chapter": "pediatrics",
+    "question": "طفل عنده كروموسوم 15 من الأب، وبياكل كمية كبيرة. التشخيص؟",
+    "options": [
+     "كري دو شات",
+     "أنجلمان",
+     "برادر ويلي",
+     "داون"
+    ],
+    "correct": 2,
+    "why": "برادر ويلي."
+   },
+   {
+    "id": "pediatrics:23",
+    "chapter": "pediatrics",
+    "question": "طفل عنده راس كبيرة وحاجتين في عينه وحاجتين على جسمه. التشخيص؟",
+    "options": [
+     "مارفان",
+     "أوستيوجينيزيس",
+     "نيوروفيبروماتوزيس",
+     "إهلرز دانلوس"
+    ],
+    "correct": 2,
+    "why": "نيوروفيبروماتوزيس."
+   },
+   {
+    "id": "pediatrics:24",
+    "chapter": "pediatrics",
+    "question": "بيبي مولود أصفر. والاختيارات فيها Rh و ABO. تختار؟",
+    "options": [
+     "Rh",
+     "ABO",
+     "ولا واحد",
+     "الاتنين"
+    ],
+    "correct": 0,
+    "why": "Rh، ABO نادر جدا."
+   },
+   {
+    "id": "pediatrics:25",
+    "chapter": "pediatrics",
+    "question": "بيبي البيليروبين 290. العلاج؟",
+    "options": [
+     "فوتوثيرابي",
+     "مضاد حيوي",
+     "إكستشينج",
+     "مفيش"
+    ],
+    "correct": 0,
+    "why": "فوتوثيرابي، لأن 290 بين 270 و340."
+   },
+   {
+    "id": "pediatrics:26",
+    "chapter": "pediatrics",
+    "question": "بيبي عنده شهر، أصفر، الدايركت 20% من التوتال. أول خطوة؟",
+    "options": [
+     "إيقاف الرضاعة",
+     "إكستشينج",
+     "فوتوثيرابي",
+     "ألتراساوند"
+    ],
+    "correct": 3,
+    "why": "ألتراساوند، بيليري أتريزيا."
+   },
+   {
+    "id": "pediatrics:27",
+    "chapter": "pediatrics",
+    "question": "أم عندها بيبي أصفر بيرضع كويس وبيكبر. نصيحتك؟",
+    "options": [
+     "كملي الرضاعة",
+     "ماء وسكر",
+     "أوقفي الرضاعة",
+     "فورميولا"
+    ],
+    "correct": 0,
+    "why": "كملي الرضاعة."
+   },
+   {
+    "id": "pediatrics:28",
+    "chapter": "pediatrics",
+    "question": "بيبي وزنه 4.2 كيلو وأمه عندها سكر، وعنده رجفة. الحد اللي تعالج تحته؟",
+    "options": [
+     "2.6",
+     "1.5",
+     "3.5",
+     "5"
+    ],
+    "correct": 0,
+    "why": "2.6."
+   },
+   {
+    "id": "pediatrics:29",
+    "chapter": "pediatrics",
+    "question": "نفس البيبي ومفيش وريد. إيه البديل؟",
+    "options": [
+     "كورتيزون",
+     "جلوكاجون",
+     "جلوكوز فموي",
+     "إنسولين"
+    ],
+    "correct": 1,
+    "why": "جلوكاجون."
+   },
+   {
+    "id": "pediatrics:30",
+    "chapter": "pediatrics",
+    "question": "بيبي بيتحسن وهو بيعيط ويزرق لما يسكت. أول خطوة؟",
+    "options": [
+     "أكسجين",
+     "كاتيتر من المناخير",
+     "سي تي",
+     "انتيوبيشن"
+    ],
+    "correct": 1,
+    "why": "كاتيتر من المناخير."
+   },
+   {
+    "id": "pediatrics:31",
+    "chapter": "pediatrics",
+    "question": "بيبي بيكبر كويس ومفيش أعراض، وصوت القلب بيتغير بالوضع. لو الاختيارات فيها طمن الأهل وإيكو؟",
+    "options": [
+     "طمن",
+     "إيكو",
+     "متابعة بعد سنة",
+     "مضاد حيوي"
+    ],
+    "correct": 1,
+    "why": "إيكو."
+   },
+   {
+    "id": "pediatrics:32",
+    "chapter": "pediatrics",
+    "question": "أم جابت طفلها وهي بتحميه حست بكلكعة في بطنه، ومفيش أعراض. التشخيص؟",
+    "options": [
+     "ويلز تومور",
+     "نيوروبلاستوما",
+     "كيس كلى",
+     "فتق"
+    ],
+    "correct": 0,
+    "why": "ويلز تومور."
+   },
+   {
+    "id": "pediatrics:33",
+    "chapter": "pediatrics",
+    "question": "اللي بيفرق ويلز عن نيوروبلاستوما؟",
+    "options": [
+     "الجنس",
+     "السن",
+     "الأعراض وعبور النص",
+     "الأشعة"
+    ],
+    "correct": 2,
+    "why": "الأعراض وعبور النص."
+   },
+   {
+    "id": "pediatrics:34",
+    "chapter": "pediatrics",
+    "question": "طفل عنده صداع الصبح. لو سي تي وإم آر آي موجودين؟",
+    "options": [
+     "سي تي",
+     "مفيش",
+     "إم آر آي",
+     "أشعة عادية"
+    ],
+    "correct": 2,
+    "why": "إم آر آي."
+   },
+   {
+    "id": "pediatrics:35",
+    "chapter": "pediatrics",
+    "question": "طفل خد 20 تابلت باراسيتامول وجالك بعد ساعتين. أول خطوة؟",
+    "options": [
+     "غسيل معدة",
+     "فحم نشط",
+     "مستوى الدم فورا",
+     "NAC فورا"
+    ],
+    "correct": 1,
+    "why": "فحم نشط، لأنك في أول ساعتين."
+   },
+   {
+    "id": "pediatrics:36",
+    "chapter": "pediatrics",
+    "question": "نفس الطفل، المستوى بيتاخد امتى؟",
+    "options": [
+     "بعد 4 ساعات",
+     "بعد 8 ساعات",
+     "فورا",
+     "بعد ساعتين"
+    ],
+    "correct": 0,
+    "why": "بعد 4 ساعات."
+   },
+   {
+    "id": "pediatrics:37",
+    "chapter": "pediatrics",
+    "question": "عروسين في حمام مقفول، جلد أحمر فاقع وصداع. أول خطوة؟",
+    "options": [
+     "فحم",
+     "أنتيبيوتيك",
+     "سيرولوجي",
+     "أكسجين عالي"
+    ],
+    "correct": 3,
+    "why": "أكسجين عالي."
+   },
+   {
+    "id": "pediatrics:38",
+    "chapter": "pediatrics",
+    "question": "فلاح رش مبيدات، عنده تعرق وريالة وإسهال. أول خطوة؟",
+    "options": [
+     "شيل الهدوم واغسل الجسم",
+     "براليدوكسيم",
+     "فحم",
+     "أتروبين فورا"
+    ],
+    "correct": 0,
+    "why": "شيل الهدوم واغسل الجسم الأول."
+   },
+   {
+    "id": "pediatrics:39",
+    "chapter": "pediatrics",
+    "question": "طفل بلع بطارية. تعمل إيه؟",
+    "options": [
+     "تشيلها فورا",
+     "ملين",
+     "متابعة أشعة يومية",
+     "تستنى 48 ساعة"
+    ],
+    "correct": 0,
+    "why": "تشيلها فورا."
+   },
+   {
+    "id": "pediatrics:40",
+    "chapter": "pediatrics",
+    "question": "بيبي عنده رقبة فيها كيس من الولادة وبيعدي الضوء. التشخيص؟",
+    "options": [
+     "برانكيال سيست",
+     "ثايروجلوسال",
+     "ليمف نود",
+     "سيستيك هايجروما"
+    ],
+    "correct": 3,
+    "why": "سيستيك هايجروما."
+   },
+   {
+    "id": "pediatrics:41",
+    "chapter": "pediatrics",
+    "question": "طفل عنده عرجة بقالها 3 شهور، عنده 4 سنين، والأشعة بتوريك جزء من رأس الفيمر متاكل. التشخيص والعلاج؟",
+    "options": [
+     "بيرثيس - حوله للعظام",
+     "SCFE - جراحة",
+     "DDH - حزام",
+     "ترانسنت سينوڤايتيس - راحة"
+    ],
+    "correct": 0,
+    "why": "بيرثيس، حوله للعظام."
+   },
+   {
+    "id": "pediatrics:42",
+    "chapter": "pediatrics",
+    "question": "مراهق تخين بيعرج. أهميته إنه إيه؟",
+    "options": [
+     "بيحتاج كريم",
+     "بيخف لوحده",
+     "بيقطع الدم عن الرأس فلازم جراحة فورا",
+     "بيحتاج مضاد حيوي"
+    ],
+    "correct": 2,
+    "why": "بيقطع الدم عن الرأس."
+   },
+   {
+    "id": "pediatrics:43",
+    "chapter": "pediatrics",
+    "question": "طفل عنده 4 أسابيع، ترجيع لبن مفيش صفرا، ومحسوسة كورة. الاختيارات فيها سوائل وجراحة؟",
+    "options": [
+     "الاتنين مع بعض",
+     "سوائل",
+     "جراحة",
+     "تستنى"
+    ],
+    "correct": 1,
+    "why": "سوائل قبل الجراحة."
+   },
+   {
+    "id": "pediatrics:44",
+    "chapter": "pediatrics",
+    "question": "مولود جديد بيرجع صفرا من أول يوم. التشخيص؟",
+    "options": [
+     "بايلوريك ستينوسيس",
+     "إمساك",
+     "دودينال أتريزيا",
+     "ارتجاع"
+    ],
+    "correct": 2,
+    "why": "دودينال أتريزيا."
+   },
+   {
+    "id": "pediatrics:45",
+    "chapter": "pediatrics",
+    "question": "طفل عنده 7 سنين، بيتبل بالليل، وطالع رحلة مدرسية. العلاج؟",
+    "options": [
+     "مفيش علاج",
+     "ديسموبريسين",
+     "إنذار",
+     "تصحي بالليل"
+    ],
+    "correct": 1,
+    "why": "ديسموبريسين."
+   },
+   {
+    "id": "pediatrics:46",
+    "chapter": "pediatrics",
+    "question": "طفل بيتبل بالليل عنده 4 سنين. تعمل إيه؟",
+    "options": [
+     "ديسموبريسين",
+     "مفيش حاجة",
+     "تحليل بول إجباري",
+     "إنذار"
+    ],
+    "correct": 1,
+    "why": "مفيش حاجة قبل 6 سنين."
+   },
+   {
+    "id": "pediatrics:47",
+    "chapter": "pediatrics",
+    "question": "أم حضرت فرح بنتها وأغمى عليها من العياط. التشخيص؟",
+    "options": [
+     "اكتئاب",
+     "قلق انفصال",
+     "نوبة هلع",
+     "صرع"
+    ],
+    "correct": 1,
+    "why": "قلق انفصال."
+   },
+   {
+    "id": "pediatrics:48",
+    "chapter": "pediatrics",
+    "question": "طفل لما يتضايق بيعيط بعنف فبيزرق فبيتشنج. إيه الترتيب؟",
+    "options": [
+     "زرقة ثم عياط",
+     "عياط ثم زرقة ثم تشنج",
+     "تشنج ثم عياط",
+     "تشنج ثم زرقة"
+    ],
+    "correct": 1,
+    "why": "عياط ثم زرقة ثم تشنج."
+   },
+   {
+    "id": "pediatrics:49",
+    "chapter": "pediatrics",
+    "question": "بيبي مبتسر 30 أسبوع. إيه اللي بيمنع RDS؟",
+    "options": [
+     "أكسجين",
+     "مضاد حيوي",
+     "سيرفكتانت للبيبي",
+     "كورتيزون للأم قبل الولادة"
+    ],
+    "correct": 3,
+    "why": "كورتيزون للأم قبل الولادة."
+   },
+   {
+    "id": "pediatrics:50",
+    "chapter": "pediatrics",
+    "question": "طفل عنده 2 نيمونيا في السنة و8 إنفكشنات. تشك في إيه؟",
+    "options": [
+     "نقص مناعة",
+     "ارتجاع",
+     "تليف كيسي",
+     "أزما"
+    ],
+    "correct": 0,
+    "why": "نقص مناعة."
+   }
+  ]
+ },
  "version": "1.3.0"
 };
