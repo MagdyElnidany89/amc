@@ -108,7 +108,7 @@ window.AMC_DATA = {
    {
     "id": 4,
     "front": "أول خطوة لو المريض رافض العلاج؟",
-    "back": "Assess competency - تقييم الأهلية."
+    "back": "Assess capacity - تقييم الأهلية."
    },
    {
     "id": 5,
