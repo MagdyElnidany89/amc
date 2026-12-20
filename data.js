@@ -2391,7 +2391,7 @@ window.AMC_DATA = {
   "exam": [
    {
     "id": 1,
-    "question": "طفل عنده 14 شهر، 3 أيام حرارة 40، وبعدها راش macule بابيلار. الفيروس؟",
+    "question": "طفل عنده 14 شهر، 3 أيام حرارة 40، وبعدها راش macule papillary. الفيروس؟",
     "options": [
      "HHV-6",
      "coxsackie",
@@ -2983,7 +2983,7 @@ window.AMC_DATA = {
     "options": [
      "نقص مناعة",
      "ارتجاع",
-     "تليف كيسي",
+     "تليف cystic",
      "أزما"
     ],
     "correct": 0,
@@ -7309,7 +7309,7 @@ window.AMC_DATA = {
    {
     "id": "pediatrics:1",
     "chapter": "pediatrics",
-    "question": "طفل عنده 14 شهر، 3 أيام حرارة 40، وبعدها راش macule بابيلار. الفيروس؟",
+    "question": "طفل عنده 14 شهر، 3 أيام حرارة 40، وبعدها راش macule papillary. الفيروس؟",
     "options": [
      "HHV-6",
      "coxsackie",
@@ -7950,7 +7950,7 @@ window.AMC_DATA = {
     "options": [
      "نقص مناعة",
      "ارتجاع",
-     "تليف كيسي",
+     "تليف cystic",
      "أزما"
     ],
     "correct": 0,
