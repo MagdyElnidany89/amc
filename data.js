@@ -1809,7 +1809,7 @@ window.AMC_DATA = {
    }
   ],
   "summary": {
-   "pages": 13,
+   "pages": 14,
    "pdf": "summary/amc-ch2-summary.pdf",
    "images": [
     "summary/psych/page-1.webp",
@@ -1824,7 +1824,8 @@ window.AMC_DATA = {
     "summary/psych/page-10.webp",
     "summary/psych/page-11.webp",
     "summary/psych/page-12.webp",
-    "summary/psych/page-13.webp"
+    "summary/psych/page-13.webp",
+    "summary/psych/page-14.webp"
    ]
   }
  },
@@ -2990,14 +2991,15 @@ window.AMC_DATA = {
    }
   ],
   "summary": {
-   "pages": 5,
+   "pages": 6,
    "pdf": "summary/amc-ch7-summary.pdf",
    "images": [
     "summary/peds/page-1.webp",
     "summary/peds/page-2.webp",
     "summary/peds/page-3.webp",
     "summary/peds/page-4.webp",
-    "summary/peds/page-5.webp"
+    "summary/peds/page-5.webp",
+    "summary/peds/page-6.webp"
    ]
   }
  },
@@ -3808,7 +3810,7 @@ window.AMC_DATA = {
    }
   ],
   "summary": {
-   "pages": 6,
+   "pages": 7,
    "pdf": "summary/biostat-summary.pdf",
    "images": [
     "summary/pages/biostat-page-1.webp",
@@ -3816,7 +3818,8 @@ window.AMC_DATA = {
     "summary/pages/biostat-page-3.webp",
     "summary/pages/biostat-page-4.webp",
     "summary/pages/biostat-page-5.webp",
-    "summary/pages/biostat-page-6.webp"
+    "summary/pages/biostat-page-6.webp",
+    "summary/pages/biostat-page-7.webp"
    ]
   }
  },
