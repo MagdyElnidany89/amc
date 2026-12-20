@@ -57,7 +57,11 @@
   // Every ready chapter carries its own lessons, cards, exam and summary.
   function chData(id) {
     var d = D[id];
-    return (d && d.lessons && d.cards && d.exam && d.summary) ? d : null;
+    if (!d || !d.lessons || !d.lessons.length) return null;
+    if (!d.cards || !d.cards.length) return null;
+    if (!d.exam || !d.exam.length) return null;
+    if (!d.summary || !d.summary.pdf) return null;
+    return d;
   }
   var ALL = [];
   D.chapters.forEach(function (c) { var d = chData(c.id); if (d) ALL.push(d); });
@@ -729,6 +733,12 @@
       sixList(d, null);
   }
 
+  function partTextHtml(lesson) {
+    if (!lesson.text) return '';
+    return '<details class="ptext"><summary>نص الجزء</summary>' +
+      '<div class="ptxt">' + esc(lesson.text) + '</div></details>';
+  }
+
   function partSixHtml(lesson) {
     return '<h3 class="sec part">الأسئلة الستة اللي الجزء ده خلص بيها</h3>' +
       '<p class="hint">نفس الأسئلة اللي في آخر الجزء. جاوبهم قبل ما تسمع اللي بعده، وبعدين افتح الإجابة.</p>' +
@@ -757,14 +767,15 @@
     var d = chData(ch.id);
     setBar('الدرس · ' + ch.en, true);
     var n = d.lessons.length;
+    var count = n === 2 ? 'جزئين' : (n >= 11 ? n + ' جزء' : n + ' أجزاء');
     var hint = n === 2
       ? 'جزئين، بالمصري. أول ما تشغّل واحد، التاني بيقف لوحده.'
-      : n + ' أجزاء، بالمصري. أول ما تشغّل جزء، الباقي بيقف لوحده.';
+      : count + '، بالمصري. أول ما تشغّل جزء، الباقي بيقف لوحده.';
     var html = tabsHtml(ch, 'lesson') + chapterHead(ch) +
       '<h2 class="sec">الدرس الصوتي</h2>' +
       '<p class="hint">' + hint + '</p>' +
       d.lessons.map(function (l) {
-        return playerHtml(l) + (l.six ? partSixHtml(l) : '');
+        return playerHtml(l) + partTextHtml(l) + (l.six ? partSixHtml(l) : '');
       }).join('') +
       (d.six ? sixHtml(d) : '') + continueHtml(d, ch);
     app.innerHTML = html;
