@@ -54,23 +54,34 @@
     audio: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13.5" width="4" height="6.5" rx="1.6"/><rect x="17" y="13.5" width="4" height="6.5" rx="1.6"/></svg>'
   };
 
-  var E = D.ethics;
-  var CARDS = E.cards;
-  var QS = E.exam;
+  // Every ready chapter carries its own lessons, cards, exam and summary.
+  function chData(id) {
+    var d = D[id];
+    return (d && d.lessons && d.cards && d.exam && d.summary) ? d : null;
+  }
+  var ALL = [];
+  D.chapters.forEach(function (c) { var d = chData(c.id); if (d) ALL.push(d); });
 
   /* ---------------- audio players (persist across routes) ---------------- */
   var rate = get('rate', 1);
   if (RATES.indexOf(rate) < 0) rate = 1;
 
+  // Ethics keeps its old storage keys so the saved position is not lost.
+  function audioKey(p) { return p.ch === 'ethics' ? 'audio.' + p.id : 'audio.' + p.ch + '.' + p.id; }
+  function playersOf(chId) { return players.filter(function (p) { return p.ch === chId; }); }
+
   var mediaHost = document.getElementById('mediaHost');
-  var players = E.lessons.map(function (l) {
-    var el = new Audio();
-    el.preload = 'metadata';
-    el.src = l.src;
-    el.playbackRate = rate;
-    el.setAttribute('playsinline', '');
-    if (mediaHost) mediaHost.appendChild(el);   // stays in the document across routes
-    return { id: l.id, lesson: l, el: el, ui: null, resumeAt: null, lastSave: 0 };
+  var players = [];
+  ALL.forEach(function (ch) {
+    ch.lessons.forEach(function (l) {
+      var el = new Audio();
+      el.preload = 'metadata';
+      el.src = l.src;
+      el.playbackRate = rate;
+      el.setAttribute('playsinline', '');
+      if (mediaHost) mediaHost.appendChild(el);   // stays in the document across routes
+      players.push({ ch: ch.id, id: l.id, lesson: l, el: el, ui: null, resumeAt: null, lastSave: 0 });
+    });
   });
 
   window.addEventListener('pagehide', function () {
@@ -84,7 +95,7 @@
     var now = Date.now();
     if (now - p.lastSave < 3000) return;
     p.lastSave = now;
-    set('audio.' + p.id, Math.floor(p.el.currentTime || 0));
+    set(audioKey(p), Math.floor(p.el.currentTime || 0));
   }
 
   players.forEach(function (p) {
@@ -92,7 +103,7 @@
 
     el.addEventListener('loadedmetadata', function () {
       if (p.resumeAt === null) {
-        var saved = get('audio.' + p.id, 0);
+        var saved = get(audioKey(p), 0);
         if (saved > 5 && (!el.duration || saved < el.duration - 8)) {
           try { el.currentTime = saved; } catch (e) {}
           p.resumeAt = saved;
@@ -114,7 +125,7 @@
     });
 
     el.addEventListener('ended', function () {
-      set('audio.' + p.id, 0);
+      set(audioKey(p), 0);
       p.resumeAt = null;
       paint(p); paintDock();
     });
@@ -167,7 +178,7 @@
     if (t < 0) t = 0;
     if (dur && t > dur) t = dur;
     try { el.currentTime = t; } catch (e) {}
-    set('audio.' + p.id, Math.floor(t));
+    set(audioKey(p), Math.floor(t));
     if (p.resumeAt !== null && t < p.resumeAt - 2) p.resumeAt = null;
     paint(p);
   }
@@ -178,7 +189,7 @@
     if (!dur) return;
     var t = clamp(ratio, 0, 1) * dur;
     try { el.currentTime = t; } catch (e) {}
-    set('audio.' + p.id, Math.floor(t));
+    set(audioKey(p), Math.floor(t));
     paint(p);
   }
 
@@ -200,7 +211,7 @@
   function paintDock() {
     var cur = playing();
     var parts = route();
-    var onLesson = parts[0] === 'ethics' && (parts.length === 1 || parts[1] === 'lesson');
+    var onLesson = !!cur && parts[0] === cur.ch && (parts.length === 1 || parts[1] === 'lesson');
     if (cur && !onLesson) {
       dock.hidden = false;
       document.body.classList.add('has-dock');
@@ -222,8 +233,8 @@
   });
 
   dockOpen.addEventListener('click', function () {
-    if (route()[0] === 'ethics') location.hash = '#/ethics';
-    else location.hash = '#/ethics';
+    var cur = playing();
+    location.hash = '#/' + (cur ? cur.ch : 'ethics');
   });
 
   /* ---------------- router ---------------- */
@@ -273,12 +284,12 @@
       '<span class="pages">' + ch.pages + ' صفحة</span></div>';
   }
 
-  function tabsHtml(active) {
+  function tabsHtml(ch, active) {
     var items = [
-      ['lesson', 'الدرس', '#/ethics'],
-      ['cards', 'الكروت', '#/ethics/cards'],
-      ['exam', 'الامتحان', '#/ethics/exam'],
-      ['summary', 'الملخص', '#/ethics/summary']
+      ['lesson', 'الدرس', '#/' + ch.id],
+      ['cards', 'الكروت', '#/' + ch.id + '/cards'],
+      ['exam', 'الامتحان', '#/' + ch.id + '/exam'],
+      ['summary', 'الملخص', '#/' + ch.id + '/summary']
     ];
     return '<nav class="tabs">' + items.map(function (it) {
       return '<a class="tab" href="' + it[2] + '"' + (it[0] === active ? ' aria-current="page"' : '') + '>' + it[1] + '</a>';
@@ -327,10 +338,12 @@
   /* ---------------- AMC LECTURES: the chapter list ---------------- */
   function homeSub(ch) {
     if (!ch.ready) return '';
-    var ex = get('exam.ethics', null);
-    var pos = get('cards.ethics.pos', 0);
-    if (ex && ex.finished) return 'امتحانك: ' + scoreOf(ex) + ' من ' + QS.length;
-    if (pos > 0) return 'واقف عند كارت ' + (pos + 1) + ' من ' + CARDS.length;
+    var d = chData(ch.id);
+    if (!d) return '';
+    var ex = get('exam.' + ch.id, null);
+    var pos = get('cards.' + ch.id + '.pos', 0);
+    if (ex && ex.finished) return 'امتحانك: ' + scoreOf(d, ex) + ' من ' + d.exam.length;
+    if (pos > 0) return 'واقف عند كارت ' + (pos + 1) + ' من ' + d.cards.length;
     return '';
   }
 
@@ -413,46 +426,71 @@
       '</section>';
   }
 
-  function sixHtml() {
-    return '<h2 class="sec">الأسئلة الستة اللي الدرس خلص بيها</h2>' +
-      '<p class="hint">نفس الأسئلة اللي في آخر الصوت. جاوبهم قبل ما تسمع الجزء التاني.</p>' +
-      '<ol class="six">' + E.six.map(function (q, i) {
-        return '<li><span class="n">' + (i + 1) + '</span><span class="t">' + esc(q) + '</span></li>';
-      }).join('') + '</ol>';
+  function sixList(d, lesson) {
+    var qs = lesson ? lesson.six : d.six;
+    var as = lesson ? lesson.sixa : null;
+    return '<ol class="six">' + qs.map(function (q, i) {
+      var ans = (as && as[i])
+        ? '<details class="ans"><summary>الإجابة</summary><div class="atxt">' + esc(as[i]) + '</div></details>'
+        : '';
+      return '<li><span class="n">' + (i + 1) + '</span><span class="t">' + esc(q) + ans + '</span></li>';
+    }).join('') + '</ol>';
   }
 
-  function continueHtml() {
-    var ex = get('exam.ethics', null);
-    var examSub = (ex && ex.finished) ? ('نتيجتك ' + scoreOf(ex) + ' من ' + QS.length) : (QS.length + ' سؤال، تصحيح فوري');
-    var pos = get('cards.ethics.pos', 0);
-    var cardsSub = pos > 0 ? ('واقف عند كارت ' + (pos + 1) + ' من ' + CARDS.length) : (CARDS.length + ' كارت');
+  function sixHtml(d) {
+    return '<h2 class="sec">الأسئلة الستة اللي الدرس خلص بيها</h2>' +
+      '<p class="hint">نفس الأسئلة اللي في آخر الصوت. جاوبهم قبل ما تسمع الجزء التاني.</p>' +
+      sixList(d, null);
+  }
+
+  function partSixHtml(lesson) {
+    return '<h3 class="sec part">الأسئلة الستة اللي الجزء ده خلص بيها</h3>' +
+      '<p class="hint">نفس الأسئلة اللي في آخر الجزء. جاوبهم قبل ما تسمع اللي بعده، وبعدين افتح الإجابة.</p>' +
+      sixList(null, lesson);
+  }
+
+  function continueHtml(d, ch) {
+    var ex = get('exam.' + ch.id, null);
+    var nq = d.exam.length;
+    var examSub = (ex && ex.finished) ? ('نتيجتك ' + scoreOf(d, ex) + ' من ' + nq) : (nq + ' سؤال، تصحيح فوري');
+    var pos = get('cards.' + ch.id + '.pos', 0);
+    var nc = d.cards.length;
+    var cardsSub = pos > 0 ? ('واقف عند كارت ' + (pos + 1) + ' من ' + nc) : (nc + ' كارت');
     return '<h2 class="sec">كمّل الفصل</h2>' +
       '<div class="rows">' +
-      '<a class="row" href="#/ethics/summary"><span class="ic">' + ICONS.doc + '</span><span class="rt"><b>ملخص الفصل</b>' +
-      '<span>9 صفحات PDF، عربي</span></span><span class="go">›</span></a>' +
-      '<a class="row" href="#/ethics/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>الكروت</b>' +
+      '<a class="row" href="#/' + ch.id + '/summary"><span class="ic">' + ICONS.doc + '</span><span class="rt"><b>ملخص الفصل</b>' +
+      '<span>' + d.summary.pages + ' صفحات PDF، عربي</span></span><span class="go">›</span></a>' +
+      '<a class="row" href="#/' + ch.id + '/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>الكروت</b>' +
       '<span>' + esc(cardsSub) + '</span></span><span class="go">›</span></a>' +
-      '<a class="row" href="#/ethics/exam"><span class="ic">' + ICONS.check + '</span><span class="rt"><b>الامتحان</b>' +
+      '<a class="row" href="#/' + ch.id + '/exam"><span class="ic">' + ICONS.check + '</span><span class="rt"><b>الامتحان</b>' +
       '<span>' + esc(examSub) + '</span></span><span class="go">›</span></a>' +
       '</div>';
   }
 
   function renderLesson(ch) {
+    var d = chData(ch.id);
     setBar('الدرس · ' + ch.en, true);
-    var html = tabsHtml('lesson') + chapterHead(ch) +
+    var n = d.lessons.length;
+    var hint = n === 2
+      ? 'جزئين، بالمصري. أول ما تشغّل واحد، التاني بيقف لوحده.'
+      : n + ' أجزاء، بالمصري. أول ما تشغّل جزء، الباقي بيقف لوحده.';
+    var html = tabsHtml(ch, 'lesson') + chapterHead(ch) +
       '<h2 class="sec">الدرس الصوتي</h2>' +
-      '<p class="hint">جزئين، بالمصري. أول ما تشغّل واحد، التاني بيقف لوحده.</p>' +
-      E.lessons.map(playerHtml).join('') +
-      sixHtml() + continueHtml();
+      '<p class="hint">' + hint + '</p>' +
+      d.lessons.map(function (l) {
+        return playerHtml(l) + (l.six ? partSixHtml(l) : '');
+      }).join('') +
+      (d.six ? sixHtml(d) : '') + continueHtml(d, ch);
     app.innerHTML = html;
-    mountPlayers();
+    mountPlayers(ch);
   }
 
-  function mountPlayers() {
+  function mountPlayers(ch) {
     players.forEach(function (p) { p.ui = null; });
+    var mine = playersOf(ch.id);
     var secs = app.querySelectorAll('.player');
     Array.prototype.forEach.call(secs, function (sec) {
-      var p = byId(players, sec.getAttribute('data-pid'));
+      var p = byId(mine, sec.getAttribute('data-pid'));
       if (!p) return;
       var ui = {
         root: sec,
@@ -481,7 +519,7 @@
         else if (act === 'zero') {
           try { p.el.currentTime = 0; } catch (e) {}
           p.resumeAt = null;
-          set('audio.' + p.id, 0);
+          set(audioKey(p), 0);
           paint(p);
         }
       });
@@ -518,12 +556,14 @@
 
   /* ---------------- cards ---------------- */
   function renderCards(ch) {
+    var d = chData(ch.id);
+    var CARDS = d.cards;
     setBar('الكروت · ' + ch.en, true);
     var n = CARDS.length;
-    var i = clamp(get('cards.ethics.pos', 0) | 0, 0, n - 1);
+    var i = clamp(get('cards.' + ch.id + '.pos', 0) | 0, 0, n - 1);
     var revealed = false;
 
-    app.innerHTML = tabsHtml('cards') +
+    app.innerHTML = tabsHtml(ch, 'cards') +
       '<div class="cbar"><span id="pos"></span><b id="pct"></b></div>' +
       '<div class="cprog"><i id="cprogfill"></i></div>' +
       '<div class="flash" id="flash" role="button" tabindex="0" aria-live="polite"></div>' +
@@ -554,9 +594,9 @@
       next.disabled = i === n - 1;
       chint.textContent = revealed ? 'دوس تاني تقلب الكارت' : 'دوس على الكارت تشوف الإجابة';
       if (i === n - 1) {
-        chint.innerHTML = 'دي آخر كارت. <a href="#/ethics/exam">افتح الامتحان</a> واختبر نفسك.';
+        chint.innerHTML = 'دي آخر كارت. <a href="#/' + ch.id + '/exam">افتح الامتحان</a> واختبر نفسك.';
       }
-      set('cards.ethics.pos', i);
+      set('cards.' + ch.id + '.pos', i);
     }
 
     function flip() { revealed = !revealed; draw(); }
@@ -579,29 +619,31 @@
   }
 
   /* ---------------- exam ---------------- */
-  function loadExam() {
-    var s = get('exam.ethics', null);
+  function loadExam(ch) {
+    var s = get('exam.' + ch.id, null);
     if (!s || typeof s !== 'object') s = {};
     if (!s.answers || typeof s.answers !== 'object') s.answers = {};
     if (typeof s.index !== 'number') s.index = 0;
     s.finished = !!s.finished;
     return s;
   }
-  function saveExam(s) { set('exam.ethics', s); }
-  function scoreOf(s) {
+  function saveExam(ch, s) { set('exam.' + ch.id, s); }
+  function scoreOf(d, s) {
     var c = 0;
-    QS.forEach(function (q) { if (s.answers[q.id] === q.correct) c++; });
+    d.exam.forEach(function (q) { if (s.answers[q.id] === q.correct) c++; });
     return c;
   }
 
   function renderExam(ch) {
+    var d = chData(ch.id);
+    var QS = d.exam;
     setBar('الامتحان · ' + ch.en, true);
-    var s = loadExam();
+    var s = loadExam(ch);
     if (s.finished) return renderResults(ch, s);
 
     var n = QS.length;
     s.index = clamp(s.index, 0, n - 1);
-    app.innerHTML = tabsHtml('exam') +
+    app.innerHTML = tabsHtml(ch, 'exam') +
       '<div class="cbar"><span id="qpos"></span><b id="qscore"></b></div>' +
       '<div class="cprog"><i id="eprog"></i></div>' +
       '<div id="qbody"></div>' +
@@ -639,7 +681,7 @@
 
       body.innerHTML = '<div class="qtext">' + esc(q.question) + '</div>' + opts + why;
       qpos.textContent = 'سؤال ' + (s.index + 1) + ' من ' + n;
-      qscore.textContent = 'نتيجتك: ' + scoreOf(s);
+      qscore.textContent = 'نتيجتك: ' + scoreOf(d, s);
       eprog.style.width = (((s.index + (answered ? 1 : 0)) / n) * 100) + '%';
       prev.disabled = s.index === 0;
       next.disabled = !answered;
@@ -650,29 +692,31 @@
           var k = parseInt(b.getAttribute('data-k'), 10);
           if (Object.prototype.hasOwnProperty.call(s.answers, String(q.id))) return;
           s.answers[q.id] = k;
-          saveExam(s);
+          saveExam(ch, s);
           draw();
         });
       });
     }
 
     prev.addEventListener('click', function () {
-      if (s.index > 0) { s.index--; saveExam(s); draw(); }
+      if (s.index > 0) { s.index--; saveExam(ch, s); draw(); }
     });
     next.addEventListener('click', function () {
       var q = QS[s.index];
       if (!Object.prototype.hasOwnProperty.call(s.answers, String(q.id))) return;
-      if (s.index === n - 1) { s.finished = true; saveExam(s); renderResults(ch, s); }
-      else { s.index++; saveExam(s); draw(); }
+      if (s.index === n - 1) { s.finished = true; saveExam(ch, s); renderResults(ch, s); }
+      else { s.index++; saveExam(ch, s); draw(); }
     });
 
     draw();
   }
 
   function renderResults(ch, s) {
+    var d = chData(ch.id);
+    var QS = d.exam;
     setBar('النتيجة · ' + ch.en, true);
     var n = QS.length;
-    var correct = scoreOf(s);
+    var correct = scoreOf(d, s);
     var pct = Math.round((correct / n) * 100);
     var missed = QS.filter(function (q) { return s.answers[q.id] !== q.correct; });
 
@@ -681,7 +725,7 @@
       : pct >= 60 ? 'كويس. اللي فاتك محتاج مراجعة سريعة.'
       : 'راجع الكروت تاني، وبعدها أعيد الامتحان.';
 
-    var html = tabsHtml('exam') +
+    var html = tabsHtml(ch, 'exam') +
       '<div class="scorebig">' + correct + ' <span>من ' + n + '</span></div>' +
       '<div class="scoreline">' + pct + '% · ' + (n - missed.length) + ' صح، ' + missed.length + ' غلط</div>' +
       '<div class="verdictmsg">' + esc(msg) + '</div>';
@@ -701,12 +745,12 @@
     }
 
     html += '<button class="primary" id="restart" type="button">أعد الامتحان</button>' +
-      '<a class="ghost" href="#/ethics/cards">ارجع للكروت</a>' +
+      '<a class="ghost" href="#/' + ch.id + '/cards">ارجع للكروت</a>' +
       '<p class="hint center small">نتيجتك وإجاباتك محفوظة. لو قفلت التطبيق وفتحته هتلاقيها زي ما هي.</p>';
 
     app.innerHTML = html;
     document.getElementById('restart').addEventListener('click', function () {
-      saveExam({ answers: {}, index: 0, finished: false });
+      saveExam(ch, { answers: {}, index: 0, finished: false });
       renderExam(ch);
     });
   }
@@ -714,14 +758,14 @@
   /* ---------------- summary ---------------- */
   function renderSummary(ch) {
     setBar('الملخص · ' + ch.en, true);
-    var s = E.summary;
+    var s = chData(ch.id).summary;
     var grid = s.images.map(function (src, i) {
       return '<a class="ptile" href="' + esc(s.pdf) + '#page=' + (i + 1) + '" target="_blank" rel="noopener">' +
         '<img src="' + esc(src) + '" alt="صفحة ' + (i + 1) + '" loading="lazy" width="760" height="1075">' +
         '<span class="pnum">' + (i + 1) + '</span></a>';
     }).join('');
 
-    app.innerHTML = tabsHtml('summary') +
+    app.innerHTML = tabsHtml(ch, 'summary') +
       '<h2 class="sec">ملخص الفصل</h2>' +
       '<p class="hint">' + s.pages + ' صفحات، عربي من اليمين للشمال. دوس على أي صفحة تفتحها بحجمها الكامل، وتعمل زوم بإيدك.</p>' +
       '<a class="primary" href="' + esc(s.pdf) + '" target="_blank" rel="noopener">افتح الملخص كامل (PDF)</a>' +
@@ -762,7 +806,7 @@
     if (p[0] === 'recalls') { renderRecalls(); paintDock(); return; }
     var ch = D.chapters.filter(function (c) { return c.id === p[0]; })[0];
     if (!ch) { renderNotFound(); paintDock(); return; }
-    if (ch.id === 'ethics') {
+    if (ch.ready && chData(ch.id)) {
       var tab = p[1] || 'lesson';
       if (tab === 'lesson') renderLesson(ch);
       else if (tab === 'cards') renderCards(ch);

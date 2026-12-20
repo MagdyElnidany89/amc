@@ -142,6 +142,15 @@ h2.sec:first-child{margin-top:8px}
   font-variant-numeric:tabular-nums; margin-top:2px;
 }
 .six .t{unicode-bidi:plaintext; flex:1}
+h3.sec.part{font-size:18px; margin:26px 0 2px; font-weight:800; color:var(--txt); text-align:left; unicode-bidi:plaintext}
+.six .ans{margin-top:8px}
+.six .ans summary{
+  cursor:pointer; list-style:none; display:inline-block; color:var(--gold);
+  font-size:15px; font-weight:800; border:1.5px solid rgba(255,210,74,.45);
+  border-radius:999px; padding:4px 12px; text-align:left; unicode-bidi:plaintext;
+}
+.six .ans summary::-webkit-details-marker{display:none}
+.six .ans .atxt{margin-top:8px; color:var(--muted); font-size:16px; line-height:1.6; text-align:left; unicode-bidi:plaintext}
 
 /* ---------- continue rows ---------- */
 .rows{margin:12px 0 0}
