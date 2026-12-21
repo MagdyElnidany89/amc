@@ -4776,7 +4776,7 @@ window.AMC_DATA = {
    {
     "id": "p4",
     "title": "الجزء الرابع",
-    "desc": "الـ PCOS والأندروجين والـ CAH",
+    "desc": "الـ PCOS والـ androgen والـ CAH",
     "src": "audio/gynae-ch3-p4.mp3",
     "dur": "37:19",
     "seconds": 2239,
