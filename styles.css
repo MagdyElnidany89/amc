@@ -93,6 +93,18 @@ h2.sec:first-child{margin-top:8px}
   padding:16px 17px 14px; margin:14px 0;
 }
 .phead{display:flex; align-items:flex-start; gap:12px}
+.pbadge{
+  display:inline-block; margin-top:10px; padding:5px 11px; border-radius:999px;
+  background:rgba(255,193,7,.14); border:1px solid rgba(255,193,7,.5);
+  color:var(--gold); font-size:13px; font-weight:700;
+}
+.pbadge[hidden]{display:none}
+.player.missing .seek,
+.player.missing .times,
+.player.missing .controls,
+.player.missing .speeds,
+.player.missing .resume{opacity:.4; pointer-events:none}
+.player.missing .cbtn.play{cursor:not-allowed}
 .ptitle{font-size:20px; font-weight:800}
 .psub{color:var(--muted); font-size:15px; line-height:1.5; margin-top:2px}
 .pdur{

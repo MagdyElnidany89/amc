@@ -150,6 +150,12 @@
     var dur = (isFinite(el.duration) && el.duration > 0) ? el.duration : 0;
     var t = el.currentTime || 0;
     var pct = dur ? clamp((t / dur) * 100, 0, 100) : 0;
+    // The mp3 may not be in the repo yet: say so instead of offering a button that does nothing.
+    var miss = !!el.error || el.networkState === 3;
+    if (ui.root) ui.root.classList.toggle('missing', miss);
+    if (ui.badge) ui.badge.hidden = !miss;
+    if (ui.play) ui.play.disabled = miss;
+    if (ui.seek) ui.seek.setAttribute('aria-disabled', miss ? 'true' : 'false');
     ui.fill.style.width = pct + '%';
     ui.knob.style.left = pct + '%';
     ui.cur.textContent = fmt(t);
@@ -707,6 +713,7 @@
       '<div class="phead"><div><div class="ptitle">' + escT(l.title) + '</div>' +
       '<div class="psub">' + escT(l.desc) + '</div></div>' +
       '<div class="pdur">' + escT(l.dur) + '</div></div>' +
+      '<div class="pbadge" hidden>الصوت مش جاهز</div>' +
       '<div class="seek" role="slider" tabindex="0" aria-label="مقدّم التشغيل — ' + esc(l.title) + '" ' +
       'aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">' +
       '<div class="track"><div class="fill"></div><div class="knob"></div></div></div>' +
@@ -803,6 +810,7 @@
         dur: sec.querySelector('.tdur'),
         durChip: sec.querySelector('.pdur'),
         play: sec.querySelector('[data-act="toggle"]'),
+        badge: sec.querySelector('.pbadge'),
         seek: sec.querySelector('.seek'),
         chips: Array.prototype.slice.call(sec.querySelectorAll('.spd')),
         resume: sec.querySelector('.resume'),
