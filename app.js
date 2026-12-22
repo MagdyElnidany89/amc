@@ -122,22 +122,25 @@
       paint(p);
     });
 
-    el.addEventListener('timeupdate', function () { savePos(p); paint(p); paintDock(); });
+    el.addEventListener('timeupdate', function () { savePos(p); paint(p); paintDock(); msTick(p); });
 
     el.addEventListener('play', function () {
       players.forEach(function (o) { if (o !== p) o.el.pause(); });
       paint(p); paintDock();
+      msBind(p);
     });
 
     el.addEventListener('pause', function () {
       p.lastSave = 0; savePos(p);
       paint(p); paintDock();
+      msState(p); msPos(p);
     });
 
     el.addEventListener('ended', function () {
       set(audioKey(p), 0);
       p.resumeAt = null;
       paint(p); paintDock();
+      msState(p); msPos(p);
     });
 
     el.addEventListener('error', function () { paint(p); });
@@ -216,6 +219,89 @@
       try { p.el.playbackRate = r; } catch (e) {}
       paint(p);
     });
+  }
+
+  /* ---------------- lock screen and media keys ---------------- */
+  // Chrome/Android and iOS Safari both drive the lock screen through the Media
+  // Session API; the audio elements above live in #mediaHost for the whole
+  // session, so playback survives route changes and a locked screen.
+  var MS = (typeof navigator !== 'undefined' && navigator.mediaSession) ? navigator.mediaSession : null;
+  var ART = [
+    { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
+    { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }
+  ];
+
+  function msChapter(p) { return byId(ALL, p.ch) || {}; }
+
+  function msBind(p) {
+    if (!MS) return;
+    var ch = msChapter(p);
+    var name = ch.ar || ch.en || p.ch;
+    try {
+      if (typeof MediaMetadata !== 'undefined') {
+        MS.metadata = new MediaMetadata({
+          title: p.lesson.title || p.id,
+          artist: name,
+          album: 'AMC · ' + (ch.en || p.ch),
+          artwork: ART
+        });
+      }
+    } catch (e) {}
+    MS.playbackState = p.el.paused ? 'paused' : 'playing';
+    var on = {
+      play: function () { if (p.el.paused) toggle(p); },
+      pause: function () { if (!p.el.paused) p.el.pause(); },
+      seekbackward: function (d) { seekBy(p, -(d && d.seekOffset ? d.seekOffset : 20)); },
+      seekforward: function (d) { seekBy(p, (d && d.seekOffset ? d.seekOffset : 20)); },
+      seekto: function (d) {
+        if (!d) return;
+        var el = p.el;
+        var dur = (isFinite(el.duration) && el.duration > 0) ? el.duration : 0;
+        var t = typeof d.seekTime === 'number' ? d.seekTime : 0;
+        if (t < 0) t = 0;
+        if (dur && t > dur) t = dur;
+        try { el.currentTime = t; } catch (e) {}
+        set(audioKey(p), Math.floor(t));
+        paint(p); msPos(p);
+      }
+    };
+    Object.keys(on).forEach(function (a) {
+      try { MS.setActionHandler(a, on[a]); } catch (e) {}
+    });
+    msPos(p);
+  }
+
+  function msState(p) {
+    if (!MS) return;
+    MS.playbackState = (p && !p.el.paused) ? 'playing' : 'paused';
+  }
+
+  function msPos(p) {
+    if (!MS || !MS.setPositionState) return;
+    var el = p.el;
+    var dur = (isFinite(el.duration) && el.duration > 0) ? el.duration : 0;
+    if (!dur) return;
+    try {
+      MS.setPositionState({
+        duration: dur,
+        playbackRate: el.playbackRate || 1,
+        position: clamp(el.currentTime || 0, 0, dur)
+      });
+    } catch (e) {}
+  }
+
+  // The lock-screen scrubber does not need an update on every tick.
+  function msTick(p) {
+    if (!MS) return;
+    var now = Date.now();
+    if (p._msAt && now - p._msAt < 4000) return;
+    p._msAt = now;
+    msPos(p);
+  }
+
+  if (MS && MS.setActionHandler) {
+    // A stale handler from a previous lesson must not fire on the current one.
+    try { MS.setActionHandler('stop', function () { var c = playing(); if (c) c.el.pause(); }); } catch (e) {}
   }
 
   /* ---------------- dock ---------------- */
