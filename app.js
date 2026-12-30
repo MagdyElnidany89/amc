@@ -871,8 +871,6 @@
       ? 'جزئين، بالمصري. أول ما تشغّل واحد، التاني بيقف لوحده.'
       : count + '، بالمصري. أول ما تشغّل جزء، الباقي بيقف لوحده.';
     var html = tabsHtml(ch, 'lesson') + chapterHead(ch) +
-      '<h2 class="sec">الدرس الصوتي</h2>' +
-      '<p class="hint">' + hint + '</p>' +
       d.lessons.map(function (l) {
         return playerHtml(l) + partTextHtml(l) + (l.six ? partSixHtml(l) : '');
       }).join('') +
