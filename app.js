@@ -298,7 +298,7 @@
   function tabsHtml(ch, active) {
     var items = [
       ['lesson', 'الدرس', '#/' + ch.id],
-      ['cards', 'الكروت', '#/' + ch.id + '/cards'],
+      ['cards', 'البطاقات', '#/' + ch.id + '/cards'],
       ['exam', 'الامتحان', '#/' + ch.id + '/exam'],
       ['summary', 'الملخص', '#/' + ch.id + '/summary']
     ];
@@ -335,8 +335,8 @@
       '<ul class="chapters">' +
       sectionCard({
         id: 'lectures', en: 'AMC LECTURES', ar: 'المحاضرات', ready: true,
-        sub: ready ? '' : 'الدروس الصوتية والكروت والامتحانات.',
-        meta: D.chapters.length + ' شباتر', badge: 'جاهز'
+        sub: ready ? '' : 'الدروس الصوتية والبطاقات والامتحانات.',
+        meta: D.chapters.length + ' فصول', badge: 'جاهز'
       }) +
       sectionCard({
         id: 'amadex', en: 'Amadex', ar: 'بنك الأسئلة', ready: true,
@@ -358,7 +358,7 @@
     var ex = get('exam.' + ch.id, null);
     var pos = get('cards.' + ch.id + '.pos', 0);
     if (ex && ex.finished) return 'امتحانك: ' + scoreOf(d, ex) + ' من ' + d.exam.length;
-    if (pos > 0) return 'واقف عند كارت ' + (pos + 1) + ' من ' + d.cards.length;
+    if (pos > 0) return 'واقف عند بطاقة ' + (pos + 1) + ' من ' + d.cards.length;
     return '';
   }
 
@@ -366,11 +366,11 @@
     setBar('AMC LECTURES', true);
     var ready = readyCount();
     var html = '<div class="chead"><h1>AMC LECTURES</h1><span class="ar">المحاضرات</span>' +
-      '<span class="pages">' + D.chapters.length + ' شباتر</span></div>';
+      '<span class="pages">' + D.chapters.length + ' فصول</span></div>';
 
     if (!D.chapters.length) {
       html += '<div class="soon-box"><div class="big">0</div>' +
-        '<div class="cap">شابتر لسه. أول ما ينزل شابتر هيظهر هنا.</div></div>';
+        '<div class="cap">فصل لسه. أول ما ينزل فصل هيظهر هنا.</div></div>';
       app.innerHTML = html;
       return;
     }
@@ -762,12 +762,12 @@
     var examSub = (ex && ex.finished) ? ('نتيجتك ' + scoreOf(d, ex) + ' من ' + nq) : (nq + ' سؤال، تصحيح فوري');
     var pos = get('cards.' + ch.id + '.pos', 0);
     var nc = d.cards.length;
-    var cardsSub = pos > 0 ? ('واقف عند كارت ' + (pos + 1) + ' من ' + nc) : (nc + ' كارت');
+    var cardsSub = pos > 0 ? ('واقف عند بطاقة ' + (pos + 1) + ' من ' + nc) : (nc + ' بطاقة');
     return '<h2 class="sec">كمّل الفصل</h2>' +
       '<div class="rows">' +
       (d.summary && d.summary.pdf ? '<a class="row" href="#/' + ch.id + '/summary"><span class="ic">' + ICONS.doc + '</span><span class="rt"><b>ملخص الفصل</b>' +
       '<span>' + d.summary.pages + ' صفحات PDF، عربي</span></span><span class="go">›</span></a>' : '') +
-      '<a class="row" href="#/' + ch.id + '/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>الكروت</b>' +
+      '<a class="row" href="#/' + ch.id + '/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>البطاقات</b>' +
       '<span>' + esc(cardsSub) + '</span></span><span class="go">›</span></a>' +
       '<a class="row" href="#/' + ch.id + '/exam"><span class="ic">' + ICONS.check + '</span><span class="rt"><b>الامتحان</b>' +
       '<span>' + esc(examSub) + '</span></span><span class="go">›</span></a>' +
@@ -867,7 +867,7 @@
   function renderCards(ch) {
     var d = chData(ch.id);
     var CARDS = d.cards;
-    setBar('الكروت · ' + ch.en, true);
+    setBar('البطاقات · ' + ch.en, true);
     var n = CARDS.length;
     var i = clamp(get('cards.' + ch.id + '.pos', 0) | 0, 0, n - 1);
     var revealed = false;
@@ -876,10 +876,10 @@
       '<div class="cbar"><span id="pos"></span><b id="pct"></b></div>' +
       '<div class="cprog"><i id="cprogfill"></i></div>' +
       '<div class="flash" id="flash" role="button" tabindex="0" aria-live="polite"></div>' +
-      '<p class="hint center" id="chint">دوس على الكارت تشوف الإجابة</p>' +
+      '<p class="hint center" id="chint">دوس على البطاقة تشوف الإجابة</p>' +
       '<div class="nav2"><button class="navbtn" id="prev" type="button">السابق</button>' +
       '<button class="navbtn gold" id="next" type="button">التالي</button></div>' +
-      '<p class="hint center small" id="ctail">مكانك محفوظ: لو قفلت التطبيق وفتحته تاني هتكمل من نفس الكارت.</p>';
+      '<p class="hint center small" id="ctail">مكانك محفوظ: لو قفلت التطبيق وفتحته تاني هتكمل من نفس البطاقة.</p>';
 
     var flash = document.getElementById('flash');
     var pos = document.getElementById('pos');
@@ -895,15 +895,15 @@
       flash.innerHTML = '<div class="fq">' + esc(c.front) + '</div>' +
         (revealed
           ? '<div class="fa">' + esc(c.back) + '</div>'
-          : '<div class="tap">اضغط على الكارت للإجابة</div>');
-      pos.textContent = 'كارت ' + (i + 1) + ' من ' + n;
+          : '<div class="tap">اضغط على البطاقة للإجابة</div>');
+      pos.textContent = 'بطاقة ' + (i + 1) + ' من ' + n;
       pct.textContent = Math.round(((i + 1) / n) * 100) + '%';
       fill.style.width = ((i + 1) / n * 100) + '%';
       prev.disabled = i === 0;
       next.disabled = i === n - 1;
-      chint.textContent = revealed ? 'دوس تاني تقلب الكارت' : 'دوس على الكارت تشوف الإجابة';
+      chint.textContent = revealed ? 'دوس تاني تقلب البطاقة' : 'دوس على البطاقة تشوف الإجابة';
       if (i === n - 1) {
-        chint.innerHTML = 'دي آخر كارت. <a href="#/' + ch.id + '/exam">افتح الامتحان</a> واختبر نفسك.';
+        chint.innerHTML = 'دي آخر بطاقة. <a href="#/' + ch.id + '/exam">افتح الامتحان</a> واختبر نفسك.';
       }
       set('cards.' + ch.id + '.pos', i);
     }
@@ -1029,10 +1029,10 @@
     var pct = Math.round((correct / n) * 100);
     var missed = QS.filter(function (q) { return s.answers[q.id] !== q.correct; });
 
-    var msg = pct === 100 ? 'كلهم صح. الشابتر ده تمام.'
+    var msg = pct === 100 ? 'كلهم صح. الفصل ده تمام.'
       : pct >= 85 ? 'ممتاز. راجع اللي فاتك بس.'
       : pct >= 60 ? 'كويس. اللي فاتك محتاج مراجعة سريعة.'
-      : 'راجع الكروت تاني، وبعدها أعيد الامتحان.';
+      : 'راجع البطاقات تاني، وبعدها أعيد الامتحان.';
 
     var html = tabsHtml(ch, 'exam') +
       '<div class="scorebig">' + correct + ' <span>من ' + n + '</span></div>' +
@@ -1054,7 +1054,7 @@
     }
 
     html += '<button class="primary" id="restart" type="button">أعد الامتحان</button>' +
-      '<a class="ghost" href="#/' + ch.id + '/cards">ارجع للكروت</a>' +
+      '<a class="ghost" href="#/' + ch.id + '/cards">ارجع للبطاقات</a>' +
       '<p class="hint center small">نتيجتك وإجاباتك محفوظة. لو قفلت التطبيق وفتحته هتلاقيها زي ما هي.</p>';
 
     app.innerHTML = html;
@@ -1092,11 +1092,11 @@
     app.innerHTML = chapterHead(ch) +
       '<div class="soon-box">' +
       '<div class="big">' + ch.pages + '</div>' +
-      '<div class="cap">صفحة في الشابتر ده.</div>' +
+      '<div class="cap">صفحة في الفصل ده.</div>' +
       '<div style="margin-top:14px">' +
       '<div class="soon-row"><span class="ic">' + ICONS.audio + '</span><span>الدروس الصوتية</span><span class="tag">قريبًا</span></div>' +
       '<div class="soon-row"><span class="ic">' + ICONS.doc + '</span><span>ملخص الفصل</span><span class="tag">قريبًا</span></div>' +
-      '<div class="soon-row"><span class="ic">' + ICONS.cards + '</span><span>الكروت</span><span class="tag">قريبًا</span></div>' +
+      '<div class="soon-row"><span class="ic">' + ICONS.cards + '</span><span>البطاقات</span><span class="tag">قريبًا</span></div>' +
       '<div class="soon-row"><span class="ic">' + ICONS.check + '</span><span>الامتحان</span><span class="tag">قريبًا</span></div>' +
       '</div></div>' +
       '<a class="primary" href="#/lectures">المحاضرات</a>';
