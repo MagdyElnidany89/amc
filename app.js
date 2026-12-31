@@ -33,12 +33,6 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
-  function bid(s) {
-    s = String(s == null ? '' : s);
-    var t = s.replace(/^\s+/, '');
-    return (/[\u0600-\u06FF]/.test(s) && !/^[\u0600-\u06FF]/.test(t)) ? '\u200F' + s : s;
-  }
-  function escT(s) { return esc(bid(s)); }
   function fmt(t) {
     if (!isFinite(t) || t < 0) t = 0;
     var m = Math.floor(t / 60), s = Math.floor(t % 60);
@@ -66,7 +60,7 @@
     if (!d || !d.lessons || !d.lessons.length) return null;
     if (!d.cards || !d.cards.length) return null;
     if (!d.exam || !d.exam.length) return null;
-    if (!d.summary || !d.summary.pdf) return null;
+    if (!d.summary) return null;
     return d;
   }
   var ALL = [];
@@ -84,6 +78,7 @@
   var players = [];
   ALL.forEach(function (ch) {
     ch.lessons.forEach(function (l) {
+      if (!l.src) return;
       var el = new Audio();
       el.preload = 'metadata';
       el.src = l.src;
@@ -122,25 +117,22 @@
       paint(p);
     });
 
-    el.addEventListener('timeupdate', function () { savePos(p); paint(p); paintDock(); msTick(p); });
+    el.addEventListener('timeupdate', function () { savePos(p); paint(p); paintDock(); });
 
     el.addEventListener('play', function () {
       players.forEach(function (o) { if (o !== p) o.el.pause(); });
       paint(p); paintDock();
-      msBind(p);
     });
 
     el.addEventListener('pause', function () {
       p.lastSave = 0; savePos(p);
       paint(p); paintDock();
-      msState(p); msPos(p);
     });
 
     el.addEventListener('ended', function () {
       set(audioKey(p), 0);
       p.resumeAt = null;
       paint(p); paintDock();
-      msState(p); msPos(p);
     });
 
     el.addEventListener('error', function () { paint(p); });
@@ -153,12 +145,6 @@
     var dur = (isFinite(el.duration) && el.duration > 0) ? el.duration : 0;
     var t = el.currentTime || 0;
     var pct = dur ? clamp((t / dur) * 100, 0, 100) : 0;
-    // The mp3 may not be in the repo yet: say so instead of offering a button that does nothing.
-    var miss = !!el.error || el.networkState === 3;
-    if (ui.root) ui.root.classList.toggle('missing', miss);
-    if (ui.badge) ui.badge.hidden = !miss;
-    if (ui.play) ui.play.disabled = miss;
-    if (ui.seek) ui.seek.setAttribute('aria-disabled', miss ? 'true' : 'false');
     ui.fill.style.width = pct + '%';
     ui.knob.style.left = pct + '%';
     ui.cur.textContent = fmt(t);
@@ -219,89 +205,6 @@
       try { p.el.playbackRate = r; } catch (e) {}
       paint(p);
     });
-  }
-
-  /* ---------------- lock screen and media keys ---------------- */
-  // Chrome/Android and iOS Safari both drive the lock screen through the Media
-  // Session API; the audio elements above live in #mediaHost for the whole
-  // session, so playback survives route changes and a locked screen.
-  var MS = (typeof navigator !== 'undefined' && navigator.mediaSession) ? navigator.mediaSession : null;
-  var ART = [
-    { src: 'icons/icon-192.png', sizes: '192x192', type: 'image/png' },
-    { src: 'icons/icon-512.png', sizes: '512x512', type: 'image/png' }
-  ];
-
-  function msChapter(p) { return byId(ALL, p.ch) || {}; }
-
-  function msBind(p) {
-    if (!MS) return;
-    var ch = msChapter(p);
-    var name = ch.ar || ch.en || p.ch;
-    try {
-      if (typeof MediaMetadata !== 'undefined') {
-        MS.metadata = new MediaMetadata({
-          title: p.lesson.title || p.id,
-          artist: name,
-          album: 'AMC · ' + (ch.en || p.ch),
-          artwork: ART
-        });
-      }
-    } catch (e) {}
-    MS.playbackState = p.el.paused ? 'paused' : 'playing';
-    var on = {
-      play: function () { if (p.el.paused) toggle(p); },
-      pause: function () { if (!p.el.paused) p.el.pause(); },
-      seekbackward: function (d) { seekBy(p, -(d && d.seekOffset ? d.seekOffset : 20)); },
-      seekforward: function (d) { seekBy(p, (d && d.seekOffset ? d.seekOffset : 20)); },
-      seekto: function (d) {
-        if (!d) return;
-        var el = p.el;
-        var dur = (isFinite(el.duration) && el.duration > 0) ? el.duration : 0;
-        var t = typeof d.seekTime === 'number' ? d.seekTime : 0;
-        if (t < 0) t = 0;
-        if (dur && t > dur) t = dur;
-        try { el.currentTime = t; } catch (e) {}
-        set(audioKey(p), Math.floor(t));
-        paint(p); msPos(p);
-      }
-    };
-    Object.keys(on).forEach(function (a) {
-      try { MS.setActionHandler(a, on[a]); } catch (e) {}
-    });
-    msPos(p);
-  }
-
-  function msState(p) {
-    if (!MS) return;
-    MS.playbackState = (p && !p.el.paused) ? 'playing' : 'paused';
-  }
-
-  function msPos(p) {
-    if (!MS || !MS.setPositionState) return;
-    var el = p.el;
-    var dur = (isFinite(el.duration) && el.duration > 0) ? el.duration : 0;
-    if (!dur) return;
-    try {
-      MS.setPositionState({
-        duration: dur,
-        playbackRate: el.playbackRate || 1,
-        position: clamp(el.currentTime || 0, 0, dur)
-      });
-    } catch (e) {}
-  }
-
-  // The lock-screen scrubber does not need an update on every tick.
-  function msTick(p) {
-    if (!MS) return;
-    var now = Date.now();
-    if (p._msAt && now - p._msAt < 4000) return;
-    p._msAt = now;
-    msPos(p);
-  }
-
-  if (MS && MS.setActionHandler) {
-    // A stale handler from a previous lesson must not fire on the current one.
-    try { MS.setActionHandler('stop', function () { var c = playing(); if (c) c.el.pause(); }); } catch (e) {}
   }
 
   /* ---------------- dock ---------------- */
@@ -380,10 +283,16 @@
   window.addEventListener('hashchange', function () { navCount++; render(); });
 
   /* ---------------- shared fragments ---------------- */
+  function chapterMeta(ch) {
+    if (ch.pages) return ch.pages + ' صفحة';
+    var dd = D[ch.id] || {};
+    return dd.lessons ? dd.lessons.length + ' جزء' : '';
+  }
+
   function chapterHead(ch) {
-    return '<div class="chead"><h1>' + escT(ch.en) + '</h1>' +
-      '<span class="ar">' + escT(ch.ar) + '</span>' +
-      '<span class="pages">' + ch.pages + ' صفحة</span></div>';
+    return '<div class="chead"><h1>' + esc(ch.en) + '</h1>' +
+      '<span class="ar">' + esc(ch.ar) + '</span>' +
+      '<span class="pages">' + chapterMeta(ch) + '</span></div>';
   }
 
   function tabsHtml(ch, active) {
@@ -393,6 +302,10 @@
       ['exam', 'الامتحان', '#/' + ch.id + '/exam'],
       ['summary', 'الملخص', '#/' + ch.id + '/summary']
     ];
+    var dd = D[ch.id] || {};
+    if (!dd.summary || !dd.summary.pdf) {
+      items = items.filter(function (it) { return it[0] !== 'summary'; });
+    }
     return '<nav class="tabs">' + items.map(function (it) {
       return '<a class="tab" href="' + it[2] + '"' + (it[0] === active ? ' aria-current="page"' : '') + '>' + it[1] + '</a>';
     }).join('') + '</nav>';
@@ -405,12 +318,12 @@
 
   function sectionCard(s) {
     return '<li><a class="chap ' + (s.ready ? 'ready' : 'soon') + '" href="#/' + s.id + '">' +
-      '<div class="body"><div class="nm">' + escT(s.en) + '</div>' +
-      '<div class="ar">' + escT(s.ar) + '</div>' +
-      (s.sub ? '<div class="sub">' + escT(s.sub) + '</div>' : '') +
+      '<div class="body"><div class="nm">' + esc(s.en) + '</div>' +
+      '<div class="ar">' + esc(s.ar) + '</div>' +
+      (s.sub ? '<div class="sub">' + esc(s.sub) + '</div>' : '') +
       '</div>' +
-      '<div class="meta"><span class="pages">' + escT(s.meta) + '</span>' +
-      '<span class="badge">' + escT(s.badge) + '</span></div>' +
+      '<div class="meta"><span class="pages">' + esc(s.meta) + '</span>' +
+      '<span class="badge">' + esc(s.badge) + '</span></div>' +
       '</a></li>';
   }
 
@@ -467,11 +380,11 @@
     D.chapters.forEach(function (ch) {
       var sub = homeSub(ch);
       html += '<li><a class="chap ' + (ch.ready ? 'ready' : 'soon') + '" href="#/' + ch.id + '">' +
-        '<div class="body"><div class="nm">' + escT(ch.en) + '</div>' +
-        '<div class="ar">' + escT(ch.ar) + '</div>' +
-        (sub ? '<div class="sub">' + escT(sub) + '</div>' : '') +
+        '<div class="body"><div class="nm">' + esc(ch.en) + '</div>' +
+        '<div class="ar">' + esc(ch.ar) + '</div>' +
+        (sub ? '<div class="sub">' + esc(sub) + '</div>' : '') +
         '</div>' +
-        '<div class="meta"><span class="pages">' + ch.pages + ' صفحة</span>' +
+        '<div class="meta"><span class="pages">' + chapterMeta(ch) + '</span>' +
         '<span class="badge">' + (ch.ready ? 'جاهز' : 'قريبًا') + '</span></div>' +
         '</a></li>';
     });
@@ -676,7 +589,7 @@
           else if (k === picked) { cls += ' bad'; mark = ' ✕'; }
         }
         return '<button class="' + cls + '" type="button" data-k="' + k + '"' +
-          (answered ? ' disabled' : '') + '>' + escT(o) + '<span class="mk">' + mark + '</span></button>';
+          (answered ? ' disabled' : '') + '>' + esc(o) + '<span class="mk">' + mark + '</span></button>';
       }).join('');
 
       var why = '';
@@ -684,11 +597,11 @@
         var right = picked === q.correct;
         var w = whyText(q);
         why = '<div class="why ' + (right ? 'good' : 'bad') + '">' +
-          '<span class="verdict">' + (right ? 'صح' : 'غلط — الصح: ' + escT(q.options[q.correct])) + '</span>' +
-          (w ? escT(w) : '') + '</div>';
+          '<span class="verdict">' + (right ? 'صح' : 'غلط — الصح: ' + esc(q.options[q.correct])) + '</span>' +
+          (w ? esc(w) : '') + '</div>';
       }
 
-      body.innerHTML = '<div class="qtext">' + escT(q.question) + '</div>' + opts + why;
+      body.innerHTML = '<div class="qtext">' + esc(q.question) + '</div>' + opts + why;
       qpos.textContent = 'سؤال ' + (st.index + 1) + ' من ' + total;
       qscore.textContent = 'نتيجتك: ' + setScore(st, list);
       eprog.style.width = (((st.index + (answered ? 1 : 0)) / total) * 100) + '%';
@@ -737,17 +650,17 @@
 
     var html = '<div class="scorebig">' + correct + ' <span>من ' + total + '</span></div>' +
       '<div class="scoreline">' + pct + '% · ' + (total - missed.length) + ' صح، ' + missed.length + ' غلط</div>' +
-      '<div class="verdictmsg">' + escT(msg) + '</div>';
+      '<div class="verdictmsg">' + esc(msg) + '</div>';
 
     if (missed.length) {
       html += '<div class="missed"><h3>اللي فاتك</h3>' + missed.map(function (id) {
         var q = bankQ(list, id);
         var picked = st.answers[id];
         return '<div class="mcard">' +
-          '<div class="mq">' + escT(q.question) + '</div>' +
-          '<div class="ma you">إجابتك: ' + escT(q.options[picked] || '—') + '</div>' +
-          '<div class="ma right">الصح: ' + escT(q.options[q.correct]) + '</div>' +
-          (whyText(q) ? '<div class="mw">' + escT(whyText(q)) + '</div>' : '') +
+          '<div class="mq">' + esc(q.question) + '</div>' +
+          '<div class="ma you">إجابتك: ' + esc(q.options[picked] || '—') + '</div>' +
+          '<div class="ma right">الصح: ' + esc(q.options[q.correct]) + '</div>' +
+          (whyText(q) ? '<div class="mw">' + esc(whyText(q)) + '</div>' : '') +
           '</div>';
       }).join('') + '</div>';
     }
@@ -772,10 +685,10 @@
       '<div class="missed">' + wrong.map(function (w) {
         var q = w.q;
         return '<div class="mcard">' +
-          '<div class="mq">' + escT(q.question) + '</div>' +
-          '<div class="ma you">إجابتك: ' + escT(q.options[w.a.pick] || '—') + '</div>' +
-          '<div class="ma right">الصح: ' + escT(q.options[q.correct]) + '</div>' +
-          (whyText(q) ? '<div class="mw">' + escT(whyText(q)) + '</div>' : '') +
+          '<div class="mq">' + esc(q.question) + '</div>' +
+          '<div class="ma you">إجابتك: ' + esc(q.options[w.a.pick] || '—') + '</div>' +
+          '<div class="ma right">الصح: ' + esc(q.options[q.correct]) + '</div>' +
+          (whyText(q) ? '<div class="mw">' + esc(whyText(q)) + '</div>' : '') +
           '</div>';
       }).join('') + '</div>';
     app.innerHTML = html;
@@ -796,14 +709,13 @@
       return '<button class="spd" type="button" data-rate="' + r + '" aria-pressed="' + (r === rate) + '">' + r + '×</button>';
     }).join('');
     return '<section class="player" data-pid="' + l.id + '">' +
-      '<div class="phead"><div><div class="ptitle">' + escT(l.title) + '</div>' +
-      '<div class="psub">' + escT(l.desc) + '</div></div>' +
-      '<div class="pdur">' + escT(l.dur) + '</div></div>' +
-      '<div class="pbadge" hidden>الصوت مش جاهز</div>' +
+      '<div class="phead"><div><div class="ptitle">' + esc(l.title) + '</div>' +
+      '<div class="psub">' + esc(l.desc) + '</div></div>' +
+      '<div class="pdur">' + esc(l.dur) + '</div></div>' +
       '<div class="seek" role="slider" tabindex="0" aria-label="مقدّم التشغيل — ' + esc(l.title) + '" ' +
       'aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">' +
       '<div class="track"><div class="fill"></div><div class="knob"></div></div></div>' +
-      '<div class="times"><span class="tcur">0:00</span><span class="tdur">' + escT(l.dur) + '</span></div>' +
+      '<div class="times"><span class="tcur">0:00</span><span class="tdur">' + esc(l.dur) + '</span></div>' +
       '<div class="controls">' +
       '<button class="cbtn" type="button" data-act="back" aria-label="ارجع 20 ثانية">−20</button>' +
       '<button class="cbtn play" type="button" data-act="toggle" aria-label="تشغيل">▶</button>' +
@@ -820,9 +732,9 @@
     var as = lesson ? lesson.sixa : null;
     return '<ol class="six">' + qs.map(function (q, i) {
       var ans = (as && as[i])
-        ? '<details class="ans"><summary>الإجابة</summary><div class="atxt">' + escT(as[i]) + '</div></details>'
+        ? '<details class="ans"><summary>الإجابة</summary><div class="atxt">' + esc(as[i]) + '</div></details>'
         : '';
-      return '<li><span class="n">' + (i + 1) + '</span><span class="t">' + escT(q) + ans + '</span></li>';
+      return '<li><span class="n">' + (i + 1) + '</span><span class="t">' + esc(q) + ans + '</span></li>';
     }).join('') + '</ol>';
   }
 
@@ -835,7 +747,7 @@
   function partTextHtml(lesson) {
     if (!lesson.text) return '';
     return '<details class="ptext"><summary>نص الجزء</summary>' +
-      '<div class="ptxt">' + escT(lesson.text) + '</div></details>';
+      '<div class="ptxt">' + esc(lesson.text) + '</div></details>';
   }
 
   function partSixHtml(lesson) {
@@ -853,12 +765,12 @@
     var cardsSub = pos > 0 ? ('واقف عند كارت ' + (pos + 1) + ' من ' + nc) : (nc + ' كارت');
     return '<h2 class="sec">كمّل الفصل</h2>' +
       '<div class="rows">' +
-      '<a class="row" href="#/' + ch.id + '/summary"><span class="ic">' + ICONS.doc + '</span><span class="rt"><b>ملخص الفصل</b>' +
-      '<span>' + d.summary.pages + ' صفحات PDF، عربي</span></span><span class="go">›</span></a>' +
+      (d.summary && d.summary.pdf ? '<a class="row" href="#/' + ch.id + '/summary"><span class="ic">' + ICONS.doc + '</span><span class="rt"><b>ملخص الفصل</b>' +
+      '<span>' + d.summary.pages + ' صفحات PDF، عربي</span></span><span class="go">›</span></a>' : '') +
       '<a class="row" href="#/' + ch.id + '/cards"><span class="ic">' + ICONS.cards + '</span><span class="rt"><b>الكروت</b>' +
-      '<span>' + escT(cardsSub) + '</span></span><span class="go">›</span></a>' +
+      '<span>' + esc(cardsSub) + '</span></span><span class="go">›</span></a>' +
       '<a class="row" href="#/' + ch.id + '/exam"><span class="ic">' + ICONS.check + '</span><span class="rt"><b>الامتحان</b>' +
-      '<span>' + escT(examSub) + '</span></span><span class="go">›</span></a>' +
+      '<span>' + esc(examSub) + '</span></span><span class="go">›</span></a>' +
       '</div>';
   }
 
@@ -870,9 +782,12 @@
     var hint = n === 2
       ? 'جزئين، بالمصري. أول ما تشغّل واحد، التاني بيقف لوحده.'
       : count + '، بالمصري. أول ما تشغّل جزء، الباقي بيقف لوحده.';
+    var hasAudio = d.lessons.some(function (l) { return !!l.src; });
     var html = tabsHtml(ch, 'lesson') + chapterHead(ch) +
+      '<h2 class="sec">' + (hasAudio ? 'الدرس الصوتي' : 'نص الدرس') + '</h2>' +
+      '<p class="hint">' + (hasAudio ? hint : count + '، بالمصري. الصوت لسه مش متسجل، والنص كامل تحت كل جزء.') + '</p>' +
       d.lessons.map(function (l) {
-        return playerHtml(l) + partTextHtml(l) + (l.six ? partSixHtml(l) : '');
+        return (l.src ? playerHtml(l) : '') + partTextHtml(l) + (l.six ? partSixHtml(l) : '');
       }).join('') +
       (d.six ? sixHtml(d) : '') + continueHtml(d, ch);
     app.innerHTML = html;
@@ -894,7 +809,6 @@
         dur: sec.querySelector('.tdur'),
         durChip: sec.querySelector('.pdur'),
         play: sec.querySelector('[data-act="toggle"]'),
-        badge: sec.querySelector('.pbadge'),
         seek: sec.querySelector('.seek'),
         chips: Array.prototype.slice.call(sec.querySelectorAll('.spd')),
         resume: sec.querySelector('.resume'),
@@ -978,9 +892,9 @@
 
     function draw() {
       var c = CARDS[i];
-      flash.innerHTML = '<div class="fq">' + escT(c.front) + '</div>' +
+      flash.innerHTML = '<div class="fq">' + esc(c.front) + '</div>' +
         (revealed
-          ? '<div class="fa">' + escT(c.back) + '</div>'
+          ? '<div class="fa">' + esc(c.back) + '</div>'
           : '<div class="tap">اضغط على الكارت للإجابة</div>');
       pos.textContent = 'كارت ' + (i + 1) + ' من ' + n;
       pct.textContent = Math.round(((i + 1) / n) * 100) + '%';
@@ -1063,18 +977,18 @@
           else if (k === picked) { cls += ' bad'; mark = ' ✕'; }
         }
         return '<button class="' + cls + '" type="button" data-k="' + k + '"' +
-          (answered ? ' disabled' : '') + '>' + escT(o) + '<span class="mk">' + mark + '</span></button>';
+          (answered ? ' disabled' : '') + '>' + esc(o) + '<span class="mk">' + mark + '</span></button>';
       }).join('');
 
       var why = '';
       if (answered) {
         var right = picked === q.correct;
         why = '<div class="why ' + (right ? 'good' : 'bad') + '">' +
-          '<span class="verdict">' + (right ? 'صح' : 'غلط — الصح: ' + escT(q.options[q.correct])) + '</span>' +
-          escT(q.why) + '</div>';
+          '<span class="verdict">' + (right ? 'صح' : 'غلط — الصح: ' + esc(q.options[q.correct])) + '</span>' +
+          esc(q.why) + '</div>';
       }
 
-      body.innerHTML = '<div class="qtext">' + escT(q.question) + '</div>' + opts + why;
+      body.innerHTML = '<div class="qtext">' + esc(q.question) + '</div>' + opts + why;
       qpos.textContent = 'سؤال ' + (s.index + 1) + ' من ' + n;
       qscore.textContent = 'نتيجتك: ' + scoreOf(d, s);
       eprog.style.width = (((s.index + (answered ? 1 : 0)) / n) * 100) + '%';
@@ -1123,17 +1037,17 @@
     var html = tabsHtml(ch, 'exam') +
       '<div class="scorebig">' + correct + ' <span>من ' + n + '</span></div>' +
       '<div class="scoreline">' + pct + '% · ' + (n - missed.length) + ' صح، ' + missed.length + ' غلط</div>' +
-      '<div class="verdictmsg">' + escT(msg) + '</div>';
+      '<div class="verdictmsg">' + esc(msg) + '</div>';
 
     if (missed.length) {
       html += '<div class="missed"><h3>اللي فاتك</h3>';
       missed.forEach(function (q) {
         var picked = s.answers[q.id];
         html += '<div class="mcard">' +
-          '<div class="mq">' + escT(q.question) + '</div>' +
-          '<div class="ma you">إجابتك: ' + escT(q.options[picked] || '—') + '</div>' +
-          '<div class="ma right">الصح: ' + escT(q.options[q.correct]) + '</div>' +
-          '<div class="mw">' + escT(q.why) + '</div>' +
+          '<div class="mq">' + esc(q.question) + '</div>' +
+          '<div class="ma you">إجابتك: ' + esc(q.options[picked] || '—') + '</div>' +
+          '<div class="ma right">الصح: ' + esc(q.options[q.correct]) + '</div>' +
+          '<div class="mw">' + esc(q.why) + '</div>' +
           '</div>';
       });
       html += '</div>';
@@ -1154,6 +1068,11 @@
   function renderSummary(ch) {
     setBar('الملخص · ' + ch.en, true);
     var s = chData(ch.id).summary;
+    if (!s || !s.images || !s.images.length) {
+      app.innerHTML = tabsHtml(ch, 'summary') + chapterHead(ch) +
+        '<p class="hint">ملخص الفصل ده لسه مش موجود، لأن مصدره محاضرات مسجلة مش ملخص مكتوب.</p>';
+      return;
+    }
     var grid = s.images.map(function (src, i) {
       return '<a class="ptile" href="' + esc(s.pdf) + '#page=' + (i + 1) + '" target="_blank" rel="noopener">' +
         '<img src="' + esc(src) + '" alt="صفحة ' + (i + 1) + '" loading="lazy" width="760" height="1075">' +
