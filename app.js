@@ -4,7 +4,7 @@
 
   var D = window.AMC_DATA;
   var NS = 'amc.v1.';
-  var RATES = [1, 1.25, 1.5, 1.57, 2];
+  var RATES = [1, 1.25, 1.5, 1.75, 2];
 
   var app = document.getElementById('app');
   var barTitle = document.getElementById('barTitle');
