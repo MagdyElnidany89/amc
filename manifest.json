@@ -1,7 +1,7 @@
 {
-  "name": "AMC",
+  "name": "AMC — المعلم الخصوصي",
   "short_name": "AMC",
-  "description": "مراجعة شباتر AMC: دروس صوتية، كروت، وامتحانات.",
+  "description": "مراجعة فصول AMC: دروس صوتية، بطاقات، وامتحانات.",
   "lang": "ar",
   "dir": "ltr",
   "start_url": "./",
